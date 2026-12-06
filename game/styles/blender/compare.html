@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>刺客模型 · 三欄並排試玩</title>
+<style>
+body{margin:0;background:#eee9d9;color:#273a32;font:15px/1.5 system-ui}header{padding:10px 18px}h1{font-size:20px;margin:0}p{margin:4px 0}a{color:inherit}.pair{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:8px}section{min-width:0}h2{margin:0;font-size:16px}iframe{width:100%;height:82vh;border:1px solid #b6b3a0;background:#eee9d9}@media(max-width:1000px){.pair{grid-template-columns:1fr}iframe{height:78vh}}
+</style>
+<style>.pair.two{grid-template-columns:repeat(2,1fr)}@media(max-width:1000px){.pair.two{grid-template-columns:1fr}}</style>
+<header><h1>刺客模型：三欄並排比較</h1><p>每欄獨立選模型與打光，各頁獨立遊玩，輸入未同步；深墨斗笠沿用 v3 動作。<a href="compare.html?columns=2&left=inkhat&right=inkhat_v4">深墨 v3／v4 動作比較</a> · <a href="compare.html?left=original&middle=v3&right=inkhat&rightShading=toon">原版／v3／深墨水墨打光</a> · <a href="index.html?model=inkhat&shading=toon">單頁新版</a> · <a href="index.html?model=baked">烘焙版</a></p></header>
+<div class="pair"><section><h2><label>左欄 <select id="left" aria-label="左欄模型"></select></label></h2><iframe title="左欄刺客"></iframe></section><section><h2><label>中欄 <select id="middle" aria-label="中欄模型"></select></label></h2><iframe title="中欄刺客"></iframe></section><section><h2><label>右欄 <select id="right" aria-label="右欄模型"></select></label></h2><iframe title="右欄刺客"></iframe></section></div>
+<script>
+const choices = [['original', '原版 · 原始動作'], ['v2', 'v2 · 配件延遲擺動'], ['v3', 'v3 · 三段動作修正'], ['baked', 'Blender · 烘焙光影'], ['inkhat', 'v3 · 深墨斗笠'], ['inkhat_v4', 'v4 · 疾跑／翻滾／亂舞／輕擊二']];
+const two = new URLSearchParams(location.search).get('columns') === '2';
+if (two) {
+  document.querySelector('.pair').classList.add('two');
+  document.getElementById('middle').closest('section').hidden = true;
+  document.querySelector('h1').textContent = '刺客模型：兩欄並排比較';
+  document.title = '刺客模型 · 兩欄並排試玩';
+}
+for (const slot of ['left', 'middle', 'right']) {
+  if (two && slot === 'middle') continue;
+  const select = document.getElementById(slot), frame = select.closest('section').querySelector('iframe');
+  const lighting = document.createElement('select'); lighting.setAttribute('aria-label', {left:'左欄',middle:'中欄',right:'右欄'}[slot] + '打光');
+  for (const [value,label] of [['standard','原版打光'],['toon','鏡頭主光＋三階＋輪廓光']]) lighting.add(new Option(label,value));
+  select.closest('h2').append(' ', lighting);
+  for (const [value, label] of choices) select.add(new Option(label, value));
+  const requested = new URLSearchParams(location.search).get(slot);
+  select.value = choices.some(([value]) => value === requested) ? requested : 'inkhat';
+  lighting.value = new URLSearchParams(location.search).get(slot + 'Shading') === 'toon' ? 'toon' : 'standard';
+  const load = () => {
+    const url = new URL('index.html', location.href); url.search = location.search;
+    for (const key of ['columns', 'left', 'middle', 'right', 'leftShading', 'middleShading', 'rightShading', 'key', 'ramp', 'rim']) url.searchParams.delete(key);
+    url.searchParams.set('model', select.value); url.searchParams.set('shading', lighting.value); frame.src = url.href;
+    frame.title = select.selectedOptions[0].textContent;
+  };
+  select.onchange = lighting.onchange = () => {
+    const url = new URL(location.href); url.searchParams.set(slot, select.value);
+    url.searchParams.set(slot + 'Shading', lighting.value);
+    history.replaceState(null, '', url); load();
+  };
+  load();
+}
+</script>
+</html>

@@ -1,0 +1,45 @@
+{
+  "checks": {
+    "noWhiteRectangle": true,
+    "softHalo": true,
+    "naturalSkin": true
+  },
+  "detail": {
+    "projectiles": [
+      {
+        "kind": "wave",
+        "visible": false
+      }
+    ],
+    "halo": {
+      "edgeAlpha": 0,
+      "centerAlpha": 102,
+      "opacity": 0.3
+    },
+    "skinPixels": 76,
+    "skinSaturationMedian": 0.308,
+    "skinSaturationP90": 0.34375,
+    "skinMaterials": [
+      {
+        "name": "X1 露出前臂膚色",
+        "color": [
+          0.9215819835662842,
+          0.5647116303443909,
+          0.3185468018054962
+        ],
+        "encoding": "function(shader,renderer){\n      compile.call(this,shader,renderer);\n      shader.fragmentShader=shader.fragmentShader.replace('#include <encodings_fragment>',\n        'gl_FragColor = LinearTosRGB(gl_FragColor);');\n    }"
+      },
+      {
+        "name": "X1 Hand diffuse detail",
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "encoding": "function(shader,renderer){\n      compile.call(this,shader,renderer);\n      shader.fragmentShader=shader.fragmentShader.replace('#include <encodings_fragment>',\n        'gl_FragColor = LinearTosRGB(gl_FragColor);');\n    }"
+      }
+    ]
+  },
+  "errors": [],
+  "status": "passed"
+}

@@ -1,0 +1,257 @@
+{
+  "status": "diagnostic-differences-not-golden-pass",
+  "sourcePR39": "6f4a767a1c22f4e4adadbfb8497e4c0659d78196",
+  "robotChecks": {
+    "passed": 48,
+    "total": 48,
+    "failed": 0
+  },
+  "errors": [],
+  "environment": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "browser": "159.0.8154.6",
+    "playwright": "1.65.1",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)",
+    "viewport": [
+      1280,
+      900
+    ],
+    "canvas": [
+      960,
+      600
+    ],
+    "dpr": 1
+  },
+  "inputHashMatchesOriginal": true,
+  "gameplayAndFxStateMatchesOriginalIgnoringModelLabel": true,
+  "stateFrames": 828,
+  "zeroDifferenceFrames": 0,
+  "totalFrames": 28,
+  "rows": [
+    {
+      "name": "idle",
+      "frame": 30,
+      "changedPixels": 602,
+      "ratio": 0.0010451388888888889,
+      "meanAbsoluteDelta": 0.0035121527777777777,
+      "maxDelta": 205
+    },
+    {
+      "name": "walk",
+      "frame": 41,
+      "changedPixels": 1550,
+      "ratio": 0.002690972222222222,
+      "meanAbsoluteDelta": 0.03664626736111111,
+      "maxDelta": 216
+    },
+    {
+      "name": "near-target",
+      "frame": 54,
+      "changedPixels": 1075,
+      "ratio": 0.0018663194444444445,
+      "meanAbsoluteDelta": 0.012076388888888888,
+      "maxDelta": 211
+    },
+    {
+      "name": "basic-1-windup",
+      "frame": 55,
+      "changedPixels": 2693,
+      "ratio": 0.004675347222222222,
+      "meanAbsoluteDelta": 0.04608333333333333,
+      "maxDelta": 214
+    },
+    {
+      "name": "basic-1-hit",
+      "frame": 59,
+      "changedPixels": 4905,
+      "ratio": 0.008515625,
+      "meanAbsoluteDelta": 0.29248567708333334,
+      "maxDelta": 231
+    },
+    {
+      "name": "basic-2-windup",
+      "frame": 82,
+      "changedPixels": 3932,
+      "ratio": 0.006826388888888889,
+      "meanAbsoluteDelta": 0.23655729166666667,
+      "maxDelta": 219
+    },
+    {
+      "name": "basic-2-hit",
+      "frame": 86,
+      "changedPixels": 4752,
+      "ratio": 0.00825,
+      "meanAbsoluteDelta": 0.40278732638888887,
+      "maxDelta": 225
+    },
+    {
+      "name": "basic-3-windup",
+      "frame": 109,
+      "changedPixels": 3043,
+      "ratio": 0.005282986111111111,
+      "meanAbsoluteDelta": 0.06295225694444445,
+      "maxDelta": 223
+    },
+    {
+      "name": "basic-3-hit",
+      "frame": 113,
+      "changedPixels": 5306,
+      "ratio": 0.009211805555555556,
+      "meanAbsoluteDelta": 0.31658897569444444,
+      "maxDelta": 232
+    },
+    {
+      "name": "basic-4-windup",
+      "frame": 136,
+      "changedPixels": 3855,
+      "ratio": 0.0066927083333333335,
+      "meanAbsoluteDelta": 0.2097417534722222,
+      "maxDelta": 224
+    },
+    {
+      "name": "basic-4-hit",
+      "frame": 144,
+      "changedPixels": 7702,
+      "ratio": 0.013371527777777777,
+      "meanAbsoluteDelta": 0.8570933159722223,
+      "maxDelta": 228
+    },
+    {
+      "name": "smoke-start",
+      "frame": 202,
+      "changedPixels": 1298,
+      "ratio": 0.0022534722222222222,
+      "meanAbsoluteDelta": 0.02891753472222222,
+      "maxDelta": 224
+    },
+    {
+      "name": "smoke-bloom",
+      "frame": 220,
+      "changedPixels": 1397,
+      "ratio": 0.0024253472222222224,
+      "meanAbsoluteDelta": 0.0313515625,
+      "maxDelta": 201
+    },
+    {
+      "name": "smoke-sustain",
+      "frame": 280,
+      "changedPixels": 969,
+      "ratio": 0.0016822916666666666,
+      "meanAbsoluteDelta": 0.005172743055555555,
+      "maxDelta": 135
+    },
+    {
+      "name": "smoke-cleared",
+      "frame": 532,
+      "changedPixels": 1141,
+      "ratio": 0.0019809027777777776,
+      "meanAbsoluteDelta": 0.007782986111111111,
+      "maxDelta": 222
+    },
+    {
+      "name": "charge-1",
+      "frame": 570,
+      "changedPixels": 2099,
+      "ratio": 0.003644097222222222,
+      "meanAbsoluteDelta": 0.05778472222222222,
+      "maxDelta": 231
+    },
+    {
+      "name": "flurry-1-hit-1",
+      "frame": 574,
+      "changedPixels": 1437,
+      "ratio": 0.002494791666666667,
+      "meanAbsoluteDelta": 0.04846701388888889,
+      "maxDelta": 214
+    },
+    {
+      "name": "flurry-1-hit-3",
+      "frame": 589,
+      "changedPixels": 1585,
+      "ratio": 0.002751736111111111,
+      "meanAbsoluteDelta": 0.033129774305555554,
+      "maxDelta": 197
+    },
+    {
+      "name": "flurry-1-hit-6",
+      "frame": 610,
+      "changedPixels": 1470,
+      "ratio": 0.0025520833333333333,
+      "meanAbsoluteDelta": 0.03611675347222222,
+      "maxDelta": 224
+    },
+    {
+      "name": "flurry-1-recover",
+      "frame": 658,
+      "changedPixels": 865,
+      "ratio": 0.001501736111111111,
+      "meanAbsoluteDelta": 0.004924045138888889,
+      "maxDelta": 217
+    },
+    {
+      "name": "charge-2",
+      "frame": 747,
+      "changedPixels": 215,
+      "ratio": 0.0003732638888888889,
+      "meanAbsoluteDelta": 0.0010026041666666666,
+      "maxDelta": 138
+    },
+    {
+      "name": "flurry-2-hit-1",
+      "frame": 751,
+      "changedPixels": 1434,
+      "ratio": 0.0024895833333333332,
+      "meanAbsoluteDelta": 0.04986935763888889,
+      "maxDelta": 218
+    },
+    {
+      "name": "flurry-2-hit-3",
+      "frame": 758,
+      "changedPixels": 1443,
+      "ratio": 0.0025052083333333332,
+      "meanAbsoluteDelta": 0.03127126736111111,
+      "maxDelta": 214
+    },
+    {
+      "name": "flurry-2-hit-6",
+      "frame": 779,
+      "changedPixels": 1520,
+      "ratio": 0.002638888888888889,
+      "meanAbsoluteDelta": 0.038799913194444445,
+      "maxDelta": 231
+    },
+    {
+      "name": "flurry-2-recover",
+      "frame": 827,
+      "changedPixels": 962,
+      "ratio": 0.001670138888888889,
+      "meanAbsoluteDelta": 0.0056328125,
+      "maxDelta": 157
+    },
+    {
+      "name": "roll-start",
+      "frame": 828,
+      "changedPixels": 1686,
+      "ratio": 0.002927083333333333,
+      "meanAbsoluteDelta": 0.05672092013888889,
+      "maxDelta": 221
+    },
+    {
+      "name": "roll-mid",
+      "frame": 834,
+      "changedPixels": 1813,
+      "ratio": 0.0031475694444444446,
+      "meanAbsoluteDelta": 0.06450694444444445,
+      "maxDelta": 211
+    },
+    {
+      "name": "roll-recover",
+      "frame": 858,
+      "changedPixels": 1318,
+      "ratio": 0.0022881944444444443,
+      "meanAbsoluteDelta": 0.0272109375,
+      "maxDelta": 227
+    }
+  ]
+}

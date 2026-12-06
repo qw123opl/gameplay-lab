@@ -1,0 +1,218 @@
+{
+  "status": "passed",
+  "sha256": "4779a61f254b1af355137c1ccd794422003f67bdfee5e27a19b93ecc6448c6df",
+  "bytes": 2360404,
+  "checks": [
+    {
+      "name": "five objects",
+      "pass": true,
+      "detail": [
+        "FlyingSword",
+        "Body",
+        "Cape",
+        "HairTail",
+        "SleevePanels"
+      ]
+    },
+    {
+      "name": "skin joints",
+      "pass": true,
+      "detail": 63
+    },
+    {
+      "name": "FlyingSword finite positions",
+      "pass": true,
+      "detail": 16
+    },
+    {
+      "name": "FlyingSword finite positions",
+      "pass": true,
+      "detail": 16
+    },
+    {
+      "name": "meshes[0] finite positions",
+      "pass": true,
+      "detail": 11803
+    },
+    {
+      "name": "meshes[0] normalized weights",
+      "pass": true,
+      "detail": 11803
+    },
+    {
+      "name": "meshes[0] valid joints",
+      "pass": true,
+      "detail": 62
+    },
+    {
+      "name": "meshes[0] finite positions",
+      "pass": true,
+      "detail": 180
+    },
+    {
+      "name": "meshes[0] normalized weights",
+      "pass": true,
+      "detail": 180
+    },
+    {
+      "name": "meshes[0] valid joints",
+      "pass": true,
+      "detail": 37
+    },
+    {
+      "name": "meshes[0] finite positions",
+      "pass": true,
+      "detail": 368
+    },
+    {
+      "name": "meshes[0] normalized weights",
+      "pass": true,
+      "detail": 368
+    },
+    {
+      "name": "meshes[0] valid joints",
+      "pass": true,
+      "detail": 52
+    },
+    {
+      "name": "meshes[0] finite positions",
+      "pass": true,
+      "detail": 504
+    },
+    {
+      "name": "meshes[0] normalized weights",
+      "pass": true,
+      "detail": 504
+    },
+    {
+      "name": "meshes[0] valid joints",
+      "pass": true,
+      "detail": 59
+    },
+    {
+      "name": "Cape finite positions",
+      "pass": true,
+      "detail": 1698
+    },
+    {
+      "name": "Cape normalized weights",
+      "pass": true,
+      "detail": 1698
+    },
+    {
+      "name": "Cape valid joints",
+      "pass": true,
+      "detail": 7
+    },
+    {
+      "name": "HairTail finite positions",
+      "pass": true,
+      "detail": 90
+    },
+    {
+      "name": "HairTail normalized weights",
+      "pass": true,
+      "detail": 90
+    },
+    {
+      "name": "HairTail valid joints",
+      "pass": true,
+      "detail": 12
+    },
+    {
+      "name": "SleevePanels finite positions",
+      "pass": true,
+      "detail": 120
+    },
+    {
+      "name": "SleevePanels normalized weights",
+      "pass": true,
+      "detail": 120
+    },
+    {
+      "name": "SleevePanels valid joints",
+      "pass": true,
+      "detail": 54
+    },
+    {
+      "name": "triangle budget",
+      "pass": true,
+      "detail": 19639
+    },
+    {
+      "name": "required clips",
+      "pass": true,
+      "detail": [
+        "idle",
+        "sword_idle",
+        "run",
+        "dodge",
+        "attack",
+        "cast",
+        "spell_idle",
+        "jianjue"
+      ]
+    },
+    {
+      "name": "cyan sword emission",
+      "pass": true,
+      "detail": [
+        0.10000000149011612,
+        0.75,
+        1
+      ]
+    },
+    {
+      "name": "separate skin material",
+      "pass": true,
+      "detail": [
+        "X1 sword silver",
+        "X1 jade sword hilt",
+        "xian_body",
+        "X1 deep jade cuff",
+        "X1 warm porcelain skin",
+        "X1 ivory cloth",
+        "X1 jade cape",
+        "X1 white hair"
+      ]
+    },
+    {
+      "name": "animation clocks",
+      "pass": true,
+      "detail": "all sampler times strictly increasing"
+    },
+    {
+      "name": "preserved game/styles/blender/assets/assassin.glb",
+      "pass": true,
+      "detail": "cab346dcea95383b7c111cb314379d33c65445a5bde240cd019f9a45129aac5c"
+    },
+    {
+      "name": "preserved game/styles/blender/assets/assassin_baked.glb",
+      "pass": true,
+      "detail": "6c0dfde1226ab2cfd4a4d2ecbf6c77efa29db273fa8fdceb808ae84c93b0394d"
+    },
+    {
+      "name": "preserved game/styles/blender/assets/assassin_inkhat.glb",
+      "pass": true,
+      "detail": "d060e62090a5d084ab99d0bc5a44d4a99da5b839c8551a2c00142a1219314a4a"
+    },
+    {
+      "name": "preserved game/styles/blender/assets/assassin_inkhat_v4.glb",
+      "pass": true,
+      "detail": "d2d580e53f63dbf4abe839764a2a1641978df735567dd286a94ba0c77f136840"
+    },
+    {
+      "name": "preserved game/styles/blender/assets/assassin_v2.glb",
+      "pass": true,
+      "detail": "a5d225f6835899f8a8109908c30fa78e4128a86099a59bda6549e933675bb990"
+    },
+    {
+      "name": "preserved game/styles/blender/assets/assassin_v3.glb",
+      "pass": true,
+      "detail": "36303520130ea654f78628c3156d2af877471de7007e6afabf19e021a1071961"
+    }
+  ],
+  "limitations": [
+    "Structural validation does not prove anatomy, collision-free cloth, or art acceptance."
+  ]
+}

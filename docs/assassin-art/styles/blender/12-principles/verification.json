@@ -1,0 +1,27 @@
+{
+  "sourceSha256": "a5d225f6835899f8a8109908c30fa78e4128a86099a59bda6549e933675bb990",
+  "outputSha256": "36303520130ea654f78628c3156d2af877471de7007e6afabf19e021a1071961",
+  "nodesRestAndHierarchyUnchanged": true,
+  "geometryNormalsUVsWeightsBindMatricesUnchanged": true,
+  "materialsAndImagePayloadsUnchanged": true,
+  "unchangedActions": [
+    "dodge",
+    "idle",
+    "run",
+    "flurry",
+    "dashstab",
+    "backstab",
+    "chainhit",
+    "cast",
+    "charge",
+    "hurt"
+  ],
+  "bakedVsBlenderDeformationMatrixMaxError": {
+    "light": 5.543231964111328e-06,
+    "light2": 5.841255187988281e-06,
+    "finisher": 6.735324859619141e-06
+  },
+  "sampledFramesPerAction": 61,
+  "bytes": 3443904,
+  "boneCount": 60
+}

@@ -1,0 +1,88 @@
+{
+  "main": "36ce44602453a030c44e66f74a24d0ffdbc8ff17",
+  "files": [
+    {
+      "file": "game/styles/blender/assets/assassin.glb",
+      "sha256": "cab346dcea95383b7c111cb314379d33c65445a5bde240cd019f9a45129aac5c",
+      "identical": true
+    },
+    {
+      "file": "game/styles/blender/assets/assassin_v2.glb",
+      "sha256": "a5d225f6835899f8a8109908c30fa78e4128a86099a59bda6549e933675bb990",
+      "identical": true
+    },
+    {
+      "file": "game/styles/blender/assets/assassin_v3.glb",
+      "sha256": "36303520130ea654f78628c3156d2af877471de7007e6afabf19e021a1071961",
+      "identical": true
+    },
+    {
+      "file": "game/styles/blender/testkit.js",
+      "sha256": "a086c922c4532c9057ef7ee519ed7d5458b03d49e8468ca731fe30762bd1f6b4",
+      "identical": true
+    },
+    {
+      "file": "game/styles/blender/ui.js",
+      "sha256": "e97e9ed8f373d9550b311bdf0df5e3b4786fba5f966f8e645762f92cdea6771a",
+      "identical": true
+    },
+    {
+      "file": "game/styles/shared/game.js",
+      "sha256": "3a09e236dc8117e21af21481b5ab8c6023e44504a7d6cb5b13976ba015f7bdab",
+      "identical": true
+    },
+    {
+      "file": "tools/blender/verify/bot.cjs",
+      "sha256": "3ec81f8aaa357df8f1251b25e0b7391025f2bc111f24535b39e67e494b8a6fde",
+      "identical": true
+    },
+    {
+      "file": "tools/blender/verify/compare.cjs",
+      "sha256": "f344898362de2d43919ef2d73c8360d984dcf713cad4a9bfaa88a5e2e33e55d4",
+      "identical": true
+    },
+    {
+      "file": "tools/blender/verify/compare.test.cjs",
+      "sha256": "440595f1a3cb3c679e11a48d29e6fe9483175564f46f81f7fcb4f9ea0d07cc71",
+      "identical": true
+    },
+    {
+      "file": "tools/blender/verify/package.json",
+      "sha256": "27fb788ba7e0e8f6850a07ed870656dbc61ed52a95adbc567a0eb876b50fb157",
+      "identical": true
+    },
+    {
+      "file": "tools/blender/verify/package-lock.json",
+      "sha256": "3aa4b89860a337f4dc69fe04fee2602b473124a9106cc419762117b3952897c5",
+      "identical": true
+    },
+    {
+      "file": "tools/blender/build_follow_bones.py",
+      "sha256": "f78883d65280f5a0dc78dccd5fe4f51f30af18cabb223ba410128c74ad77941d",
+      "identical": true
+    },
+    {
+      "file": "tools/blender/build_principles.py",
+      "sha256": "48ee461aa5a503a02af5a01d1d86fc01410ba12149beae281cb89b133a7e193d",
+      "identical": true
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/12-principles/correction-layers.blend",
+      "sha256": "24d97f57088136c9c4202b77ead1ae70b1cdf6a619f09655400f6cf68cc68602",
+      "identical": true
+    }
+  ],
+  "functions": [
+    {
+      "name": "accessory springs",
+      "sha256": "6155b6ea67a487c756add4db86c366bfc2043b70240dfe018606c9a9fef26e57",
+      "identical": true
+    },
+    {
+      "name": "v3 phase handling",
+      "sha256": "c868ef674ac5404a7ec3a112191eac74031d51372d0f57c748d3ba4b7a875302",
+      "identical": true
+    }
+  ],
+  "baselineFiles": 58
+}

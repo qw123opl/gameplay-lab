@@ -1,0 +1,26 @@
+[
+  {
+    "case": "original-normal",
+    "commit": "20404b2252a56aec57a8a14848d8edc63c6b4335",
+    "source_hashes_match": true,
+    "changed_pixels": 0
+  },
+  {
+    "case": "original-low",
+    "commit": "20404b2252a56aec57a8a14848d8edc63c6b4335",
+    "source_hashes_match": true,
+    "changed_pixels": 0
+  },
+  {
+    "case": "inkhat-normal",
+    "commit": "20404b2252a56aec57a8a14848d8edc63c6b4335",
+    "source_hashes_match": true,
+    "changed_pixels": 0
+  },
+  {
+    "case": "inkhat-low",
+    "commit": "20404b2252a56aec57a8a14848d8edc63c6b4335",
+    "source_hashes_match": true,
+    "changed_pixels": 0
+  }
+]

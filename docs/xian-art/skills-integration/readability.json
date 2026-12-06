@@ -1,0 +1,202 @@
+[
+  {
+    "name": "point-24",
+    "fxPixels": 0,
+    "heroPixels": 2940,
+    "visibleHeroPixels": 2798,
+    "occludedHeroPixels": 2798,
+    "ratio": 0.0,
+    "contrast": 1.0,
+    "noise": 0
+  },
+  {
+    "name": "point-27",
+    "fxPixels": 3662,
+    "heroPixels": 2858,
+    "visibleHeroPixels": 2802,
+    "occludedHeroPixels": 2802,
+    "ratio": 1.281,
+    "contrast": 4.014,
+    "noise": 0
+  },
+  {
+    "name": "point-34",
+    "fxPixels": 5732,
+    "heroPixels": 2826,
+    "visibleHeroPixels": 2741,
+    "occludedHeroPixels": 2741,
+    "ratio": 2.028,
+    "contrast": 3.568,
+    "noise": 0
+  },
+  {
+    "name": "q-00",
+    "fxPixels": 5416,
+    "heroPixels": 2837,
+    "visibleHeroPixels": 412,
+    "occludedHeroPixels": 2831,
+    "ratio": 1.909,
+    "contrast": 3.86,
+    "noise": 0
+  },
+  {
+    "name": "q-03",
+    "fxPixels": 5935,
+    "heroPixels": 2840,
+    "visibleHeroPixels": 1403,
+    "occludedHeroPixels": 2841,
+    "ratio": 2.09,
+    "contrast": 3.208,
+    "noise": 0
+  },
+  {
+    "name": "q-08",
+    "fxPixels": 6568,
+    "heroPixels": 2748,
+    "visibleHeroPixels": 2750,
+    "occludedHeroPixels": 2750,
+    "ratio": 2.39,
+    "contrast": 2.808,
+    "noise": 0
+  },
+  {
+    "name": "q-15",
+    "fxPixels": 6492,
+    "heroPixels": 2823,
+    "visibleHeroPixels": 2826,
+    "occludedHeroPixels": 2826,
+    "ratio": 2.3,
+    "contrast": 2.111,
+    "noise": 0
+  },
+  {
+    "name": "q-27",
+    "fxPixels": 3438,
+    "heroPixels": 3230,
+    "visibleHeroPixels": 3184,
+    "occludedHeroPixels": 3184,
+    "ratio": 1.064,
+    "contrast": 1.229,
+    "noise": 0
+  },
+  {
+    "name": "q-57",
+    "fxPixels": 0,
+    "heroPixels": 2753,
+    "visibleHeroPixels": 2751,
+    "occludedHeroPixels": 2751,
+    "ratio": 0.0,
+    "contrast": 1.0,
+    "noise": 0
+  },
+  {
+    "name": "rain-124",
+    "fxPixels": 10795,
+    "heroPixels": 2423,
+    "visibleHeroPixels": 1827,
+    "occludedHeroPixels": 1827,
+    "ratio": 4.455,
+    "contrast": 1.798,
+    "noise": 0
+  },
+  {
+    "name": "rain-125",
+    "fxPixels": 12900,
+    "heroPixels": 2576,
+    "visibleHeroPixels": 1939,
+    "occludedHeroPixels": 1939,
+    "ratio": 5.008,
+    "contrast": 2.033,
+    "noise": 0
+  },
+  {
+    "name": "rain-126",
+    "fxPixels": 11510,
+    "heroPixels": 2546,
+    "visibleHeroPixels": 1907,
+    "occludedHeroPixels": 1907,
+    "ratio": 4.521,
+    "contrast": 1.81,
+    "noise": 0
+  },
+  {
+    "name": "rain-127",
+    "fxPixels": 11346,
+    "heroPixels": 2528,
+    "visibleHeroPixels": 1882,
+    "occludedHeroPixels": 1882,
+    "ratio": 4.488,
+    "contrast": 1.747,
+    "noise": 0
+  },
+  {
+    "name": "rain-191",
+    "fxPixels": 15467,
+    "heroPixels": 3172,
+    "visibleHeroPixels": 2070,
+    "occludedHeroPixels": 2070,
+    "ratio": 4.876,
+    "contrast": 2.754,
+    "noise": 0
+  },
+  {
+    "name": "rain-32",
+    "fxPixels": 1698,
+    "heroPixels": 2455,
+    "visibleHeroPixels": 2442,
+    "occludedHeroPixels": 2442,
+    "ratio": 0.692,
+    "contrast": 1.418,
+    "noise": 0
+  },
+  {
+    "name": "rain-47",
+    "fxPixels": 5222,
+    "heroPixels": 3071,
+    "visibleHeroPixels": 2770,
+    "occludedHeroPixels": 2770,
+    "ratio": 1.7,
+    "contrast": 1.747,
+    "noise": 0
+  },
+  {
+    "name": "rain-70",
+    "fxPixels": 11443,
+    "heroPixels": 2570,
+    "visibleHeroPixels": 2414,
+    "occludedHeroPixels": 2414,
+    "ratio": 4.453,
+    "contrast": 2.129,
+    "noise": 0
+  },
+  {
+    "name": "sweep-27",
+    "fxPixels": 0,
+    "heroPixels": 2601,
+    "visibleHeroPixels": 2564,
+    "occludedHeroPixels": 2564,
+    "ratio": 0.0,
+    "contrast": 1.0,
+    "noise": 0
+  },
+  {
+    "name": "sweep-31",
+    "fxPixels": 6495,
+    "heroPixels": 2605,
+    "visibleHeroPixels": 2589,
+    "occludedHeroPixels": 2589,
+    "ratio": 2.493,
+    "contrast": 4.448,
+    "noise": 0
+  },
+  {
+    "name": "sweep-38",
+    "fxPixels": 7416,
+    "heroPixels": 2276,
+    "visibleHeroPixels": 2234,
+    "occludedHeroPixels": 2234,
+    "ratio": 3.258,
+    "contrast": 3.558,
+    "noise": 0
+  }
+]

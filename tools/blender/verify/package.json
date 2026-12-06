@@ -1,0 +1,18 @@
+{
+  "name": "assassin-visual-verify",
+  "version": "1.0.0",
+  "private": true,
+  "description": "刺客試玩頁的固定影格機器人與畫面回歸驗收",
+  "scripts": {
+    "verify": "node suite.cjs",
+    "baseline": "node verify.cjs --create-baseline",
+    "test": "node --test *.test.cjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1",
+    "pngjs": "7.0.0"
+  }
+}

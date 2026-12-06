@@ -1,0 +1,488 @@
+{
+  "mode": "functional-only-no-pixel-baseline",
+  "model": "baked",
+  "checks": [
+    {
+      "id": "model",
+      "pass": true,
+      "detail": "正確模型、骨頭、13 動作、彈簧狀態、材質與固定時鐘"
+    },
+    {
+      "id": "fixture",
+      "pass": true,
+      "detail": "固定練習靶，3200 HP，敵人 AI 暫停；玩家招式及冷卻照原邏輯"
+    },
+    {
+      "id": "canvas:idle",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "paused-clock",
+      "pass": true,
+      "detail": "真實等待不會推進模擬"
+    },
+    {
+      "id": "canvas:walk",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "walk",
+      "pass": true,
+      "detail": "WASD 移動 2.342 世界單位"
+    },
+    {
+      "id": "canvas:near-target",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-1-windup",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-1-hit",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-2-windup",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-2-hit",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-3-windup",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-3-hit",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-4-windup",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-4-hit",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "FX03-combo",
+      "pass": true,
+      "detail": "light → light2 → light → finisher；靶損血 72.06"
+    },
+    {
+      "id": "FX03-visible",
+      "pass": true,
+      "detail": "普攻刃光確實顯示"
+    },
+    {
+      "id": "FX04-smoke",
+      "pass": true,
+      "detail": "Q 觸發煙幕、正常冷卻及致盲"
+    },
+    {
+      "id": "canvas:smoke-start",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:smoke-bloom",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:smoke-sustain",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:smoke-cleared",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "charge-1",
+      "pass": true,
+      "detail": "按住 J 30/60 秒，提示階級 1"
+    },
+    {
+      "id": "charge-glow-1",
+      "pass": true,
+      "detail": "刀刃蓄力亮光存在"
+    },
+    {
+      "id": "canvas:charge-1",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "FX05-tier-1",
+      "pass": true,
+      "detail": "亂舞 tier=1"
+    },
+    {
+      "id": "canvas:flurry-1-hit-1",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-1-hit-3",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-1-hit-6",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-1-recover",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "flurry-1-clear",
+      "pass": true,
+      "detail": "收招後蓄力光與斬痕清除"
+    },
+    {
+      "id": "flurry-1-damage",
+      "pass": true,
+      "detail": "靶損血 42.96，六次判定已記錄"
+    },
+    {
+      "id": "charge-2",
+      "pass": true,
+      "detail": "按住 J 60/60 秒，提示階級 2"
+    },
+    {
+      "id": "charge-glow-2",
+      "pass": true,
+      "detail": "刀刃蓄力亮光存在"
+    },
+    {
+      "id": "canvas:charge-2",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "FX05-tier-2",
+      "pass": true,
+      "detail": "亂舞 tier=2"
+    },
+    {
+      "id": "canvas:flurry-2-hit-1",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-2-hit-3",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-2-hit-6",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-2-recover",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "flurry-2-clear",
+      "pass": true,
+      "detail": "收招後蓄力光與斬痕清除"
+    },
+    {
+      "id": "flurry-2-damage",
+      "pass": true,
+      "detail": "靶損血 39.62，六次判定已記錄"
+    },
+    {
+      "id": "roll-start",
+      "pass": true,
+      "detail": "K + A 啟動翻滾"
+    },
+    {
+      "id": "canvas:roll-start",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:roll-mid",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:roll-recover",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "roll-distance",
+      "pass": true,
+      "detail": "翻滾位移 4.083"
+    },
+    {
+      "id": "fixed-step",
+      "pass": true,
+      "detail": "每一步固定 1/60 秒"
+    },
+    {
+      "id": "runtime-errors",
+      "pass": true,
+      "detail": "沒有頁面或請求錯誤"
+    }
+  ],
+  "captures": [
+    {
+      "name": "idle",
+      "frame": 30,
+      "sha256": "e153217283e9c35cda85097a2b921b1fd9bc3500fde6b182e2ff586b6afd7800",
+      "spring": []
+    },
+    {
+      "name": "walk",
+      "frame": 41,
+      "sha256": "b9e933896393946fb0491d4ecb47922a9136f1a6ecaf7ce154388310ef11359a",
+      "spring": []
+    },
+    {
+      "name": "near-target",
+      "frame": 54,
+      "sha256": "c25a577f7b0ee6d74f83543db8c4b9971a711d163970246ab3c57111fc962e29",
+      "spring": []
+    },
+    {
+      "name": "basic-1-windup",
+      "frame": 55,
+      "sha256": "90162915aff8f6bed47ad77f68b36afbb7468122d730eb656e70f852848a54b6",
+      "spring": []
+    },
+    {
+      "name": "basic-1-hit",
+      "frame": 59,
+      "sha256": "a1121133c1696ee799c1310ab92574eb64e03f179c5b18dc80e262edc3377450",
+      "spring": []
+    },
+    {
+      "name": "basic-2-windup",
+      "frame": 82,
+      "sha256": "7fe2457f10a8be89a51098450ae669fedfe169ffdfa3277501b03111251addcb",
+      "spring": []
+    },
+    {
+      "name": "basic-2-hit",
+      "frame": 86,
+      "sha256": "1e51cf6e6e5f5906bd3c29af5df396ac74a7df82d1ccca61e9cc5a31b11fa29f",
+      "spring": []
+    },
+    {
+      "name": "basic-3-windup",
+      "frame": 109,
+      "sha256": "18d4db3bce4977e90894de6c927c1cc2dc0954a5e679cb79bdbcdd74d5d28207",
+      "spring": []
+    },
+    {
+      "name": "basic-3-hit",
+      "frame": 113,
+      "sha256": "233aef63ff700f686c96f6a94bffd0531cbe67ec1a61b76291d9b8f0004ba8b4",
+      "spring": []
+    },
+    {
+      "name": "basic-4-windup",
+      "frame": 136,
+      "sha256": "b49563a022e363ee2409856feb46580d4ed4d9d810b6bf1aa2ca6457317f76de",
+      "spring": []
+    },
+    {
+      "name": "basic-4-hit",
+      "frame": 144,
+      "sha256": "abb828f7d568e2477569a3516885f8ae8e27077cbd99f32f5e598b88c68ff96c",
+      "spring": []
+    },
+    {
+      "name": "smoke-start",
+      "frame": 202,
+      "sha256": "ed02013df86c00d9a429ca03becd621a3a433c6a090b3a28b1464f4950eb8110",
+      "spring": []
+    },
+    {
+      "name": "smoke-bloom",
+      "frame": 220,
+      "sha256": "aad063b2b9ef70bb8df33449e8145fce961c959ddfadf87714ca12092fbda890",
+      "spring": []
+    },
+    {
+      "name": "smoke-sustain",
+      "frame": 280,
+      "sha256": "03970872219bc53db3792aac679851815accda5f1978aee60ae149006506a15f",
+      "spring": []
+    },
+    {
+      "name": "smoke-cleared",
+      "frame": 532,
+      "sha256": "b1f3216a069380387ae25203310cd2267c37f041fce690c1e371b55b1c2a9e43",
+      "spring": []
+    },
+    {
+      "name": "charge-1",
+      "frame": 570,
+      "sha256": "3792a9ba7c24d3807c877e99242e0c3883d5e8c6d99459c0c0f9365a5cea23a5",
+      "spring": []
+    },
+    {
+      "name": "flurry-1-hit-1",
+      "frame": 574,
+      "sha256": "340f8a1b460460dc6b4ba9ecdcc6f5694e5b96d2c7ee46610917d8be16dff03b",
+      "spring": []
+    },
+    {
+      "name": "flurry-1-hit-3",
+      "frame": 589,
+      "sha256": "d9722dc4d465324b0119321ee5bdb6a25c0a8c7b11e366416d39c3639f271bd8",
+      "spring": []
+    },
+    {
+      "name": "flurry-1-hit-6",
+      "frame": 610,
+      "sha256": "e8f3ed9b74529772573b185016fa3051c7aafd118b63d4056bf3e03cd0b11b8b",
+      "spring": []
+    },
+    {
+      "name": "flurry-1-recover",
+      "frame": 658,
+      "sha256": "c92a9e2d4670b0742330f786b0d3a87c682316a639f7bab39f6a12a81dcd1fed",
+      "spring": []
+    },
+    {
+      "name": "charge-2",
+      "frame": 747,
+      "sha256": "2456a662db982edff19c6db5dd21bcc2f68fd6c174c65c5c60b3946e3e116c3d",
+      "spring": []
+    },
+    {
+      "name": "flurry-2-hit-1",
+      "frame": 751,
+      "sha256": "e38f4773bab953b746faa76f948a9b8a904175c286bb618a014f46640657797e",
+      "spring": []
+    },
+    {
+      "name": "flurry-2-hit-3",
+      "frame": 758,
+      "sha256": "a991e8daac7fdc8891444b481693f9087d8c689d063453a727ebacca8f15e4bc",
+      "spring": []
+    },
+    {
+      "name": "flurry-2-hit-6",
+      "frame": 779,
+      "sha256": "7d8f9147fb863eca3348eaba5628399cc19cc100f3759d44d83d53604e40b2fd",
+      "spring": []
+    },
+    {
+      "name": "flurry-2-recover",
+      "frame": 827,
+      "sha256": "f2f78f15e5fb5c34ec987c099a184cf96a946e0882c512b67d730baeef6355f2",
+      "spring": []
+    },
+    {
+      "name": "roll-start",
+      "frame": 828,
+      "sha256": "f3fefa0208d310b83596c9d18c5e7652d2b415198cd524f69062973ce36981df",
+      "spring": []
+    },
+    {
+      "name": "roll-mid",
+      "frame": 834,
+      "sha256": "3803e2c7ff94134802c40a88acb12108f50ff1b243bbe62d8d6e8b91b3defdf2",
+      "spring": []
+    },
+    {
+      "name": "roll-recover",
+      "frame": 858,
+      "sha256": "73e923cabd311cf9e9d997f49edbc9ed0e597254cc661eeef9d3935b059300bb",
+      "spring": []
+    }
+  ],
+  "errors": [],
+  "sources": {
+    "game/styles/blender/index.html": "e35115150269434b7a86dbdb86a0002011ac22af5f360297f381a982b005ce63",
+    "game/styles/blender/character.js": "396c8bbeef780810b8f021a82f6048c42b15c3c2a260be79922f399409ede395",
+    "game/styles/blender/testkit.js": "a086c922c4532c9057ef7ee519ed7d5458b03d49e8468ca731fe30762bd1f6b4",
+    "game/styles/blender/fx.js": "218f7d62bd7e19db7eec9c1096529416ac706752668802244f4811aae23ded6e",
+    "game/styles/shared/game.js": "3a09e236dc8117e21af21481b5ab8c6023e44504a7d6cb5b13976ba015f7bdab",
+    "tools/blender/verify/bot.cjs": "3ec81f8aaa357df8f1251b25e0b7391025f2bc111f24535b39e67e494b8a6fde",
+    "tools/blender/verify/compare.cjs": "f344898362de2d43919ef2d73c8360d984dcf713cad4a9bfaa88a5e2e33e55d4",
+    "game/styles/blender/assets/assassin_baked.glb": "6c0dfde1226ab2cfd4a4d2ecbf6c77efa29db273fa8fdceb808ae84c93b0394d",
+    "docs/assassin-art/styles/blender/play-standalone.html": "59a8d5e6d27738645448ac6cbe6adf61e7d0ef837a37d64e534038f98a584498"
+  },
+  "loaded": {
+    "model": "baked",
+    "anim": {
+      "actions": [
+        "dodge",
+        "finisher",
+        "idle",
+        "light",
+        "run",
+        "light2",
+        "flurry",
+        "dashstab",
+        "backstab",
+        "chainhit",
+        "cast",
+        "charge",
+        "hurt"
+      ],
+      "bones": 57,
+      "bytes": 3950356,
+      "tris": 18237,
+      "meshes": 4,
+      "bodyTris": 17201,
+      "bodySkinned": true,
+      "model": "baked"
+    },
+    "unlit": true,
+    "deterministic": true,
+    "follow": false,
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)"
+  },
+  "bot": {
+    "frames": 858,
+    "seconds": 14.3,
+    "travel": 2.342011473305493,
+    "rolled": 4.083310550817776,
+    "combo": [
+      "light",
+      "light2",
+      "light",
+      "finisher"
+    ],
+    "damage": 154.64399999999796
+  },
+  "traceSha256": "47c506023b629eede7942948b56047f3700d08bda3121b0ef495b700b1b69c7a",
+  "inputSha256": "56fa5095a612fefbe0cd1360b18a2397bc9009044bc9d67958226256c50971f9",
+  "score": {
+    "passed": 49,
+    "total": 49
+  },
+  "status": "functional-passed",
+  "limitations": [
+    "沒有已審核像素基準，非正式畫面回歸通過。",
+    "Chromium SwiftShader，不代表原生 GPU 效能。"
+  ]
+}

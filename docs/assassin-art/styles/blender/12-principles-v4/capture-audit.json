@@ -1,0 +1,27 @@
+{
+  "run": {
+    "frames": 144,
+    "sameGameState": true,
+    "candidateOverride": false,
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+    "maxAnkleWorldPositionDifference": 0.0
+  },
+  "dodge": {
+    "frames": 72,
+    "sameGameState": true,
+    "candidateOverride": false,
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+  },
+  "flurry": {
+    "frames": 144,
+    "sameGameState": true,
+    "candidateOverride": false,
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+  },
+  "light2": {
+    "frames": 72,
+    "sameGameState": true,
+    "candidateOverride": false,
+    "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+  }
+}

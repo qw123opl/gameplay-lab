@@ -1,0 +1,68 @@
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><title>輕解謎互動 Demo</title>
+<style>html,body{margin:0;background:#0e1016;overflow:hidden}canvas{display:block;margin:0 auto}
+#back{display:block;width:960px;margin:6px auto;color:#7aa2ff;font:13px sans-serif}</style></head><body>
+<canvas id="c" width="960" height="600"></canvas><a id="back" href="../">← 回目錄</a>
+<script>
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const W=960,H=600,FONT='"Noto Sans CJK TC","PingFang TC","Microsoft JhengHei",sans-serif';
+const keys={};const ORDER=['green','red','blue'];const CN={red:'紅',blue:'藍',green:'綠'},COL={red:'#e0505a',blue:'#4f8cff',green:'#4fd67a'};
+let P,objs,walls,S,msg,msgT,lastT=performance.now(),flash=0,shake=0,parts=[];
+function reset(){P={x:120,y:320,r:15,vx:0,vy:0};
+ S={read:false,seq:[],chestOpen:false,hasKey:false,doorOpen:false,win:false,t0:performance.now(),tWin:0};
+ objs=[{id:'tablet',x:150,y:130,name:'石碑'},
+  {id:'sw',c:'red',x:290,y:470,name:'紅色開關',on:false},{id:'sw',c:'blue',x:440,y:470,name:'藍色開關',on:false},{id:'sw',c:'green',x:590,y:470,name:'綠色開關',on:false},
+  {id:'chest',x:580,y:140,name:'寶箱'},{id:'door',x:740,y:300,name:'鐵門'}];
+ walls=[{x:0,y:40,w:W,h:16},{x:0,y:H-16,w:W,h:16},{x:0,y:40,w:16,h:H},{x:W-16,y:40,w:16,h:H},{x:728,y:40,w:24,h:220},{x:728,y:340,w:24,h:H-340}];
+ say('探索房間吧！先去讀讀左上角的石碑。')}
+function say(t){msg=t;msgT=4}
+addEventListener('keydown',e=>{keys[e.code]=1;if(e.code==='KeyE')interact(near());if(e.code==='KeyR')reset()});addEventListener('keyup',e=>keys[e.code]=0);
+cv.addEventListener('mousedown',e=>{const b=cv.getBoundingClientRect(),mx=(e.clientX-b.left)*W/b.width,my=(e.clientY-b.top)*H/b.height;
+ const o=objs.find(o=>Math.hypot(o.x-mx,o.y-my)<36);if(!o)return;if(Math.hypot(o.x-P.x,o.y-P.y)<75)interact(o);else say(`${o.name}太遠了，走近一點再互動。`)});
+function near(){let best=null,bd=75;for(const o of objs){const d=Math.hypot(o.x-P.x,o.y-P.y);if(d<bd){bd=d;best=o}}return best}
+function burst(x,y,c,n){for(let i=0;i<n;i++){const a=Math.random()*6.28,s=60+Math.random()*200;parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,t:0,life:.5,c})}}
+function interact(o){if(!o||S.win)return;
+ if(o.id==='tablet'){S.read=true;say('石碑：「先如森林，再如烈火，終歸深海。」（綠 → 紅 → 藍）')}
+ else if(o.id==='sw'){if(S.chestOpen){say('機關已經解開了。');return}if(o.on){say('這個開關已經拉下了。');return}
+  o.on=true;S.seq.push(o.c);burst(o.x,o.y,COL[o.c],10);const i=S.seq.length-1;
+  if(S.seq[i]!==ORDER[i]){say(`喀…順序不對！開關全部彈回原位。${S.read?'':'（也許石碑有提示）'}`);shake=8;flash=.25;
+   setTimeout(()=>{objs.forEach(s=>{if(s.id==='sw')s.on=false});S.seq=[]},350)}
+  else if(S.seq.length===3){S.chestOpen=true;say('喀嚓！遠處傳來機關聲，寶箱的鎖打開了。');burst(580,140,'#ffd25a',30)}
+  else say(`${CN[o.c]}色開關拉下了（${S.seq.length}/3）。`)}
+ else if(o.id==='chest'){if(!S.chestOpen)say('寶箱被機關鎖住了，打不開。');else if(!S.hasKey){S.hasKey=true;say('獲得【鐵門鑰匙】！去開右邊的門。');burst(o.x,o.y,'#ffd25a',24)}else say('寶箱空了。')}
+ else if(o.id==='door'){if(S.doorOpen)say('門已經開了，往右走出去！');else if(S.hasKey){S.doorOpen=true;say('鑰匙轉動…鐵門打開了！');shake=5;burst(o.x,o.y,'#cfd6e4',20)}else say('鐵門鎖著，需要鑰匙。')}}
+function blocked(x,y){const ws=S.doorOpen?walls:walls.concat([{x:728,y:260,w:24,h:80}]);
+ const solid=ws.concat(objs.filter(o=>o.id!=='door').map(o=>({x:o.x-20,y:o.y-20,w:40,h:40})));
+ return solid.some(w=>x+P.r>w.x&&x-P.r<w.x+w.w&&y+P.r>w.y&&y-P.r<w.y+w.h)}
+function update(dt){if(S.win){for(const p of parts){p.t+=dt;p.x+=p.vx*dt;p.y+=p.vy*dt}parts=parts.filter(p=>p.t<p.life);return}let ix=(keys.KeyD||keys.ArrowRight?1:0)-(keys.KeyA||keys.ArrowLeft?1:0),iy=(keys.KeyS||keys.ArrowDown?1:0)-(keys.KeyW||keys.ArrowUp?1:0);
+ const l=Math.hypot(ix,iy);if(l){ix/=l;iy/=l}P.vx+=(ix*220-P.vx)*Math.min(1,dt*14);P.vy+=(iy*220-P.vy)*Math.min(1,dt*14);
+ const nx=P.x+P.vx*dt;if(!blocked(nx,P.y))P.x=nx;else P.vx=0;const ny=P.y+P.vy*dt;if(!blocked(P.x,ny))P.y=ny;else P.vy=0;
+ if(P.x>850){S.win=true;S.tWin=(performance.now()-S.t0)/1000;burst(P.x,P.y,'#ffd25a',60)}
+ msgT-=dt;flash-=dt;shake*=Math.pow(.001,dt);for(const p of parts){p.t+=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=.9;p.vy*=.9}parts=parts.filter(p=>p.t<p.life)}
+function draw(){ctx.save();ctx.fillStyle='#1a1e28';ctx.fillRect(0,0,W,H);if(shake>.3)ctx.translate((Math.random()-.5)*shake*2,(Math.random()-.5)*shake*2);
+ ctx.fillStyle='#1f2431';for(let x=16;x<728;x+=48)for(let y=56;y<H-16;y+=48)if(((x+y)/48|0)%2)ctx.fillRect(x,y,48,48);
+ ctx.fillStyle='#22302a';ctx.fillRect(752,56,W-768,H-72);ctx.fillStyle='#ffd25a33';ctx.fillRect(850,56,W-866,H-72);
+ ctx.fillStyle='#ffd25a';ctx.font='bold 20px '+FONT;ctx.textAlign='center';ctx.fillText('出口',895,305);
+ ctx.fillStyle='#3a4256';for(const w of walls)ctx.fillRect(w.x,w.y,w.w,w.h);
+ const n=near();
+ for(const o of objs){ctx.save();ctx.translate(o.x,o.y);
+  if(o.id==='tablet'){ctx.fillStyle='#8a90a0';ctx.fillRect(-18,-26,36,46);ctx.fillStyle='#5c6272';for(let i=0;i<3;i++)ctx.fillRect(-11,-16+i*10,22,3)}
+  else if(o.id==='sw'){ctx.fillStyle='#2b303d';ctx.fillRect(-18,-18,36,36);ctx.fillStyle=COL[o.c];ctx.globalAlpha=o.on?1:.45;ctx.fillRect(-12,-12,24,24);ctx.globalAlpha=1;
+   ctx.strokeStyle='#ddd';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(o.on?10:-10,o.on?16:-16);ctx.stroke()}
+  else if(o.id==='chest'){ctx.fillStyle='#8a5a2b';ctx.fillRect(-20,-12,40,26);ctx.fillStyle=S.chestOpen?'#a0703a':'#6e4520';ctx.fillRect(-20,S.hasKey||S.chestOpen?-26:-18,40,S.chestOpen?8:8);
+   ctx.fillStyle=S.chestOpen?'#6be38a':'#e05050';ctx.fillRect(-4,-6,8,8)}
+  else if(o.id==='door'){if(!S.doorOpen){ctx.fillStyle='#6b7488';ctx.fillRect(-12,-40,24,80);ctx.fillStyle='#ffd25a';ctx.fillRect(-4,-4,8,8)}else{ctx.fillStyle='#6b748855';ctx.fillRect(-12,-40,24,8);ctx.fillRect(-12,32,24,8)}}
+  ctx.restore();
+  if(o===n&&!S.win){ctx.strokeStyle='#ffffffaa';ctx.lineWidth=2;ctx.setLineDash([5,4]);ctx.strokeRect(o.x-28,o.y-34,56,64);ctx.setLineDash([]);
+   ctx.fillStyle='#000c';ctx.fillRect(o.x-56,o.y-62,112,22);ctx.fillStyle='#fff';ctx.font='14px '+FONT;ctx.textAlign='center';ctx.fillText(`[E] ${o.name}`,o.x,o.y-46)}}
+ ctx.fillStyle='#5aa0ff';ctx.beginPath();ctx.arc(P.x,P.y,P.r,0,7);ctx.fill();if(S.hasKey){ctx.fillStyle='#ffd25a';ctx.beginPath();ctx.arc(P.x+12,P.y-14,5,0,7);ctx.fill()}
+ for(const p of parts){ctx.globalAlpha=1-p.t/p.life;ctx.fillStyle=p.c;ctx.fillRect(p.x-2,p.y-2,4,4)}ctx.globalAlpha=1;
+ ctx.restore();if(flash>0){ctx.fillStyle=`rgba(220,60,60,${flash})`;ctx.fillRect(0,0,W,H)}
+ ctx.fillStyle='#000b';ctx.fillRect(0,0,W,40);ctx.font='15px '+FONT;ctx.fillStyle='#e8e8ee';ctx.textAlign='left';
+ ctx.fillText('輕解謎｜WASD 移動　E/點擊 互動　R 重來',14,25);
+ ctx.textAlign='right';ctx.fillText(`開關 ${S.seq.map(c=>CN[c]).join('→')||'—'}　鑰匙 ${S.hasKey?'✔':'✘'}`,W-14,25);
+ if(msgT>0&&!S.win){ctx.font='16px '+FONT;const w=ctx.measureText(msg).width+30;ctx.globalAlpha=Math.min(1,msgT*2);ctx.fillStyle='#000d';ctx.fillRect(W/2-w/2,H-64,w,34);ctx.fillStyle='#fff';ctx.textAlign='center';ctx.fillText(msg,W/2,H-41);ctx.globalAlpha=1}
+ if(S.win){ctx.fillStyle='#000a';ctx.fillRect(0,0,W,H);ctx.textAlign='center';ctx.fillStyle='#ffd25a';ctx.font='bold 48px '+FONT;ctx.fillText('★ 過關！ ★',W/2,H/2-10);
+  ctx.fillStyle='#fff';ctx.font='18px '+FONT;ctx.fillText(`用時 ${S.tWin.toFixed(1)} 秒　按 R 再玩一次`,W/2,H/2+30)}}
+function loop(t){const dt=Math.min(.033,(t-lastT)/1000);lastT=t;update(dt);draw();requestAnimationFrame(loop)}
+reset();requestAnimationFrame(loop);
+</script></body></html>

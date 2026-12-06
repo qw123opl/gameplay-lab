@@ -1,0 +1,72 @@
+{
+  "schema": 1,
+  "runId": "2026-12-02T12-11-01-538Z",
+  "status": "passed",
+  "shading": "standard",
+  "cases": [
+    {
+      "model": "original",
+      "quality": "normal",
+      "pass": true,
+      "status": "passed",
+      "exitCode": 0,
+      "captures": 28,
+      "changedPixels": 0,
+      "score": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "report": "original-normal/report.md",
+      "json": "original-normal/report.json"
+    },
+    {
+      "model": "original",
+      "quality": "low",
+      "pass": true,
+      "status": "passed",
+      "exitCode": 0,
+      "captures": 28,
+      "changedPixels": 0,
+      "score": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "report": "original-low/report.md",
+      "json": "original-low/report.json"
+    },
+    {
+      "model": "inkhat",
+      "quality": "normal",
+      "pass": true,
+      "status": "passed",
+      "exitCode": 0,
+      "captures": 28,
+      "changedPixels": 0,
+      "score": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "report": "inkhat-normal/report.md",
+      "json": "inkhat-normal/report.json"
+    },
+    {
+      "model": "inkhat",
+      "quality": "low",
+      "pass": true,
+      "status": "passed",
+      "exitCode": 0,
+      "captures": 28,
+      "changedPixels": 0,
+      "score": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "report": "inkhat-low/report.md",
+      "json": "inkhat-low/report.json"
+    }
+  ]
+}

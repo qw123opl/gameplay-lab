@@ -1,0 +1,56 @@
+{
+  "sources": {
+    "r5-animation-v1/idle.blend": "d32926eff3a3bd8d22bfa5d525c5f40da96a92fcb4a399a86dad05d3bedabaaa",
+    "r5-animation-v1/walk.blend": "9246f2ec340c60ed3cc5ea4a3fe8c46d23dc8b62ae1a695dfbfad53bf13f3977",
+    "r5-animation-v1/thrust-ground.blend": "46b85698dae83b14f8dae6586786cd4d1afc6a3cc4d59543b48d199605c6a296",
+    "r6-animation-v2/sweep-v3.blend": "94d7bbcd72185ad18dc638328881a5b50980805300aefc59c30a4725baa802a2",
+    "r7-animation-v5/rain.blend": "a56a2c975099b3bcbb0afe739d99350dd7ef30a80998bb28327069c6fe855748",
+    "r6-animation-v2/recall-v3.blend": "2b93f60a84cbe81cb486e47701fb7b34c7da25a08a0a2b0c0592b5a4453f791d",
+    "r6-animation-v2/dodge.blend": "13db4875afe5dcc4d4468019300453fb48bbebe9bcfb38e9f98a3da86f687f0d",
+    "r6-animation-v2/charge-cover.blend": "4b3f784f15dc1b3f99535e4b4cf710b1b0a853fef9ce02cc738d225c4f504101",
+    "r6-animation-v2/charge-loop-cover.blend": "c9950f9e2deae79f269e6af0dabdbbf34f86f4b817d56ec2b5a0920b424fcc68"
+  },
+  "before_triangles": {
+    "Robe.Front.L": 2432,
+    "Robe.Front.R": 2432,
+    "Robe.Back.L": 2432,
+    "Robe.Back.R": 2432,
+    "Sleeve.L": 2496,
+    "Sleeve.R": 2496,
+    "FlyingSword": 52,
+    "Body": 88773,
+    "Cape": 3844,
+    "HairTail": 3676
+  },
+  "triangles": {
+    "Robe.Front.L": 500,
+    "Robe.Front.R": 500,
+    "Robe.Back.L": 500,
+    "Robe.Back.R": 500,
+    "Sleeve.L": 500,
+    "Sleeve.R": 500,
+    "FlyingSword": 52,
+    "Body": 14347,
+    "Cape": 900,
+    "HairTail": 700
+  },
+  "total_triangles": 18999,
+  "preserved_hand_vertices": 4195,
+  "preserved_hand_triangles": 8308,
+  "bones": 91,
+  "clips": {
+    "idle": 4.0,
+    "walk": 1.4,
+    "point": 2.0,
+    "sweep": 2.2,
+    "rain": 1.5,
+    "recall": 2.0,
+    "brush": 1.8,
+    "charge_enter": 0.3,
+    "charge_loop": 2.0,
+    "charge_exit": 0.3
+  },
+  "glide": "Extra walk_glide bakes backward cloth drag; no runtime springs",
+  "point": "Undo review-only -65 degree staging yaw",
+  "recall": "Remove 0.3s review-only outbound pre-roll; runtime starts at actual remote sword position"
+}

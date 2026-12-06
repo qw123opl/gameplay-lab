@@ -1,0 +1,29 @@
+{
+  "tool": "builtin image_gen",
+  "files": [
+    {
+      "path": "final/x1-construction-v1.png",
+      "sha256": "19d8ab3ad9444f506f47040f75424ab381045c95003dab1c1f5d22acc4d1c671"
+    },
+    {
+      "path": "final/x1-construction-v2.png",
+      "sha256": "fc3cd904e2b4b31c04e8c092f3d9280cc76531f5b3d0c55d8cd4c44f72c63d57"
+    },
+    {
+      "path": "final/prompt-final.txt",
+      "sha256": "59620b1f61512f1c1f135101dbd82a426e64b14820d175407700d29bccb52d98"
+    },
+    {
+      "path": "final/prompt-sleeve-v2.txt",
+      "sha256": "b2aaf4adce3847fb4f8a877b8162a88194f026d65bfa115b465485fee1411a04"
+    },
+    {
+      "path": "tripo-inputs/x1-body-front.png",
+      "sha256": "507ee3141f53d99816a7f054e178acd814caaa61c758367f2cca2416f2b50015"
+    },
+    {
+      "path": "tripo-inputs/prompt-body-front.txt",
+      "sha256": "79e4f14c7ecb317f897f4cb06b14929c38bb728f1b7c76ae2c1c65cf4bfeb7ba"
+    }
+  ]
+}

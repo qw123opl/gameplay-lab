@@ -1,0 +1,57 @@
+{
+  "source_v2_sha256": "3f0530c38d86a60e28fc93ad0260cd2ce18cdc37c1629335ae70e252f925f2ec",
+  "design_sources": {
+    "q01.blend": "09282c4c87d1e9e6735e3ea82fef3aba657b52cd2e774ce3c3a876dae374772c",
+    "q02.blend": "daaa63d3378f5b2347a35e109a9e3d7249d92f9e416ce290673c52ba440da319",
+    "q03.blend": "ddfec8d0350ef6b25d91d4eabb8dffe7169bb949772868a9f0c6cb8f4969e672",
+    "q04.blend": "9799662090f0154ce84b2ef20ba4df05bf78b1be012fc314a15d01043c7072b3",
+    "q05.blend": "92a8b0ab48aeec84a96329b41a72e95d49048538507ad6442bdb010330cddaf5",
+    "q06.blend": "7dced8f595ad293e997510ea156bfdf0077a5603d1ce44f890d272bdfee79cd1"
+  },
+  "spring_hz": 240,
+  "sample_fps": 60,
+  "duration": 1.6,
+  "runtime_offset": 0.22,
+  "keys": [
+    [
+      0.0,
+      0
+    ],
+    [
+      0.1,
+      1
+    ],
+    [
+      0.16,
+      2
+    ],
+    [
+      0.22,
+      3
+    ],
+    [
+      0.3,
+      4
+    ],
+    [
+      0.42,
+      5
+    ],
+    [
+      0.92,
+      6
+    ],
+    [
+      1.3,
+      0
+    ],
+    [
+      1.6,
+      0
+    ]
+  ],
+  "bytes": 7552336,
+  "sha256": "ecfb95725a2b3035c98a16a8be475e0106673f7320d13dc0bafd95af1544995f",
+  "base_binary_preserved": true,
+  "previous_clips_preserved": true
+}

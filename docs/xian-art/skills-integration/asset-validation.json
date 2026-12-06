@@ -1,0 +1,1447 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "name": "unchanged nodes",
+      "pass": true,
+      "detail": "exact JSON equality"
+    },
+    {
+      "name": "unchanged meshes",
+      "pass": true,
+      "detail": "exact JSON equality"
+    },
+    {
+      "name": "unchanged skins",
+      "pass": true,
+      "detail": "exact JSON equality"
+    },
+    {
+      "name": "unchanged materials",
+      "pass": true,
+      "detail": "exact JSON equality"
+    },
+    {
+      "name": "unchanged textures",
+      "pass": true,
+      "detail": "exact JSON equality"
+    },
+    {
+      "name": "unchanged images",
+      "pass": true,
+      "detail": "exact JSON equality"
+    },
+    {
+      "name": "original binary",
+      "pass": true,
+      "detail": 6849944
+    },
+    {
+      "name": "original animation channels",
+      "pass": true,
+      "detail": 11
+    },
+    {
+      "name": "merge clip",
+      "pass": true,
+      "detail": "merge"
+    },
+    {
+      "name": "finite {'node': 0, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 0, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 91, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 91, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 91, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 90, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 90, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 90, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 65, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 65, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 65, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 64, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 64, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 64, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 63, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 63, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 63, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 3, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 3, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 3, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 2, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 2, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 2, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 1, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 1, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 1, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 8, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 8, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 8, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 7, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 7, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 7, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 6, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 6, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 6, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 5, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 5, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 5, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 4, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 4, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 4, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 35, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 35, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 35, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 34, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 34, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 34, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 33, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 33, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 33, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 24, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 24, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 24, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 11, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 11, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 11, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 10, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 10, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 10, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 9, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 9, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 9, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 14, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 14, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 14, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 13, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 13, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 13, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 12, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 12, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 12, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 17, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 17, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 17, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 16, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 16, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 16, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 15, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 15, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 15, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 20, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 20, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 20, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 19, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 19, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 19, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 18, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 18, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 18, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 23, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 23, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 23, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 22, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 22, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 22, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 21, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 21, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 21, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 26, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 26, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 26, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 25, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 25, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 25, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 29, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 29, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 29, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 28, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 28, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 28, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 27, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 27, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 27, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 32, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 32, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 32, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 31, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 31, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 31, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 30, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 30, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 30, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 62, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 62, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 62, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 61, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 61, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 61, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 60, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 60, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 60, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 51, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 51, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 51, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 38, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 38, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 38, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 37, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 37, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 37, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 36, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 36, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 36, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 41, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 41, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 41, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 40, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 40, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 40, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 39, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 39, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 39, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 44, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 44, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 44, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 43, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 43, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 43, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 42, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 42, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 42, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 47, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 47, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 47, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 46, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 46, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 46, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 45, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 45, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 45, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 50, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 50, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 50, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 49, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 49, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 49, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 48, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 48, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 48, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 53, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 53, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 53, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 52, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 52, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 52, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 56, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 56, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 56, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 55, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 55, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 55, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 54, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 54, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 54, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 59, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 59, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 59, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 58, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 58, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 58, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 57, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 57, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 57, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 69, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 69, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 69, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 68, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 68, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 68, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 67, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 67, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 67, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 66, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 66, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 66, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 73, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 73, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 73, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 72, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 72, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 72, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 71, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 71, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 71, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 70, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 70, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 70, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 77, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 77, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 77, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 76, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 76, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 76, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 75, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 75, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 75, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 74, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 74, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 74, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 81, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 81, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 81, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 80, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 80, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 80, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 79, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 79, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 79, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 78, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 78, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 78, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 85, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 85, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 85, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 84, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 84, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 84, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 83, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 83, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 83, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 82, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 82, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 82, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 89, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 89, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 89, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 88, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 88, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 88, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 87, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 87, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 87, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 86, 'path': 'translation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 86, 'path': 'rotation'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "finite {'node': 86, 'path': 'scale'}",
+      "pass": true,
+      "detail": "finite"
+    },
+    {
+      "name": "idle start and end",
+      "pass": true,
+      "detail": 2.086162567138672e-07
+    },
+    {
+      "name": "1.6 second duration",
+      "pass": true,
+      "detail": 1.600000023841858
+    },
+    {
+      "name": "one sword",
+      "pass": true,
+      "detail": "one animated prop"
+    },
+    {
+      "name": "bounded asset growth",
+      "pass": true,
+      "detail": 133336
+    }
+  ],
+  "bytes": 7552336,
+  "sha256": "ecfb95725a2b3035c98a16a8be475e0106673f7320d13dc0bafd95af1544995f"
+}

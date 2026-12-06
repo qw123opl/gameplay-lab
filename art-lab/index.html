@@ -1,0 +1,736 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>赤綾美術風格樣張</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap">
+<style>
+/* 版面：上方標題＋風格切換；中間「畫面 + 風格說明」雙欄（窄螢幕堆疊）；下方總覽、判斷維度、做不到的清單 */
+:root{
+ --bg:#17161b;--panel:#211f27;--line:#36333f;--fg:#ebe5d6;--muted:#a7a1b0;
+ --accent:#cfa64e;--ok:#86c493;--warn:#e2b24c;--no:#8e8a97;
+ --display:"Noto Serif TC","Songti TC","PMingLiU",serif;
+ --body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+ color-scheme:dark;
+}
+html,body{background:var(--bg);color:var(--fg)}
+body{font-family:var(--body);font-size:15px;line-height:1.65;margin:0}
+.wrap{max-width:1280px;margin:0 auto;padding-block:20px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:22px}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(26px,4vw,38px);margin:0;letter-spacing:.04em;text-wrap:balance}
+h2{font-family:var(--display);font-weight:900;font-size:22px;margin:0;text-wrap:balance}
+h3{font-size:16px;margin:0}
+p{margin:0}
+.lede{color:var(--muted);max-width:68ch}
+.lede b{color:var(--fg)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bar .sep{width:1px;height:26px;background:var(--line);margin:0 6px}
+button{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer}
+button:hover{border-color:var(--accent)}
+button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--accent);color:#1a160c;border-color:var(--accent);font-weight:700}
+kbd{font-family:ui-monospace,monospace;font-size:12px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:0 5px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:18px;align-items:start}
+@media (max-width:980px){.stage{grid-template-columns:minmax(0,1fr)}}
+.cvwrap{min-width:0}
+canvas#c{width:100%;max-width:960px;aspect-ratio:960/600;display:block;border-radius:6px;background:#000;touch-action:none}
+.hint{color:var(--muted);font-size:13px;margin-top:6px}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px 18px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.badge{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:99px;letter-spacing:.06em}
+.b-ok{background:var(--ok);color:#10200f}.b-warn{background:var(--warn);color:#2a1d02}.b-no{background:var(--no);color:#16151a}
+dl{margin:0;display:flex;flex-direction:column;gap:10px}
+dt{font-size:12px;color:var(--accent);letter-spacing:.08em}
+dd{margin:0;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:8px;cursor:pointer;text-align:left}
+.card:hover,.card.on{border-color:var(--accent)}
+.card .imgs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.card img{width:100%;aspect-ratio:960/600;border-radius:4px;background:#000;display:block}
+.card .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+table{border-collapse:collapse;min-width:900px;font-size:13.5px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:var(--panel);font-weight:700}
+td .lv{font-weight:700;margin-right:4px}
+.lv-h{color:var(--ok)}.lv-m{color:var(--warn)}.lv-l{color:#e38a7a}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.box ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+section{display:flex;flex-direction:column;gap:12px}
+.note{color:var(--muted);font-size:13px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style></head><body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:8px">
+ <h1>赤綾・七種美術風格樣張</h1>
+ <p class="lede">同一個原創主角<b>赤綾</b>（角面具、紅綾巾、彎刀）和敵人<b>石魈</b>，用七種風格各畫一次，並放進同一個可操作的俯視 2.5D 場景，確認能動、能打、打中看得清楚。<b>畫面上所有東西都是程式即時繪製，沒有任何圖檔</b>，所以這裡看到的就是我實際做得到的程度。</p>
+</header>
+
+<div class="bar" id="styleBar" role="group" aria-label="切換美術風格"></div>
+<div class="bar" role="group" aria-label="切換檢視">
+ <button id="mPlay" aria-pressed="true">實機畫面</button>
+ <button id="mSheet" aria-pressed="false">角色設計圖</button>
+ <span class="sep"></span>
+ <button id="mDyn" aria-pressed="true">身體動態：開</button>
+ <span class="sep"></span>
+ <span class="note"><kbd>1</kbd>–<kbd>7</kbd> 換風格　<kbd>V</kbd> 切換設計圖　<kbd>M</kbd> 開關身體動態　<kbd>WASD</kbd> 移動　<kbd>Space</kbd>／點擊 攻擊（三段連擊）</span>
+</div>
+
+<div class="stage">
+ <div class="cvwrap"><canvas id="c" width="960" height="600" tabindex="0" aria-label="遊戲畫面"></canvas>
+ <p class="hint">點一下畫面再用鍵盤操作。手機上點畫面＝朝該方向移動並攻擊。</p></div>
+ <aside id="info" aria-live="polite"></aside>
+</div>
+
+<section>
+ <h2>身體動態怎麼參與打擊感</h2>
+ <p class="note">按 <kbd>M</kbd> 開關比較。關掉時只剩刀在動加特效；打開後，力量是從身體傳出去的。這些全部作用在骨架上，所以七種風格都自動套用。數值是我憑感覺給的起始值。</p>
+ <div class="cols">
+  <div class="box"><h3>主角出招</h3><ul><li><b>前搖</b>：身體下壓變寬、後仰、後腳退半步。重擊的幅度是輕擊的 1.6 倍。</li><li><b>出刀</b>：身體拉長、前傾、前腳踏出，刀身拖出一片扇形殘影。</li><li><b>收招</b>：身體和刀都會過頭再彈回來，表現慣性。</li></ul></div>
+  <div class="box"><h3>命中的瞬間</h3><ul><li><b>反震</b>：打中時主角自己會被頂回來一點、刀身抖動。揮空就沒有，所以打中和揮空的身體感不同。</li><li><b>頓幀抖動</b>：停頓的那幾格，敵人左右抖 3px、主角抖 1px，畫面不是死的。</li></ul></div>
+  <div class="box"><h3>敵人受擊</h3><ul><li><b>輕擊</b>：被打的方向後仰，再像彈簧一樣晃回來。</li><li><b>重擊或擊殺</b>：被打離地，影子留在地上變小，落地時壓扁並揚塵。</li></ul></div>
+ </div>
+</section>
+
+<section>
+ <h2>七種風格總覽</h2>
+ <p class="note">每張卡左邊是實機畫面（攻擊命中那一格定格），右邊是角色設計圖。點卡片切換到該風格。</p>
+ <div class="grid" id="overview"></div>
+</section>
+
+<section>
+ <h2>判斷維度</h2>
+ <p class="note">高／中／低是我的初判，不是業界標準，請直接推翻。「加一招有多省」是指正式量產時，每加一個攻擊動作要多畫多少東西，越省越高。</p>
+ <div class="tbl"><table id="dims"></table></div>
+</section>
+
+<section>
+ <h2>沒做，或我做不到的</h2>
+ <div class="cols">
+  <div class="box"><h3>手繪厚塗／插畫級角色</h3><p>例如動作遊戲常見的主視覺立繪、厚塗場景。我這個環境沒有圖像生成模型，只能用程式畫圖形，到不了插畫等級。要走這條路，得用 AI 生圖工具加人工修圖，或找美術。</p></div>
+  <div class="box"><h3>逐格手繪動畫</h3><p>一個攻擊畫 8–20 張的手繪動畫。這裡的角色全部是「骨架＋即時繪製」，每個風格的動作其實是同一套骨架。像素風那一欄最明顯：真正的像素動畫師會逐格修線，我的版本線條會抖。</p></div>
+  <div class="box"><h3>3D 預渲染轉 2D 序列圖</h3><p>有些 2D 動作遊戲先做 3D 模型再輸出成 2D 圖。這台機器沒有裝 3D 軟體，我沒驗證。它也牽涉 3D 製作，跟你「不要 3D」的限制要先講清楚是指鏡頭還是製作流程。</p></div>
+  <div class="box"><h3>2D 動態光影（法線貼圖）</h3><p>讓 2D 角色被火光、刀光即時照亮。技術上可行，但這次沒做，所以不算驗證過。</p></div>
+ </div>
+</section>
+
+<section>
+ <h2>我想先挑戰你的三點</h2>
+ <div class="cols">
+  <div class="box"><h3>黑悟空的手感有一半在動畫</h3><p>它的重量感很大部分來自大量、細修過的動作（前搖、收招、受擊）。換到 2D，風格的選擇其實是在選「每個動作要畫幾張」。逐格類（像素、手繪）每改一次手感數值，動畫可能就要重畫；骨架類（剪紙、扁平、剪影）改數值不必重畫。</p></div>
+  <div class="box"><h3>手感還沒定案，美術先別鎖死</h3><p>手感 v3 還在調前搖、輕重落差。這段期間如果先用我能快速改的風格當工作美術，等手感定了再決定正式風格，重工最少。這是我的傾向，你可以反駁。</p></div>
+  <div class="box"><h3>「好看」和「打起來看得清楚」是兩件事</h3><p>水墨、霓虹在截圖裡最有味道，但實際打起來，水墨的暈會吃掉前搖輪廓，霓虹特效一多會糊成一片。切到實機畫面連打幾下，比看截圖準。</p></div>
+ </div>
+</section>
+</div>
+
+<script>
+// =====================================================================
+// 赤綾美術風格實驗室：同一套骨架 + 七種「繪製原語」(limb/disc/poly) 實作
+// 所有圖像皆程式繪製，無外部圖檔
+// =====================================================================
+const W=960,H=600,DEG=Math.PI/180,TAU=Math.PI*2;
+const FONT='"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif';
+const DFONT='"Noto Serif TC","Songti TC","PMingLiU",serif';
+const cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),lerp=(a,b,t)=>a+(b-a)*t;
+const eo=t=>1-(1-t)*(1-t),eio=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+function hash(n){const s=Math.sin(n*127.1+311.7)*43758.5453;return s-Math.floor(s)}
+function rng(seed){let s=seed>>>0||1;return()=>{s=(s*1664525+1013904223)>>>0;return s/4294967296}}
+let RND=Math.random;
+const mk=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+
+// ---------------- 骨架（角色朝右、腳底為原點） ----------------
+function rigPlayer(e){
+ const t=e.time,m=e.moving||0,w=e.walk||0;
+ let bob=m?-Math.abs(Math.sin(w))*2.5:Math.sin(t*2.2)*.8;
+ let lean=m*3,bd=40,st=0,two=false,stepF=0,stepB=0,smearFrom=null;const root={kx:1,ky:1,rot:0,dx:0};
+ if(e.atk){
+  const p=e.atk.t/e.atk.dur,k=e.atk.kind;
+  const K=[[-130,70],[110,-100],[-165,88]][k];
+  if(p<.3){const q=eo(p/.3);bd=lerp(40,K[0],q);lean=lerp(0,-3,q);if(k==2)bob-=6*q}
+  else if(p<.48){const q=eo((p-.3)/.18);bd=lerp(K[0],K[1],q);lean=lerp(-3,7,q);if(k==2)bob=lerp(-6,2,q)}
+  else{const q=eio((p-.48)/.52);bd=lerp(K[1],40,q);lean=lerp(7,0,q);if(k==2)bob=lerp(2,0,q)}
+  st=k==2?8:5;two=k==2;
+  if(DYN){ // 身體動態：前搖下壓後仰 → 出刀伸展前傾 → 收招阻尼回彈
+   const hv=k==2?1.6:1,sg=Math.sign(K[1]-K[0]);
+   if(p<.3){const q=eo(p/.3);root.ky=1-.1*hv*q;root.kx=1+.07*hv*q;root.rot=-.1*hv*q;stepB=5*hv*q}
+   else if(p<.48){const q=eo((p-.3)/.18);root.ky=lerp(1-.1*hv,1.08,q);root.kx=lerp(1+.07*hv,.95,q);root.rot=lerp(-.1*hv,.2*hv,q);stepF=8*hv*q;stepB=5*hv*(1-q);
+    smearFrom=lerp(K[0],K[1],eo(Math.max(0,(p-.3)/.18-.45)))*DEG}
+   else{const q=(p-.48)/.52,o=Math.exp(-5*q);root.ky=1+.08*o*Math.cos(q*14);root.kx=1-.05*o*Math.cos(q*14);root.rot=.2*hv*Math.exp(-4*q)*Math.cos(q*9);stepF=8*hv*(1-eio(q));
+    bd+=22*Math.exp(-6*q)*Math.sin(q*16)*sg}
+  }
+ }
+ if(DYN&&e.recoil){root.dx=-4*e.recoil;root.rot-=.09*e.recoil;bd+=Math.sin(e.time*70)*6*e.recoil}
+ const b=bd*DEG,cb=Math.cos(b),sb=Math.sin(b);
+ const S={x:2+lean,y:-40+bob},Hd={x:3+lean*1.2,y:-53+bob},Hip={x:lean*.3,y:-22+bob};
+ const hand={x:S.x+13*cb,y:S.y+13*sb},L=e.atk&&e.atk.kind==2?42:34;
+ const tip={x:hand.x+L*cb,y:hand.y+L*sb},pommel={x:hand.x-5*cb,y:hand.y-5*sb};
+ const SB={x:S.x-4,y:S.y+1};
+ const handB=two?{x:hand.x-3*cb,y:hand.y-3*sb}:{x:SB.x-5-Math.sin(w)*5*m,y:SB.y+12};
+ const fF={x:Math.sin(w)*9*m+st+stepF,y:Math.min(0,-Math.cos(w))*4*m},fB={x:-Math.sin(w)*9*m-st*.6-stepB,y:Math.min(0,Math.cos(w))*4*m};
+ const knee=f=>({x:(Hip.x+f.x)/2+4,y:(Hip.y+f.y)/2-1});
+ const hemB=-Math.sin(t*6)*1.5-m*4-(e.atk?3:0);
+ const cloak=[{x:-6+lean,y:-47+bob},{x:7+lean,y:-47+bob},{x:10+lean*.5,y:-17+bob},{x:-12+hemB,y:-15+bob}];
+ const N={x:lean,y:-47+bob},scarf=[N],tr=.7+.7*m+(e.atk?.5:0);
+ for(let k=1;k<=6;k++)scarf.push({x:N.x-k*5*tr,y:N.y+k*1.3+Math.sin(t*9-k*.8)*k*.6});
+ const smear=smearFrom!=null?[hand,{x:hand.x+L*Math.cos(smearFrom),y:hand.y+L*Math.sin(smearFrom)},tip]:null;
+ return{S,Hd,Hip,hand,tip,pommel,SB,handB,fF,fB,kF:knee(fF),kB:knee(fB),cloak,scarf,root,smear};
+}
+// 圖形定義：只呼叫 P.limb / P.disc / P.poly，風格決定怎麼畫
+function figPlayer(P,e,tf){
+ const r=rigPlayer(e),s=tf.sy,R=r.root,rr=R.rot*Math.sign(tf.sx),rc=Math.cos(rr),rs=Math.sin(rr);
+ const X=p=>{const x=(p.x*R.kx+R.dx)*tf.sx,y=p.y*R.ky*tf.sy;return tf.x+x*rc-y*rs},Y=p=>{const x=(p.x*R.kx+R.dx)*tf.sx,y=p.y*R.ky*tf.sy;return tf.y+x*rs+y*rc};
+ const L=(a,b,w,part)=>P.limb(X(a),Y(a),X(b),Y(b),w*s,part);
+ const poly=(pts,part)=>P.poly(pts.map(p=>({x:X(p),y:Y(p)})),part);
+ const rel=(o,pts)=>pts.map(([x,y])=>({x:o.x+x,y:o.y+y}));
+ L(r.SB,r.handB,4.5,'clothDark');
+ L(r.Hip,r.kB,6,'clothDark');L(r.kB,r.fB,5,'clothDark');
+ for(let i=0;i<6;i++)L(r.scarf[i],r.scarf[i+1],lerp(6,2.5,i/5),'scarf');
+ poly(r.cloak,'cloth');
+ L(r.Hip,r.kF,6,'cloth');L(r.kF,r.fF,5,'cloth');
+ poly(rel(r.Hd,[[-1,-6],[3,-7],[-7,-17]]),'horn');
+ P.disc(X(r.Hd),Y(r.Hd),8*s,'hood');
+ poly(rel(r.Hd,[[2,-6],[9,-3],[8,4],[2,6]]),'mask');
+ L({x:r.Hd.x+5,y:r.Hd.y-1},{x:r.Hd.x+8,y:r.Hd.y-1},1.6,'eye');
+ L(r.S,r.hand,4.5,'cloth');
+ if(r.smear)poly(r.smear,'blade');
+ L(r.hand,r.tip,3,'blade');L(r.pommel,r.hand,3.5,'hilt');
+}
+function figEnemy(P,e,tf){
+ const s=tf.sy,tl=DYN?(e.tilt||0):0,rc=Math.cos(tl),rs=Math.sin(tl),zz=DYN?(e.z||0):0;
+ const X=p=>tf.x+p.x*tf.sx*rc-p.y*tf.sy*rs,Y=p=>tf.y-zz+p.x*tf.sx*rs+p.y*tf.sy*rc;
+ const L=(a,b,w,part)=>P.limb(X(a),Y(a),X(b),Y(b),w*s,part);
+ const poly=(pts,part)=>P.poly(pts.map(p=>({x:X(p),y:Y(p)})),part);
+ const sq=e.squash||0,bob=Math.sin((e.time||0)*5+e.seed)*1,wk=e.walk||0;
+ L({x:-8,y:-6},{x:-9+Math.sin(wk)*3,y:0},5,'eBody');
+ const rx=19*(1+sq*.6),ry=15*(1-sq*.5),cy=-17*(1-sq*.4)+bob,body=[];
+ for(let i=0;i<18;i++){const a=i/18*TAU;body.push({x:Math.cos(a)*rx,y:cy+Math.sin(a)*ry})}
+ poly(body,'eBody');
+ for(const x of[-11,-2,7])poly([{x:x-6,y:cy-ry*.7},{x:x+6,y:cy-ry*.75},{x:x-2,y:cy-ry-8}],'eShell');
+ poly([{x:12,y:cy-8},{x:16,y:cy-6},{x:23,y:cy-17}],'eHorn');
+ L({x:8,y:-6},{x:9-Math.sin(wk)*3,y:0},5,'eBody');
+ P.disc(X({x:10,y:cy-3}),Y({x:10,y:cy-3}),2.6*s,'eEye');P.disc(X({x:15,y:cy-2}),Y({x:15,y:cy-2}),2*s,'eEye');
+ L({x:9,y:cy+5},{x:18,y:cy+4},2,'eShell');
+}
+function figProp(P,e,tf){
+ const X=p=>tf.x+p.x*tf.sx,Y=p=>tf.y+p.y*tf.sy;
+ const poly=(pts,part)=>P.poly(pts.map(([x,y])=>({x:X({x}),y:Y({y})})),part);
+ poly([[-16,0],[16,0],[14,-8],[-14,-8]],'stoneDark');
+ poly([[-9,-8],[9,-8],[8,-40],[-8,-40]],'stone');
+ poly([[-17,-40],[17,-40],[10,-51],[-10,-51]],'stoneDark');
+ P.disc(X({x:0}),Y({y:-27}),4.5*tf.sy,'lamp');
+}
+
+// ---------------- 共用向量繪製 ----------------
+let DYN=true;
+let G=ctx,PASS='f',OVR=null,FACE=1,SEED=1,RIM={x:0,y:-1.8},CUR=null;
+const col=part=>OVR||CUR.pal[part]||'#f0f';
+function vL(ax,ay,bx,by,w,c){G.lineCap='round';G.strokeStyle=c;G.lineWidth=w;G.beginPath();G.moveTo(ax,ay);G.lineTo(bx,by);G.stroke()}
+function vD(x,y,r,c){G.fillStyle=c;G.beginPath();G.arc(x,y,Math.max(.5,r),0,TAU);G.fill()}
+function path(pts){G.beginPath();G.moveTo(pts[0].x,pts[0].y);for(let i=1;i<pts.length;i++)G.lineTo(pts[i].x,pts[i].y);G.closePath()}
+function vP(pts,c){path(pts);G.fillStyle=c;G.fill()}
+function bbox(pts){let a=1e9,b=-1e9,c=1e9,d=-1e9;for(const p of pts){a=Math.min(a,p.x);b=Math.max(b,p.x);c=Math.min(c,p.y);d=Math.max(d,p.y)}return{x0:a,x1:b,y0:c,y1:d}}
+function crescent(cx,cy,r,a0,a1,thick,sq,n=26){
+ const o=[],i=[];
+ for(let k=0;k<=n;k++){const t=k/n,a=lerp(a0,a1,t),w=thick*Math.pow(Math.sin(Math.PI*t),.7)*(.35+.65*t);
+  o.push({x:cx+Math.cos(a)*r,y:cy+Math.sin(a)*r*sq});i.push({x:cx+Math.cos(a)*(r-w),y:cy+Math.sin(a)*(r-w)*sq})}
+ return o.concat(i.reverse());
+}
+function ell(x,y,rx,ry,c){G.fillStyle=c;G.beginPath();G.ellipse(x,y,rx,ry,0,0,TAU);G.fill()}
+function star(x,y,r0,r1,n,rot){const p=[];for(let i=0;i<n*2;i++){const a=rot+i/(n*2)*TAU,r=i%2?r1:r0;p.push({x:x+Math.cos(a)*r,y:y+Math.sin(a)*r})}return p}
+
+// ---------------- 像素繪製（低解析畫布 + 最近鄰放大） ----------------
+let PX=3,OFF={x:0,y:0};const LC=mk(320,200),LX=LC.getContext('2d');
+function pixelBegin(px){PX=px;LC.width=W/px;LC.height=H/px;LX.imageSmoothingEnabled=false;LX.clearRect(0,0,LC.width,LC.height)}
+function pixelEnd(target){target.imageSmoothingEnabled=false;target.drawImage(LC,0,0,W,H);target.imageSmoothingEnabled=true}
+const pc=(x,y)=>({x:(x+OFF.x)/PX,y:(y+OFF.y)/PX});
+function pdisc(cx,cy,r,c){cx=Math.round(cx);cy=Math.round(cy);LX.fillStyle=c;if(r==1){LX.fillRect(cx-1,cy-1,2,2);return}for(let dy=-r;dy<=r;dy++){const s=Math.floor(Math.sqrt(Math.max(0,r*r+r*.8-dy*dy)));LX.fillRect(cx-s,cy+dy,2*s+1,1)}}
+function pline(x0,y0,x1,y1,r,c){x0=Math.round(x0);y0=Math.round(y0);x1=Math.round(x1);y1=Math.round(y1);
+ const dx=Math.abs(x1-x0),dy=-Math.abs(y1-y0),sx=x0<x1?1:-1,sy=y0<y1?1:-1;let e=dx+dy,g=0;
+ while(g++<400){r?pdisc(x0,y0,r,c):(LX.fillStyle=c,LX.fillRect(x0,y0,1,1));if(x0==x1&&y0==y1)break;const e2=2*e;if(e2>=dy){e+=dy;x0+=sx}if(e2<=dx){e+=dx;y0+=sy}}}
+function ppoly(pts,c){const b=bbox(pts);LX.fillStyle=c;
+ for(let y=Math.floor(b.y0);y<=Math.ceil(b.y1);y++){const yy=y+.5,xs=[];
+  for(let i=0;i<pts.length;i++){const a=pts[i],q=pts[(i+1)%pts.length];if((a.y<=yy)!=(q.y<=yy))xs.push(a.x+(yy-a.y)/(q.y-a.y)*(q.x-a.x))}
+  xs.sort((a,b)=>a-b);for(let k=0;k+1<xs.length;k+=2){const x0=Math.round(xs[k]),x1=Math.round(xs[k+1]);if(x1>x0)LX.fillRect(x0,y,x1-x0,1)}}}
+function pell(x,y,rx,ry,c){const p=[];for(let i=0;i<16;i++){const a=i/16*TAU;p.push(pc(x+Math.cos(a)*rx,y+Math.sin(a)*ry))}ppoly(p,c)}
+
+// ---------------- 水墨筆刷 ----------------
+const INKC='#1c1915';
+function brush(ax,ay,bx,by,w,c,alpha=.85,dry=.18){
+ const d=Math.hypot(bx-ax,by-ay),n=Math.max(2,Math.ceil(d/1.4));G.fillStyle=c;
+ for(let i=0;i<=n;i++){const t=i/n,h=hash(SEED+i*.37);if(t>.65&&h<dry)continue;
+  const ww=w*(.55+.55*Math.sin(Math.PI*(.12+.76*t)))*(.85+.3*h)/2;
+  G.globalAlpha=alpha*(.7+.3*h);G.beginPath();
+  G.arc(ax+(bx-ax)*t+(h-.5)*w*.18,ay+(by-ay)*t+(hash(SEED+i)-.5)*w*.18,Math.max(.4,ww),0,TAU);G.fill()}
+ G.globalAlpha=1;SEED+=7.31;
+}
+
+// =====================================================================
+// 七種風格
+// =====================================================================
+const STYLES=[];
+function noiseFill(g,w,h,n,colors,a0,a1,sz=1){const r=rng(99);for(let i=0;i<n;i++){g.globalAlpha=lerp(a0,a1,r());g.fillStyle=colors[(r()*colors.length)|0];g.fillRect(r()*w,r()*h,sz,sz)}g.globalAlpha=1}
+
+// ---- 1. 粗線漫畫・賽璐璐 ----
+STYLES.push({key:'comic',name:'粗線漫畫・賽璐璐',short:'粗線漫畫',verdict:'warn',
+ pal:{cloth:'#2f3350',clothDark:'#1f2238',hood:'#262940',mask:'#efe3c4',eye:'#e3342f',horn:'#d9c08a',scarf:'#d42a36',blade:'#f4f6f8',hilt:'#b98a3c',
+  stone:'#8e8b84',stoneDark:'#5f5d58',lamp:'#ffc94a',eBody:'#7d7a6a',eShell:'#4f4c43',eEye:'#ffd23f',eHorn:'#e8dcc0'},
+ flash:'#ffffff',passes:['o','f'],veil:'rgba(18,19,24,.72)',sheetFg:'#f3efe4',
+ swatch:[['布','#2f3350'],['面具','#efe3c4'],['綾巾','#d42a36'],['墨線','#121216'],['石魈','#7d7a6a'],['地面','#565b68']],
+ P:{
+  limb(ax,ay,bx,by,w,part){PASS=='o'?vL(ax,ay,bx,by,w+5,'#121216'):vL(ax,ay,bx,by,w,col(part))},
+  disc(x,y,r,part){if(PASS=='o'){vD(x,y,r+2.5,'#121216');return}vD(x,y,r,col(part));
+   if(!OVR&&r>5){G.save();G.beginPath();G.arc(x,y,r,0,TAU);G.clip();vD(x-FACE*r*.55,y+r*.25,r,'rgba(0,0,0,.3)');G.restore()}},
+  poly(pts,part){if(PASS=='o'){path(pts);G.lineJoin='round';G.lineWidth=5;G.strokeStyle='#121216';G.stroke();G.fillStyle='#121216';G.fill();return}
+   vP(pts,col(part));
+   if(!OVR&&(part=='cloth'||part=='eBody'||part=='stone')){const b=bbox(pts),wd=(b.x1-b.x0)*.42;G.save();path(pts);G.clip();G.fillStyle='rgba(0,0,0,.3)';
+    G.fillRect(FACE>0?b.x0:b.x1-wd,b.y0,wd,b.y1-b.y0);G.restore()}}},
+ shadow(x,y,s){ell(x,y,17*s,5.5*s,'rgba(10,10,14,.45)')},
+ bg(){const c=mk(W,H),g=c.getContext('2d');g.fillStyle='#3d414d';g.fillRect(0,0,W,H);const r=rng(5);
+  for(let row=0;row<12;row++)for(let k=-1;k<14;k++){const x=k*78+(row%2)*39,y=row*56-10,j=()=>(r()-.5)*12;
+   const pts=[{x:x+j(),y:y+j()},{x:x+76+j(),y:y+j()},{x:x+76+j(),y:y+54+j()},{x:x+j(),y:y+54+j()}];
+   g.beginPath();g.moveTo(pts[0].x,pts[0].y);pts.forEach(p=>g.lineTo(p.x,p.y));g.closePath();
+   g.fillStyle=r()<.5?'#5a5f6d':'#535867';g.fill();g.save();g.clip();g.fillStyle='rgba(255,255,255,.07)';g.fillRect(x-10,y-10,100,18);g.fillStyle='rgba(0,0,0,.18)';g.fillRect(x+48,y-10,40,80);g.restore();
+   g.lineWidth=4;g.strokeStyle='#15151a';g.lineJoin='round';g.stroke();
+   if(r()<.18){const gx=x+r()*60,gy=y+r()*40;for(let b=0;b<5;b++){const a=-Math.PI/2+(b-2)*.35;g.beginPath();g.moveTo(gx+b*3-6,gy);g.lineTo(gx+b*3-6+Math.cos(a)*14,gy+Math.sin(a)*14);g.lineWidth=6;g.strokeStyle='#15151a';g.stroke();g.lineWidth=3;g.strokeStyle='#6d9c55';g.stroke()}}}
+  const v=g.createRadialGradient(W/2,H/2,200,W/2,H/2,620);v.addColorStop(0,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,.55)');g.fillStyle=v;g.fillRect(0,0,W,H);return c},
+ slash(pts,s){path(pts);G.lineJoin='round';G.lineWidth=5;G.strokeStyle='#121216';G.stroke();G.fillStyle='#fffdf5';G.fill();
+  const inner=crescent(s.cx,s.cy,s.r-s.th*.25,s.t0,s.t1,s.th*.45,s.sq);path(inner);G.fillStyle='#d42a36';G.fill()},
+ fx(p,q){const x=p.x,y=p.y-p.z;
+  if(p.kind=='burst'){const r=lerp(14,40,eo(q))*p.size;const s=star(x,y,r,r*.45,9,p.seed);path(s);G.lineWidth=5;G.lineJoin='round';G.strokeStyle='#121216';G.globalAlpha=1-q*q;G.stroke();G.fillStyle='#fff6c9';G.fill();
+   path(star(x,y,r*.55,r*.25,9,p.seed+.2));G.fillStyle='#ffd23f';G.fill();G.globalAlpha=1}
+  else if(p.kind=='spark'){const a=Math.atan2(p.vy-p.vz*.5,p.vx),l=10*(1-q);vL(x,y,x-Math.cos(a)*l,y-Math.sin(a)*l,5,'#121216');vL(x,y,x-Math.cos(a)*l,y-Math.sin(a)*l,2,'#fff6c9')}
+  else if(p.kind=='dust'){G.globalAlpha=1-q;vD(x,y,4+q*6+2,'#121216');vD(x,y,4+q*6,'#9aa0ad');G.globalAlpha=1}}
+});
+
+// ---- 2. 水墨寫意 ----
+STYLES.push({key:'ink',name:'水墨寫意',short:'水墨',verdict:'warn',
+ pal:{cloth:INKC,clothDark:'#4a453e',hood:INKC,mask:'#f3ecdc',eye:'#b8322a',horn:'#5a544b',scarf:'#bf3a2b',blade:'#7a746a',hilt:INKC,
+  stone:'#6b665e',stoneDark:'#3a362f',lamp:'#bf3a2b',eBody:'#3e3a34',eShell:INKC,eEye:'#bf3a2b',eHorn:'#8a8478'},
+ flash:'#bf3a2b',passes:['f'],veil:'rgba(240,233,216,.55)',sheetFg:'#1c1915',
+ swatch:[['濃墨','#1c1915'],['淡墨','#6b665e'],['宣紙','#ece3cf'],['朱砂','#bf3a2b'],['面具','#f3ecdc']],
+ P:{
+  limb(ax,ay,bx,by,w,part){brush(ax,ay,bx,by,w*1.1,col(part),part=='clothDark'||part=='blade'?.6:.88)},
+  disc(x,y,r,part){G.globalAlpha=.9;vD(x,y,r,col(part));G.globalAlpha=.35;G.strokeStyle=col(part);G.lineWidth=1.5;G.beginPath();G.arc(x,y,r+.9,0,TAU);G.stroke();G.globalAlpha=1},
+  poly(pts,part){G.globalAlpha=part=='stone'||part=='eBody'?.7:.86;vP(pts,col(part));G.globalAlpha=1;
+   const ec=OVR||INKC;for(let i=0;i<pts.length;i++){const a=pts[i],b=pts[(i+1)%pts.length];brush(a.x,a.y,b.x,b.y,2.6,ec,.8,.3)}}},
+ shadow(x,y,s){G.globalAlpha=.16;ell(x,y,18*s,5*s,INKC);ell(x+2,y,12*s,3.5*s,INKC);G.globalAlpha=1},
+ bg(){const c=mk(W,H),g=c.getContext('2d');g.fillStyle='#ece3cf';g.fillRect(0,0,W,H);const r=rng(11);
+  for(let i=0;i<2600;i++){g.globalAlpha=.05+r()*.06;g.strokeStyle=r()<.5?'#b9ad94':'#fffaf0';g.lineWidth=.6;const x=r()*W,y=r()*H,a=r()*TAU,l=4+r()*14;g.beginPath();g.moveTo(x,y);g.lineTo(x+Math.cos(a)*l,y+Math.sin(a)*l);g.stroke()}
+  for(let i=0;i<26;i++){const x=r()*W,y=r()*H,rr=40+r()*130,gr=g.createRadialGradient(x,y,0,x,y,rr);gr.addColorStop(0,'rgba(40,36,30,.10)');gr.addColorStop(.7,'rgba(40,36,30,.05)');gr.addColorStop(1,'rgba(40,36,30,0)');g.globalAlpha=1;g.fillStyle=gr;g.fillRect(x-rr,y-rr,rr*2,rr*2)}
+  const oldG=G;G=g;
+  for(let i=0;i<46;i++){const x=r()*W,y=r()*H;SEED=i*3.1;for(let b=0;b<3;b++){const a=-Math.PI/2+(b-1)*.45+(r()-.5)*.3;brush(x+b*3,y,x+b*3+Math.cos(a)*(10+r()*12),y+Math.sin(a)*(10+r()*12),3,INKC,.55,.4)}}
+  for(let i=0;i<9;i++){const x=r()*W,y=r()*H,rr=10+r()*18;SEED=i*9;g.globalAlpha=.22;g.fillStyle=INKC;g.beginPath();g.ellipse(x,y,rr*1.4,rr,0,0,TAU);g.fill();g.globalAlpha=1;brush(x-rr*1.3,y-rr*.3,x+rr*.9,y-rr*.9,5,INKC,.7,.3)}
+  G=oldG;
+  g.fillStyle='#b8322a';g.fillRect(W-74,H-84,50,58);g.fillStyle='#f3ecdc';g.font=`900 22px ${DFONT}`;g.textAlign='center';g.fillText('赤',W-49,H-60);g.fillText('綾',W-49,H-35);g.textAlign='left';return c},
+ slash(pts,s){const n=22;for(let j=0;j<6;j++){const rr=s.r-j*s.th/6;SEED=j*17+3;
+   for(let k=0;k<n;k++){const t0=k/n,t1=(k+1)/n;if(hash(j*31+k)<.12+ .5*(1-t0)*(j/6))continue;
+    const a0=lerp(s.t0,s.t1,t0),a1=lerp(s.t0,s.t1,t1),w=(2.4+3*(1-j/6))*Math.sin(Math.PI*(t0*.9+.05));
+    brush(s.cx+Math.cos(a0)*rr,s.cy+Math.sin(a0)*rr*s.sq,s.cx+Math.cos(a1)*rr,s.cy+Math.sin(a1)*rr*s.sq,w,INKC,.85,.2)}}},
+ fx(p,q){const x=p.x,y=p.y-p.z;
+  if(p.kind=='stain'){const a=q<.75?1:1-(q-.75)/.25;G.globalAlpha=.75*a;G.fillStyle=INKC;const r=rng((p.seed*1000)|0);
+   const R=(10+6*eo(Math.min(1,q*6)))*p.size;G.beginPath();G.arc(x,y,R,0,TAU);G.fill();
+   for(let i=0;i<9;i++){const an=r()*TAU,d=R*(1.1+r()*1.6);G.beginPath();G.arc(x+Math.cos(an)*d,y+Math.sin(an)*d*.7,1+r()*3.2,0,TAU);G.fill()}
+   G.fillStyle='#bf3a2b';G.globalAlpha=.85*a;G.beginPath();G.arc(x+R*.3,y-R*.2,R*.35,0,TAU);G.fill();G.globalAlpha=1}
+  else if(p.kind=='burst'){G.globalAlpha=(1-q)*.8;G.strokeStyle=INKC;G.lineWidth=3*(1-q)+1;G.beginPath();G.ellipse(x,y,30*eo(q)*p.size+6,22*eo(q)*p.size+4,0,0,TAU);G.stroke();G.globalAlpha=1}
+  else if(p.kind=='spark'){G.globalAlpha=1-q*.5;vD(x,y,2.6*(1-q)+.8,INKC);G.globalAlpha=1}
+  else if(p.kind=='dust'){G.globalAlpha=.22*(1-q);vD(x,y,4+q*7,INKC);G.globalAlpha=1}}
+});
+
+// ---- 3. HD 像素 ----
+const OUT='#1b1420';
+STYLES.push({key:'pixel',name:'HD 像素',short:'像素',verdict:'warn',pixel:true,
+ pal:{cloth:'#3d3760',clothDark:'#29244a',hood:'#29244a',mask:'#eadfc6',eye:'#ff5a3c',horn:'#c9b48a',scarf:'#d8343f',blade:'#e3ebf3',hilt:'#c08a3a',
+  stone:'#86939a',stoneDark:'#55616a',lamp:'#ffd166',eBody:'#6f735c',eShell:'#9c9171',eEye:'#ffd23f',eHorn:'#dcd2b0'},
+ flash:'#ffffff',passes:['o','f'],veil:'rgba(27,20,32,.62)',sheetFg:'#f4e9d0',
+ swatch:[['外框','#1b1420'],['布','#3d3760'],['綾巾','#d8343f'],['面具','#eadfc6'],['草','#4f7d42'],['石魈','#6f735c']],
+ P:{
+  limb(ax,ay,bx,by,w,part){const a=pc(ax,ay),b=pc(bx,by),r=Math.max(0,Math.round(w/PX/2-.5));pline(a.x,a.y,b.x,b.y,PASS=='o'?r+1:r,PASS=='o'?OUT:col(part))},
+  disc(x,y,r,part){const a=pc(x,y),rr=Math.max(0,Math.round(r/PX));pdisc(a.x,a.y,PASS=='o'?rr+1:rr,PASS=='o'?OUT:col(part))},
+  poly(pts,part){const q=pts.map(p=>pc(p.x,p.y));if(PASS=='o'){ppoly(q,OUT);for(let i=0;i<q.length;i++){const a=q[i],b=q[(i+1)%q.length];pline(a.x,a.y,b.x,b.y,1,OUT)}}
+   else{ppoly(q,col(part));if(!OVR&&part=='cloth'){const b=bbox(q),wd=Math.round((b.x1-b.x0)*.35);LX.save();LX.beginPath();LX.rect(FACE>0?b.x0:b.x1-wd,b.y0,wd,b.y1-b.y0+1);LX.clip();ppoly(q,CUR.pal.clothDark);LX.restore()}}}},
+ shadow(x,y,s){pell(x,y,15*s,4.5*s,'rgba(20,30,20,.45)')},
+ bg(){const w=320,h=200,c=mk(w,h),g=c.getContext('2d'),img=g.createImageData(w,h),d=img.data;
+  const B=[[0,8,2,10],[12,4,14,6],[3,11,1,9],[15,7,13,5]],hx=s=>[parseInt(s.slice(1,3),16),parseInt(s.slice(3,5),16),parseInt(s.slice(5,7),16)];
+  const G3=['#365c33','#3f6b3a','#4f7d42','#5e8f4b'].map(hx),PATH=['#7a6a50','#8b7b5e','#9c8c6c'].map(hx);
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){const n=Math.sin(x*.09)*Math.cos(y*.11)+Math.sin((x+y)*.05)*.6+hash(x*3.1+y*7.7)*.35;
+   const pathD=Math.abs((y-100)-Math.sin(x*.03)*22);let pal,v;
+   if(pathD<14){pal=PATH;v=1+(n>.5?1:0)-(pathD>11?1:0)}else{pal=G3;v=1.6+n}
+   const lv=clamp(Math.floor(v+B[y&3][x&3]/16-.5),0,pal.length-1),i=(y*w+x)*4;d[i]=pal[lv][0];d[i+1]=pal[lv][1];d[i+2]=pal[lv][2];d[i+3]=255}
+  g.putImageData(img,0,0);const r=rng(3);
+  for(let i=0;i<60;i++){const x=(r()*w)|0,y=(r()*h)|0;if(Math.abs((y-100)-Math.sin(x*.03)*22)<16)continue;g.fillStyle=['#f2e6a0','#e98aa0','#ffffff'][(r()*3)|0];g.fillRect(x,y,1,1);g.fillStyle='#2d4a2a';g.fillRect(x,y+1,1,1)}
+  for(let i=0;i<14;i++){const x=(r()*w)|0,y=(r()*h)|0;g.fillStyle=OUT;g.fillRect(x-1,y,6,4);g.fillStyle='#7d8a8c';g.fillRect(x,y,4,3);g.fillStyle='#a4b0b2';g.fillRect(x,y,2,1)}
+  return c},
+ slash(pts,s){ppoly(pts.map(p=>pc(p.x,p.y)),'#fff6c8');const inner=crescent(s.cx,s.cy,s.r-s.th*.3,s.t0,s.t1,s.th*.4,s.sq,18);ppoly(inner.map(p=>pc(p.x,p.y)),'#ffd23f')},
+ fx(p,q){const a=pc(p.x,p.y-p.z);
+  if(p.kind=='burst'){const r=Math.round(lerp(3,11,eo(q))*p.size);LX.fillStyle=q<.4?'#ffffff':'#ffd23f';for(let k=0;k<8;k++){const an=k/8*TAU+p.seed;LX.fillRect(Math.round(a.x+Math.cos(an)*r),Math.round(a.y+Math.sin(an)*r),k%2?1:2,k%2?1:2)}if(q<.3)pdisc(a.x,a.y,2,'#ffffff')}
+  else if(p.kind=='spark'){LX.fillStyle=q<.5?'#ffffff':'#ffd23f';LX.fillRect(Math.round(a.x),Math.round(a.y),q<.3?2:1,q<.3?2:1)}
+  else if(p.kind=='dust'){if(q<.7){LX.fillStyle='#c8c0a8';LX.fillRect(Math.round(a.x),Math.round(a.y-q*3),q<.35?2:1,q<.35?2:1)}}}
+});
+
+// ---- 4. 逆光剪影 ----
+STYLES.push({key:'sil',name:'逆光剪影',short:'剪影',verdict:'ok',
+ pal:{cloth:'#0b0709',clothDark:'#0b0709',hood:'#0b0709',mask:'#0b0709',eye:'#ff7a2f',horn:'#0b0709',scarf:'#3a0c12',blade:'#0b0709',hilt:'#0b0709',
+  stone:'#0b0709',stoneDark:'#0b0709',lamp:'#ffb347',eBody:'#0b0709',eShell:'#0b0709',eEye:'#ffcf5a',eHorn:'#0b0709'},
+ flash:'#fff1dc',passes:['r','f'],veil:'rgba(20,6,20,.0)',sheetFg:'#fff3e2',sheetStroke:'#1a0814',
+ swatch:[['剪影','#0b0709'],['邊光','#ffb36b'],['天光','#f08a4b'],['暮紫','#a3345a'],['眼火','#ffcf5a']],
+ P:{
+  limb(ax,ay,bx,by,w,part){if(PASS=='r'){if(part=='eye')return;vL(ax+RIM.x,ay+RIM.y,bx+RIM.x,by+RIM.y,w,'#ffb36b');return}
+   if(part=='eye'&&!OVR){G.shadowBlur=8;G.shadowColor='#ff7a2f';vL(ax,ay,bx,by,w,'#ffb36b');G.shadowBlur=0;return}vL(ax,ay,bx,by,w,col(part))},
+  disc(x,y,r,part){const glow=part=='eEye'||part=='lamp';if(PASS=='r'){if(!glow)vD(x+RIM.x,y+RIM.y,r,'#ffb36b');return}
+   if(glow&&!OVR){G.shadowBlur=10;G.shadowColor=col(part);vD(x,y,r,col(part));G.shadowBlur=0;return}vD(x,y,r,col(part))},
+  poly(pts,part){if(PASS=='r'){vP(pts.map(p=>({x:p.x+RIM.x,y:p.y+RIM.y})),'#ffb36b');return}vP(pts,col(part))}},
+ shadow(x,y,s){ell(x,y,18*s,5*s,'rgba(30,0,20,.5)')},
+ bg(){const c=mk(W,H),g=c.getContext('2d'),gr=g.createRadialGradient(W/2,H*.52,20,W/2,H*.52,560);
+  gr.addColorStop(0,'#ffe0a8');gr.addColorStop(.3,'#f59a52');gr.addColorStop(.62,'#b23d58');gr.addColorStop(1,'#2a1033');g.fillStyle=gr;g.fillRect(0,0,W,H);
+  const r=rng(21);g.fillStyle='#0b0709';
+  for(let i=0;i<40;i++){const a=r()*TAU,d=330+r()*260,x=W/2+Math.cos(a)*d*1.1,y=H*.52+Math.sin(a)*d*.75;g.beginPath();g.ellipse(x,y,14+r()*36,8+r()*20,r(),0,TAU);g.fill()}
+  for(let i=0;i<120;i++){const a=r()*TAU,d=250+r()*300,x=W/2+Math.cos(a)*d*1.15,y=H*.52+Math.sin(a)*d*.8;g.beginPath();g.moveTo(x-3,y);g.lineTo(x+(r()-.5)*8,y-8-r()*14);g.lineTo(x+3,y);g.fill()}
+  g.globalAlpha=.25;for(let i=0;i<10;i++){g.beginPath();g.ellipse(r()*W,H*.3+r()*H*.5,40+r()*80,6+r()*8,0,0,TAU);g.fillStyle='#fff3d0';g.fill()}g.globalAlpha=1;return c},
+ slash(pts,s){G.shadowBlur=22;G.shadowColor='#ff9a3c';path(pts);G.fillStyle='#fffaf0';G.fill();G.shadowBlur=0},
+ fx(p,q){const x=p.x,y=p.y-p.z;
+  if(p.kind=='burst'){const r=lerp(8,46,eo(q))*p.size,gr=G.createRadialGradient(x,y,0,x,y,r);gr.addColorStop(0,`rgba(255,255,245,${1-q})`);gr.addColorStop(.4,`rgba(255,190,110,${(1-q)*.7})`);gr.addColorStop(1,'rgba(255,120,60,0)');G.fillStyle=gr;G.beginPath();G.arc(x,y,r,0,TAU);G.fill()}
+  else if(p.kind=='spark'){G.shadowBlur=8;G.shadowColor='#ff8a3c';vD(x,y,2.2*(1-q)+.6,q<.4?'#fff4d6':'#ffa04a');G.shadowBlur=0}
+  else if(p.kind=='dust'){G.globalAlpha=.4*(1-q);vD(x,y,4+q*6,'#2a0d1c');G.globalAlpha=1}}
+});
+
+// ---- 5. 扁平幾何 ----
+STYLES.push({key:'flat',name:'扁平幾何',short:'扁平',verdict:'ok',
+ pal:{cloth:'#2f4858',clothDark:'#22384a',hood:'#33658a',mask:'#f6ae2d',eye:'#2f4858',horn:'#f6ae2d',scarf:'#f26419',blade:'#ffffff',hilt:'#86bbd8',
+  stone:'#86bbd8',stoneDark:'#5f93b3',lamp:'#f6ae2d',eBody:'#55828b',eShell:'#3b6064',eEye:'#f6ae2d',eHorn:'#e9f5db'},
+ flash:'#ffffff',passes:['f'],veil:'rgba(240,247,236,.55)',sheetFg:'#22384a',
+ swatch:[['深藍','#2f4858'],['鋼藍','#33658a'],['金','#f6ae2d'],['橘','#f26419'],['薄荷','#cfe8d5'],['石魈','#55828b']],
+ P:{
+  limb(ax,ay,bx,by,w,part){vL(ax,ay,bx,by,w,col(part))},
+  disc(x,y,r,part){vD(x,y,r,col(part))},
+  poly(pts,part){vP(pts,col(part));if(!OVR&&(part=='cloth'||part=='eBody')){const b=bbox(pts);G.save();path(pts);G.clip();G.fillStyle='rgba(255,255,255,.1)';G.beginPath();G.moveTo(b.x0-5,b.y0-5);G.lineTo(b.x1+5,b.y0-5);G.lineTo(b.x0-5,b.y1+5);G.fill();G.restore()}}},
+ shadow(x,y,s){ell(x,y,17*s,5*s,'rgba(34,56,74,.2)')},
+ bg(){const c=mk(W,H),g=c.getContext('2d');g.fillStyle='#cfe8d5';g.fillRect(0,0,W,H);const r=rng(8);
+  g.fillStyle='#e7f3e3';g.beginPath();g.moveTo(0,380);g.lineTo(W,170);g.lineTo(W,260);g.lineTo(0,470);g.fill();
+  for(let i=0;i<14;i++){g.fillStyle=r()<.5?'#b7dcc3':'#c3e2cb';g.beginPath();g.arc(r()*W,r()*H,30+r()*90,0,TAU);g.fill()}
+  for(let i=0;i<7;i++){g.fillStyle='#a9cdb5';const x=r()*W,y=r()*H;g.fillRect(x,y,30+r()*40,12);g.fillRect(x+8,y-26,12,26)}
+  for(let i=0;i<50;i++){g.fillStyle=r()<.6?'#f6ae2d':'#f26419';const x=r()*W,y=r()*H,s=3+r()*4;g.beginPath();g.moveTo(x,y-s);g.lineTo(x+s,y+s);g.lineTo(x-s,y+s);g.fill()}
+  return c},
+ slash(pts,s){G.globalAlpha=.92;path(pts);G.fillStyle='#f26419';G.fill();const inner=crescent(s.cx,s.cy,s.r-s.th*.15,s.t0,s.t1,s.th*.35,s.sq);path(inner);G.fillStyle='#f6ae2d';G.fill();G.globalAlpha=1},
+ fx(p,q){const x=p.x,y=p.y-p.z;
+  if(p.kind=='burst'){G.globalAlpha=1-q;G.strokeStyle='#f26419';G.lineWidth=6*(1-q)+1;G.beginPath();G.arc(x,y,lerp(6,40,eo(q))*p.size,0,TAU);G.stroke();G.globalAlpha=1}
+  else if(p.kind=='spark'){const s=5*(1-q)+1.5,a=p.seed+q*8;G.fillStyle=p.seed%1<.5?'#f6ae2d':'#2f4858';G.beginPath();G.moveTo(x+Math.cos(a)*s,y+Math.sin(a)*s);G.lineTo(x+Math.cos(a+2.1)*s,y+Math.sin(a+2.1)*s);G.lineTo(x+Math.cos(a+4.2)*s,y+Math.sin(a+4.2)*s);G.fill()}
+  else if(p.kind=='dust'){G.globalAlpha=.6*(1-q);vD(x,y,3+q*5,'#ffffff');G.globalAlpha=1}}
+});
+
+// ---- 6. 剪紙紙偶 ----
+const EDGE='#fbf7ee';
+STYLES.push({key:'paper',name:'剪紙紙偶',short:'剪紙',verdict:'ok',
+ pal:{cloth:'#3d4b6e',clothDark:'#2c3654',hood:'#2c3654',mask:'#f5efe0',eye:'#c23b22',horn:'#e2c792',scarf:'#d1382f',blade:'#c9ced6',hilt:'#8a5a2b',
+  stone:'#a8a29a',stoneDark:'#7e776f',lamp:'#f2c14a',eBody:'#7a8b4f',eShell:'#5c6b38',eEye:'#f2d14a',eHorn:'#efe6cf'},
+ flash:'#ffffff',passes:['s','p'],veil:'rgba(201,167,116,.35)',sheetFg:'#2a1f12',
+ swatch:[['靛紙','#3d4b6e'],['紅紙','#d1382f'],['米紙','#f5efe0'],['牛皮紙','#c9a774'],['苔紙','#7a8b4f'],['銅釘','#c9a227']],
+ P:{
+  limb(ax,ay,bx,by,w,part){if(PASS=='s'){vL(ax+3,ay+4,bx+3,by+4,w+3,'rgba(40,25,10,.28)');return}
+   vL(ax,ay,bx,by,w+3,EDGE);vL(ax,ay,bx,by,w,col(part));if(w>3.5&&part!='scarf')vD(ax,ay,1.4,'#c9a227')},
+  disc(x,y,r,part){if(PASS=='s'){vD(x+3,y+4,r+1.5,'rgba(40,25,10,.28)');return}vD(x,y,r+1.5,EDGE);vD(x,y,r,col(part))},
+  poly(pts,part){if(PASS=='s'){vP(pts.map(p=>({x:p.x+3,y:p.y+4})),'rgba(40,25,10,.28)');return}
+   path(pts);G.lineJoin='miter';G.lineWidth=3;G.strokeStyle=EDGE;G.stroke();G.fillStyle=col(part);G.fill()}},
+ shadow(x,y,s){ell(x,y,16*s,5*s,'rgba(40,25,10,.25)')},
+ bg(){const c=mk(W,H),g=c.getContext('2d');g.fillStyle='#c9a774';g.fillRect(0,0,W,H);noiseFill(g,W,H,9000,['#b8955f','#d8b98a','#a8844f'],.2,.6,2);
+  const r=rng(31);const blob=(x,y,rx,ry,c1,seed)=>{const pts=[];const rr=rng(seed);for(let i=0;i<20;i++){const a=i/20*TAU,k=.85+rr()*.3;pts.push({x:x+Math.cos(a)*rx*k,y:y+Math.sin(a)*ry*k})}
+   g.beginPath();pts.forEach((p,i)=>i?g.lineTo(p.x+5,p.y+7):g.moveTo(p.x+5,p.y+7));g.closePath();g.fillStyle='rgba(60,40,15,.3)';g.fill();
+   g.beginPath();pts.forEach((p,i)=>i?g.lineTo(p.x,p.y):g.moveTo(p.x,p.y));g.closePath();g.lineWidth=5;g.strokeStyle=EDGE;g.stroke();g.fillStyle=c1;g.fill()};
+  blob(480,330,430,230,'#8fae6b',4);blob(300,380,200,110,'#a3c07d',9);blob(700,240,170,90,'#a3c07d',12);
+  g.setLineDash([6,6]);g.strokeStyle='rgba(251,247,238,.7)';g.lineWidth=2;g.beginPath();g.ellipse(480,330,395,200,0,0,TAU);g.stroke();g.setLineDash([]);
+  for(let i=0;i<30;i++){const x=120+r()*720,y=150+r()*360;g.fillStyle=EDGE;g.beginPath();g.arc(x,y,5,0,TAU);g.fill();g.fillStyle=['#d1382f','#f2c14a','#f5efe0'][(r()*3)|0];g.beginPath();g.arc(x,y,3.5,0,TAU);g.fill()}
+  return c},
+ slash(pts,s){G.globalAlpha=1;vP(pts.map(p=>({x:p.x+4,y:p.y+5})),'rgba(40,25,10,.3)');path(pts);G.lineWidth=3;G.strokeStyle='#d1382f';G.lineJoin='round';G.stroke();G.fillStyle=EDGE;G.fill()},
+ fx(p,q){const x=p.x,y=p.y-p.z;
+  if(p.kind=='burst'){const r=lerp(12,36,eo(q))*p.size,s=star(x,y,r,r*.5,7,p.seed);G.globalAlpha=q<.6?1:1-(q-.6)/.4;vP(s.map(a=>({x:a.x+3,y:a.y+4})),'rgba(40,25,10,.3)');path(s);G.lineWidth=3;G.strokeStyle='#d1382f';G.stroke();G.fillStyle=EDGE;G.fill();G.globalAlpha=1}
+  else if(p.kind=='spark'){G.save();G.translate(x,y);G.rotate(p.seed*7+q*10);G.fillStyle=['#d1382f','#f2c14a',EDGE,'#3d4b6e'][(p.seed*10|0)%4];G.fillRect(-3,-2,6,4);G.restore()}
+  else if(p.kind=='dust'){G.globalAlpha=1-q;vD(x,y,3+q*3,EDGE);G.globalAlpha=1}}
+});
+
+// ---- 7. 霓虹向量 ----
+STYLES.push({key:'neon',name:'霓虹向量',short:'霓虹',verdict:'ok',
+ pal:{cloth:'#38f9ff',clothDark:'#1fa6c9',hood:'#38f9ff',mask:'#ffffff',eye:'#ff3df0',horn:'#ff3df0',scarf:'#ff3df0',blade:'#fff36b',hilt:'#fff36b',
+  stone:'#5a6cff',stoneDark:'#3a48c9',lamp:'#fff36b',eBody:'#ff8a2a',eShell:'#ff5a2a',eEye:'#ffffff',eHorn:'#ffb02a'},
+ flash:'#ffffff',passes:['f'],veil:'rgba(5,4,12,.5)',sheetFg:'#d8fbff',neon:true,
+ swatch:[['青','#38f9ff'],['洋紅','#ff3df0'],['黃','#fff36b'],['橘','#ff8a2a'],['夜','#07060f']],
+ P:{
+  limb(ax,ay,bx,by,w,part){G.shadowBlur=10;G.shadowColor=col(part);vL(ax,ay,bx,by,Math.min(3,w*.55),col(part));G.shadowBlur=0},
+  disc(x,y,r,part){G.shadowBlur=10;G.shadowColor=col(part);G.strokeStyle=col(part);G.lineWidth=2;G.beginPath();G.arc(x,y,r,0,TAU);G.stroke();G.shadowBlur=0},
+  poly(pts,part){G.shadowBlur=10;G.shadowColor=col(part);path(pts);G.lineJoin='round';G.lineWidth=2;G.strokeStyle=col(part);G.stroke();G.globalAlpha=.12;G.fillStyle=col(part);G.fill();G.globalAlpha=1;G.shadowBlur=0}},
+ shadow(x,y,s){G.strokeStyle='rgba(56,249,255,.25)';G.lineWidth=1.5;G.beginPath();G.ellipse(x,y,16*s,5*s,0,0,TAU);G.stroke()},
+ bg(){const c=mk(W,H),g=c.getContext('2d');g.fillStyle='#07060f';g.fillRect(0,0,W,H);
+  for(let x=0;x<=W;x+=40){g.strokeStyle=x%160?'#111a36':'#1b2f66';g.lineWidth=1;g.beginPath();g.moveTo(x,0);g.lineTo(x,H);g.stroke()}
+  for(let y=0;y<=H;y+=40){g.strokeStyle=y%160?'#111a36':'#1b2f66';g.beginPath();g.moveTo(0,y);g.lineTo(W,y);g.stroke()}
+  g.shadowBlur=18;g.shadowColor='#ff3df0';g.strokeStyle='#ff3df0';g.lineWidth=2;g.strokeRect(24,70,W-48,H-100);
+  g.shadowColor='#38f9ff';g.strokeStyle='rgba(56,249,255,.35)';g.beginPath();g.ellipse(W/2,H/2+20,300,170,0,0,TAU);g.stroke();g.shadowBlur=0;return c},
+ slash(pts,s){G.shadowBlur=18;G.shadowColor='#fff36b';path(pts);G.lineWidth=2.5;G.strokeStyle='#fff36b';G.stroke();G.globalAlpha=.35;G.fillStyle='#fff36b';G.fill();G.globalAlpha=1;G.shadowBlur=0},
+ fx(p,q){const x=p.x,y=p.y-p.z;
+  if(p.kind=='burst'){G.shadowBlur=16;G.shadowColor='#ff3df0';G.globalAlpha=1-q;G.strokeStyle='#ffffff';G.lineWidth=2.5;G.beginPath();G.arc(x,y,lerp(5,44,eo(q))*p.size,0,TAU);G.stroke();G.globalAlpha=1;G.shadowBlur=0}
+  else if(p.kind=='spark'){const a=Math.atan2(p.vy-p.vz*.5,p.vx),l=14*(1-q)+2;G.shadowBlur=8;G.shadowColor='#fff36b';vL(x,y,x-Math.cos(a)*l,y-Math.sin(a)*l,2,'#fff36b');G.shadowBlur=0}
+  else if(p.kind=='dust'){G.globalAlpha=.6*(1-q);vD(x,y,1.5,'#38f9ff');G.globalAlpha=1}}
+});
+
+// 說明文字（風格資訊）
+const INFO={
+ comic:{lineage:'美式漫畫的粗墨線＋硬邊平塗陰影。2.5D 動作遊戲裡很常見，例如《Hades》的人物立繪，以及 Mike Mignola 一派的大塊黑影漫畫。',
+  did:'線條、雙色硬陰影、漫畫式命中爆星都做得出來，攻擊和受擊在任何背景上都清楚。',
+  cant:'到不了《Hades》那種細節量。據我了解那類遊戲的角色是先做 3D 再輸出成 2D，這點我沒有逐一查證。程式畫的版本只能是簡化版。',
+  feel:'黑墨線讓前搖姿勢很好讀，命中爆星很有「啪」的感覺。'},
+ ink:{lineage:'東方水墨寫意：濃淡墨、飛白、朱砂點色。代表是《大神》的墨繪風，黑悟空的宣傳海報也常走這路線（遊戲本體是寫實 3D）。',
+  did:'筆刷的濃淡、飛白刀光、墨濺加朱紅都做得出來，命中後地上留墨漬也能做。',
+  cant:'角色在畫面上只有約 60px，水墨的「暈」會吃掉輪廓。真正的水墨感靠書法筆觸的節奏，程式筆刷只是模擬，懂書法的人看得出來。',
+  feel:'跟神話題材最搭，但刀光是黑的、敵人是黑的，打擊辨識要靠紅色撐，你在實機畫面連打幾下就會感覺到。'},
+ pixel:{lineage:'HD 像素動作遊戲：《Hyper Light Drifter》、《Eastward》、《Blasphemous》這一派，有限調色盤、抖色、深色外框。',
+  did:'低解析畫布＋最近鄰放大、限定調色盤、Bayer 抖色地面、整數像素晃動，這些「技術規格」都是真的。',
+  cant:'角色動畫是骨架即時點陣化，不是逐格手繪。專業像素動畫師會逐格修線、處理次像素，我的版本移動時線條會抖。這是七種裡最容易被玩家看出「不是專業做的」的一種。',
+  feel:'業界很成熟，但一個 20px 高的角色能表現的前搖細節有限，重量感要靠特效和停頓補。'},
+ sil:{lineage:'全黑剪影＋逆光邊光。橫向卷軸的《Limbo》、《Inside》是代表；俯視動作遊戲用這種風格的代表作，我想不到確定的例子。',
+  did:'七種裡程式繪製缺點最少的一種：形狀就是一切，邊光依角色位置朝光源計算，刀光用最亮的白，對比最強。',
+  cant:'角色身上的裝備、表情、材質幾乎無法表現。敵我同為黑色，只能靠輪廓與眼睛顏色區分，敵人一多會亂。',
+  feel:'刀光和命中閃光是全畫面最亮的東西，打擊可讀性最好，而且有肅殺感。'},
+ flat:{lineage:'扁平色塊、幾何造型、無外框，近年獨立遊戲很常見，配色思路接近《Monument Valley》和《Hyper Light Drifter》的色塊構成。',
+  did:'完全做得到，而且改動作、換配色幾乎零成本。',
+  cant:'畫面偏乾淨可愛，很難做出「沉重、血腥、神話」的壓迫感。',
+  feel:'最適合當工作美術：手感數值怎麼改都不必重畫。'},
+ paper:{lineage:'剪紙／紙偶的切件骨骼動畫：《Paper Mario》、《Don\'t Starve》一類。往東方走就是皮影戲，跟神話題材有接點。',
+  did:'切件＋紙邊＋投影＋銅釘關節都做得出來，而且這種風格本來就是骨架驅動，程式繪製很合適。',
+  cant:'紙張纖維、手工剪刀痕這類質感，我只能用雜點模擬，近看會假。皮影戲（半透明彩色獸皮、燈影）這次沒做，要另外驗證。',
+  feel:'可愛和怪誕都撐得住；如果走皮影，神話感可以拉很高。'},
+ neon:{lineage:'黑底霓虹向量線：《Geometry Wars》、Tron 一派。',
+  did:'完全做得到，發光線條是程式繪製最拿手的。',
+  cant:'跟「神話、厚重」的方向最遠，也很難表現角色身分。',
+  feel:'命中很亮很爽快，但特效一多畫面會糊成一片光，敵人的攻擊預警會被淹沒。'},
+};
+const VERD={ok:['做得到','b-ok'],warn:['品質有限','b-warn'],no:['做不到','b-no']};
+const DIMS=[
+ ['打擊可讀性',{comic:['h','黑線框住姿勢，命中爆星明顯'],ink:['m','暈染會吃前搖輪廓，靠朱紅撐'],pixel:['m','解析度低，前搖細節少'],sil:['h','刀光是全畫面最亮的東西'],flat:['h','色塊清楚，但命中不夠重'],paper:['m','紙邊清楚，但層次多時會雜'],neon:['m','單看最亮，特效一多就糊']}],
+ ['加一招有多省（量產時）',{comic:['m','骨架做可降，逐格做就高'],ink:['m','筆刷可程式化，但修筆觸要人'],pixel:['l','逐格手繪，每招最貴'],sil:['h','只要輪廓，最省'],flat:['h','幾何，最省'],paper:['h','切件骨骼，加招只調骨架'],neon:['h','線條，最省']}],
+ ['神話／厚重感',{comic:['h','黑影大塊，可以很陰沉'],ink:['h','最直接的東方神話感'],pixel:['m','看調色盤，可暗可亮'],sil:['h','肅殺感強'],flat:['l','偏乾淨可愛'],paper:['m','走皮影可拉高'],neon:['l','最遠']}],
+ ['我能做到的品質上限',{comic:['m','簡化版漫畫'],ink:['m','模擬筆刷，懂書法的人看得出'],pixel:['l','線條會抖，最容易被看穿'],sil:['h','接近可上線'],flat:['h','接近可上線'],paper:['h','接近可上線，質感近看假'],neon:['h','接近可上線']}],
+ ['之後找美術接手',{comic:['h','常見，好找人（推測）'],ink:['l','能畫遊戲水墨的人少（推測）'],pixel:['h','像素美術家多（推測）'],sil:['h','門檻低'],flat:['h','門檻低'],paper:['m','要懂骨架動畫工具'],neon:['h','門檻低']}],
+];
+
+// =====================================================================
+// 遊戲狀態
+// =====================================================================
+const ARENA={x0:40,x1:W-40,y0:115,y1:H-28};
+function mkEnemy(x,y,seed){return{x,y,vx:0,vy:0,face:-1,hp:3,flash:0,squash:0,dead:0,time:seed,walk:0,seed,respawn:0,tilt:0,tiltV:0,z:0,vz:0}}
+function newState(){return{player:{x:380,y:340,vx:0,vy:0,face:1,aim:0,time:0,walk:0,moving:0,atk:null,combo:0,comboT:0,dustT:0,seed:1,recoil:0},
+ enemies:[mkEnemy(600,270,1),mkEnemy(690,420,2),mkEnemy(230,470,3)],props:[{x:170,y:240,seed:4},{x:810,y:520,seed:5}],
+ parts:[],hitstop:0,shake:0,hits:0,time:0}}
+let S=newState(),cur=0,mode='play',buffer=0;
+const keys={};
+
+function spawn(S,o){S.parts.push(Object.assign({z:0,vx:0,vy:0,vz:0,t:0,size:1,seed:RND()*6},o))}
+function hitFx(S,e,kind,a){
+ const big=kind==2;
+ spawn(S,{kind:'burst',x:e.x,y:e.y,z:22,life:.2,size:big?1.4:1});
+ spawn(S,{kind:'stain',x:e.x+Math.cos(a)*10,y:e.y+4,life:2.2,size:big?1.3:1});
+ const n=big?16:9;for(let i=0;i<n;i++){const an=a+(RND()-.5)*1.5,sp=120+RND()*220*(big?1.4:1);
+  spawn(S,{kind:'spark',x:e.x,y:e.y,z:20,vx:Math.cos(an)*sp,vy:Math.sin(an)*sp*.7,vz:60+RND()*180,life:.35+RND()*.3})}
+}
+function startAttack(S,aimX,aimY){
+ const p=S.player;if(aimX!=null){p.aim=Math.atan2(aimY-p.y,aimX-p.x);const c=Math.cos(p.aim);if(Math.abs(c)>.15)p.face=c>0?1:-1}
+ const kind=p.combo%3;p.atk={t:0,dur:kind==2?.55:.36,kind,hit:false};p.combo++;p.comboT=.85;
+}
+function doHits(S){
+ const p=S.player,k=p.atk.kind,range=k==2?98:78;
+ if(DYN&&k==2)for(let i=0;i<8;i++){const an=i/8*TAU;spawn(S,{kind:'dust',x:p.x+Math.cos(an)*22+Math.cos(p.aim)*20,y:p.y+Math.sin(an)*10,vx:Math.cos(an)*60,vy:Math.sin(an)*30,life:.5})}
+ for(const e of S.enemies){if(e.dead)continue;const dx=e.x-p.x,dy=(e.y-p.y)/.72,d=Math.hypot(dx,dy);
+  let da=Math.atan2(dy,dx)-p.aim;da=Math.atan2(Math.sin(da),Math.cos(da));
+  if(d<range+16&&Math.abs(da)<1.4){const a=Math.atan2(e.y-p.y,e.x-p.x),kb=k==2?520:260;
+   e.hp-=k==2?2:1;e.flash=.12;e.squash=.45;e.vx+=Math.cos(a)*kb;e.vy+=Math.sin(a)*kb*.8;
+   S.hitstop=k==2?.11:.06;S.shake=k==2?10:4;S.hits++;hitFx(S,e,k,a);
+   p.recoil=k==2?1.5:1;e.tiltV+=Math.sign(Math.cos(a)||1)*(k==2?26:13);if(k==2||e.hp<=0)e.vz=k==2?300:200;if(e.hp<=0){e.dead=.0001;e.respawn=1.6}}}
+}
+function update(S,dt){
+ S.time+=dt;
+ if(S.hitstop>0){S.hitstop-=dt;return}
+ const p=S.player;p.time+=dt;
+ let ix=(keys.KeyD||keys.ArrowRight?1:0)-(keys.KeyA||keys.ArrowLeft?1:0),iy=(keys.KeyS||keys.ArrowDown?1:0)-(keys.KeyW||keys.ArrowUp?1:0);
+ if(touchDir){ix=touchDir.x;iy=touchDir.y}
+ const len=Math.hypot(ix,iy);if(len){ix/=len;iy/=len}
+ const spd=p.atk?50:210;p.vx=lerp(p.vx,ix*spd,Math.min(1,dt*14));p.vy=lerp(p.vy,iy*spd,Math.min(1,dt*14));
+ if(p.atk){const q=p.atk.t/p.atk.dur;if(q>.26&&q<.46){const ls=p.atk.kind==2?230:140;p.x+=Math.cos(p.aim)*ls*dt;p.y+=Math.sin(p.aim)*ls*dt*.72}}
+ p.x=clamp(p.x+p.vx*dt,ARENA.x0,ARENA.x1);p.y=clamp(p.y+p.vy*dt,ARENA.y0,ARENA.y1);
+ const sp=Math.hypot(p.vx,p.vy);p.moving=clamp(sp/210,0,1);p.walk+=dt*sp*.055;
+ if(len&&!p.atk){p.aim=Math.atan2(iy,ix);if(Math.abs(ix)>.1)p.face=ix>0?1:-1}
+ if(p.moving>.6&&!p.atk){p.dustT-=dt;if(p.dustT<=0){p.dustT=.15;spawn(S,{kind:'dust',x:p.x-p.face*8,y:p.y,life:.45})}}
+ if(p.atk){p.atk.t+=dt;if(!p.atk.hit&&p.atk.t/p.atk.dur>=.32){p.atk.hit=true;doHits(S)}if(p.atk.t>=p.atk.dur)p.atk=null}
+ if(buffer>0){buffer-=dt;if(!p.atk||p.atk.t/p.atk.dur>.62){startAttack(S,bufAim?bufAim.x:null,bufAim?bufAim.y:null);buffer=0}}
+ if(p.comboT>0)p.comboT-=dt;else if(!p.atk)p.combo=0;
+ p.recoil*=Math.exp(-dt*12);if(p.recoil<.02)p.recoil=0;
+ for(const e of S.enemies){e.time+=dt;
+  e.tiltV+=(-e.tilt*130-e.tiltV*9)*dt;e.tilt+=e.tiltV*dt;
+  if(e.z>0||e.vz>0){e.z+=e.vz*dt;e.vz-=1100*dt;if(e.z<=0){e.z=0;e.vz=0;if(DYN&&!e.dead){e.squash=.5;for(let i=0;i<4;i++)spawn(S,{kind:'dust',x:e.x+(i-1.5)*9,y:e.y,vx:(i-1.5)*30,life:.4})}}}
+  if(e.dead){e.dead+=dt;e.respawn-=dt;e.x+=e.vx*dt;e.y+=e.vy*dt;e.vx*=Math.exp(-dt*6);e.vy*=Math.exp(-dt*6);
+   if(e.respawn<=0){const a=RND()*TAU;Object.assign(e,mkEnemy(clamp(W/2+Math.cos(a)*360,80,W-80),clamp(H/2+Math.sin(a)*220,140,H-50),e.seed))}continue}
+  const dx=p.x-e.x,dy=p.y-e.y,d=Math.hypot(dx,dy);let tx=0,ty=0;if(d>70&&e.flash<=0){tx=dx/d*45;ty=dy/d*45}
+  e.vx+=(tx-e.vx)*Math.min(1,dt*4);e.vy+=(ty-e.vy)*Math.min(1,dt*4);
+  e.x=clamp(e.x+e.vx*dt,ARENA.x0,ARENA.x1);e.y=clamp(e.y+e.vy*dt,ARENA.y0,ARENA.y1);
+  e.walk+=Math.hypot(e.vx,e.vy)*dt*.09;if(Math.abs(dx)>4&&e.flash<=0&&e.squash<.1)e.face=dx>0?1:-1;
+  e.flash-=dt;e.squash*=Math.exp(-dt*10)}
+ for(const q of S.parts){q.t+=dt;q.x+=q.vx*dt;q.y+=q.vy*dt;q.z+=q.vz*dt;if(q.kind=='spark'){q.vz-=650*dt;if(q.z<0){q.z=0;q.vz*=-.3;q.vx*=.55;q.vy*=.55}}}
+ S.parts=S.parts.filter(q=>q.t<q.life);
+ S.shake*=Math.exp(-dt*14);
+}
+
+// =====================================================================
+// 繪製
+// =====================================================================
+const bgCache={};
+function bgOf(st){return bgCache[st.key]||(bgCache[st.key]=st.bg())}
+function drawFig(st,fn,ent,tf){
+ FACE=Math.sign(tf.sx)||1;
+ if(st.key=='sil'){const dx=480-tf.x,dy=312-tf.y,d=Math.hypot(dx,dy)||1;RIM={x:dx/d*2.2,y:dy/d*2.2-.4}}
+ for(const pass of st.passes){PASS=pass;SEED=(ent.seed||1)*13;fn(st.P,ent,tf)}
+}
+function slashGeom(p,scale=1,ox=p.x,oy=p.y){
+ const a=p.atk,q=a.t/a.dur;if(q<.26||q>.8)return null;
+ const k=a.kind,span=k==2?1.45:1.15,dir=(k==1?-1:1)*p.face,r=(k==2?74:58)*scale,th=(k==2?26:18)*scale;
+ const A0=p.aim-span*dir,A1=p.aim+span*dir,head=clamp((q-.26)/.2,0,1),tail=clamp((q-.44)/.34,0,1);
+ if(head-tail<.02)return null;
+ const s={cx:ox,cy:oy-26*scale,r,th,sq:.72,t0:lerp(A0,A1,tail),t1:lerp(A0,A1,eo(head))};
+ return{pts:crescent(s.cx,s.cy,s.r,s.t0,s.t1,s.th,s.sq),s};
+}
+function render(T,S,st,still){
+ CUR=st;const pix=!!st.pixel;let sx=0,sy=0;
+ if(!still&&S.shake>.2){sx=(Math.random()*2-1)*S.shake;sy=(Math.random()*2-1)*S.shake}
+ if(pix){pixelBegin(3);OFF={x:Math.round(sx/3)*3,y:Math.round(sy/3)*3};LX.drawImage(bgOf(st),OFF.x/3,OFF.y/3);G=T}
+ else{G=T;T.save();T.fillStyle='#000';T.fillRect(0,0,W,H);T.translate(sx,sy);T.drawImage(bgOf(st),0,0)}
+ if(st.neon)T.globalCompositeOperation='lighter';
+ // 地面層特效（墨漬）
+ if(st.key=='ink')for(const q of S.parts)if(q.kind=='stain')st.fx(q,q.t/q.life);
+ const list=[];S.props.forEach(o=>list.push([o.y,'prop',o]));S.enemies.forEach(o=>{if(!(o.dead>.45))list.push([o.y,'enemy',o])});list.push([S.player.y,'player',S.player]);
+ list.sort((a,b)=>a[0]-b[0]);
+ for(const [y,kind,o] of list){
+  const zz=DYN&&kind=='enemy'?o.z||0:0,vib=DYN&&!still&&S.hitstop>0?Math.sign(Math.sin(performance.now()*.19))*(kind=='enemy'&&o.flash>0?3:kind=='player'?1:0):0;
+  st.shadow(o.x,o.y,(kind=='prop'?1.2:1)*(1-Math.min(.45,zz/110)));
+  OVR=(kind=='enemy'&&o.flash>0)?st.flash:null;
+  if(kind=='enemy'&&o.dead&&!pix)T.globalAlpha=clamp(1-o.dead/.45,0,1);
+  if(kind=='enemy'&&o.dead&&pix&&((o.dead*20)|0)%2)continue;
+  const tf={x:o.x+vib,y:o.y,sx:(kind=='prop'?1:o.face)*(kind=='enemy'?1.05:1.1),sy:kind=='enemy'?1.05:1.1};
+  drawFig(st,kind=='prop'?figProp:kind=='enemy'?figEnemy:figPlayer,o,tf);
+  T.globalAlpha=1;OVR=null;
+ }
+ const g=S.player.atk&&slashGeom(S.player,1.1);
+ if(g){if(pix)st.slash(g.pts,g.s);else st.slash(g.pts,g.s)}
+ for(const q of S.parts)if(q.kind!='stain')st.fx(q,q.t/q.life);
+ if(st.neon)T.globalCompositeOperation='source-over';
+ if(pix){G=T;T.fillStyle='#000';T.fillRect(0,0,W,H);pixelEnd(T)}else T.restore();
+}
+
+// ---------------- 角色設計圖 ----------------
+function renderSheet(T,st){
+ CUR=st;G=T;const pix=!!st.pixel;
+ T.fillStyle='#000';T.fillRect(0,0,W,H);
+ if(pix){T.imageSmoothingEnabled=false;T.drawImage(bgOf(st),0,0,W,H);T.imageSmoothingEnabled=true}else T.drawImage(bgOf(st),0,0);
+ T.fillStyle=st.veil;T.fillRect(0,0,W,H);
+ if(st.key=='sil'){T.fillStyle='rgba(20,6,20,.25)';T.fillRect(0,0,W,64)}
+ const text=(s,x,y,size=16,w=600,font=FONT)=>{T.font=`${w} ${size}px ${font}`;if(st.sheetStroke){T.lineWidth=4;T.strokeStyle=st.sheetStroke;T.strokeText(s,x,y)}T.fillStyle=st.sheetFg;T.fillText(s,x,y)};
+ T.textAlign='left';text(`${st.name}　角色設計圖`,28,44,26,900,DFONT);
+ text('赤綾（主角）',28,84,15,700);text('石魈（雜兵）／場景物件／特效',28,346,15,700);
+ if(st.neon)T.globalCompositeOperation='lighter';
+ if(pix){pixelBegin(6);OFF={x:0,y:0}}
+ const poses=[
+  ['待機',{time:.6,moving:0,walk:0,atk:null,seed:1}],
+  ['奔跑',{time:.6,moving:1,walk:1.1,atk:null,seed:1}],
+  ['重擊前搖',{time:.6,moving:0,walk:0,atk:{t:.55*.24,dur:.55,kind:2},seed:1}],
+  ['斬擊命中',{time:.6,moving:0,walk:0,atk:{t:.36*.42,dur:.36,kind:0},seed:1,aim:0,face:1,x:0,y:0}],
+ ];
+ const XS=[110,280,450,640],FY=285,SC=2.1;
+ poses.forEach(([n,e],i)=>{st.shadow(XS[i],FY,SC);drawFig(st,figPlayer,e,{x:XS[i],y:FY,sx:SC,sy:SC});
+  if(i==3){const g=slashGeom(Object.assign({},e,{x:XS[i],y:FY}),SC,XS[i],FY);if(g)st.slash(g.pts,g.s)}});
+ const FY2=500;
+ const en={time:0,seed:2,walk:0,squash:0};st.shadow(110,FY2,2);drawFig(st,figEnemy,en,{x:110,y:FY2,sx:2,sy:2});
+ OVR=st.flash;st.shadow(290,FY2,2);drawFig(st,figEnemy,{time:0,seed:2,walk:0,squash:.4,tilt:-.3},{x:290,y:FY2,sx:-2,sy:2});OVR=null;
+ st.shadow(450,FY2,1.8);drawFig(st,figProp,{seed:4},{x:450,y:FY2,sx:1.6,sy:1.6});
+ const r=rng(5),bx=640,by=455;const fake=[{kind:'burst',x:bx,y:by,z:0,t:.06,life:.2,size:1.3,seed:.3,vx:0,vy:0,vz:0}];
+ for(let i=0;i<10;i++){const a=(r()-.5)*1.6,d=20+r()*40;fake.push({kind:'spark',x:bx+Math.cos(a)*d,y:by+Math.sin(a)*d*.7,z:0,t:.1,life:.5,size:1,seed:r()*6,vx:Math.cos(a)*200,vy:Math.sin(a)*140,vz:80})}
+ if(st.key=='ink')st.fx({kind:'stain',x:bx-6,y:by+30,z:0,size:1.3,seed:.4},.5);
+ fake.forEach(q=>st.fx(q,q.t/q.life));
+ if(pix)pixelEnd(T);
+ T.globalCompositeOperation='source-over';
+ poses.forEach(([n],i)=>{T.textAlign='center';text(n,XS[i],FY+30,14,500)});
+ [['待機',110],['受擊閃光',290],['石燈',450],['命中特效',640]].forEach(([n,x])=>text(n,x,FY2+30,14,500));
+ T.textAlign='left';text('配色',800,84,15,700);
+ st.swatch.forEach(([n,c],i)=>{const y=100+i*44;T.fillStyle=st.sheetStroke||'rgba(0,0,0,.35)';T.fillRect(798,y-2,34,34);T.fillStyle=c;T.fillRect(800,y,30,30);text(n,842,y+21,14,500)});
+ text('實機尺寸',800,394,15,700);
+ // 實機尺寸縮圖：用遊戲中同樣的縮放畫一隻在小框裡
+ T.save();T.beginPath();T.rect(800,404,130,120);T.clip();
+ if(pix){T.imageSmoothingEnabled=false;T.drawImage(bgOf(st),800/3,404/3,130/3,120/3,800,404,130,120);T.imageSmoothingEnabled=true;pixelBegin(3);OFF={x:0,y:0};st.shadow(865,500,1);drawFig(st,figPlayer,{time:.6,moving:0,walk:0,atk:null,seed:1},{x:865,y:500,sx:1.1,sy:1.1});T.restore();T.save();T.beginPath();T.rect(800,404,130,120);T.clip();T.imageSmoothingEnabled=false;T.drawImage(LC,800/3,404/3,130/3,120/3,800,404,130,120);T.imageSmoothingEnabled=true}
+ else{T.drawImage(bgOf(st),800,404,130,120,800,404,130,120);if(st.neon)T.globalCompositeOperation='lighter';st.shadow(865,500,1);drawFig(st,figPlayer,{time:.6,moving:0,walk:0,atk:null,seed:1},{x:865,y:500,sx:1.1,sy:1.1});T.globalCompositeOperation='source-over'}
+ T.restore();T.strokeStyle=st.sheetFg;T.globalAlpha=.5;T.lineWidth=1;T.strokeRect(800.5,404.5,130,120);T.globalAlpha=1;
+}
+
+// ---------------- 定格畫面（給縮圖與截圖用） ----------------
+function freezeState(){
+ RND=rng(7);const S=newState(),p=S.player;p.x=420;p.y=340;p.face=1;p.aim=0;p.time=1.3;p.atk={t:.36*.44,dur:.36,kind:0,hit:true};
+ const e=S.enemies[0];e.x=500;e.y=344;e.face=-1;e.flash=.1;e.squash=.4;e.hp=2;e.tilt=.28;p.recoil=.6;
+ S.enemies[1].x=690;S.enemies[1].y=250;S.enemies[2].x=260;S.enemies[2].y=480;S.enemies[2].face=1;
+ hitFx(S,e,0,0);spawn(S,{kind:'dust',x:396,y:342,life:.45,t:.15});spawn(S,{kind:'dust',x:380,y:338,life:.45,t:.3});
+ for(let i=0;i<4;i++)for(const q of S.parts){if(q.kind=='dust')continue;q.t+=.015;q.x+=q.vx*.015;q.y+=q.vy*.015;q.z+=q.vz*.015;if(q.kind=='spark')q.vz-=650*.015}
+ RND=Math.random;return S;
+}
+window.__png=(i,m)=>{const c=mk(W,H),g=c.getContext('2d');if(m=='sheet')renderSheet(g,STYLES[i]);else render(g,freezeState(),STYLES[i],true);G=ctx;return c.toDataURL('image/png')};
+
+// =====================================================================
+// UI
+// =====================================================================
+const bar=document.getElementById('styleBar'),info=document.getElementById('info');
+STYLES.forEach((st,i)=>{const b=document.createElement('button');b.id='st-'+st.key;b.textContent=`${i+1} ${st.short}`;b.onclick=()=>setStyle(i);bar.appendChild(b)});
+function setStyle(i){cur=i;const st=STYLES[i],inf=INFO[st.key],[vt,vc]=VERD[st.verdict];
+ [...bar.children].forEach((b,k)=>b.setAttribute('aria-pressed',k==i));
+ document.querySelectorAll('.card').forEach((c,k)=>c.classList.toggle('on',k==i));
+ info.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;gap:8px"><h2>${st.name}</h2><span class="badge ${vc}">${vt}</span></div>
+ <dl><dt>流派參考</dt><dd>${inf.lineage}</dd><dt>我實際做到的</dt><dd>${inf.did}</dd><dt>做不到或品質有限的地方</dt><dd>${inf.cant}</dd><dt>跟打擊手感的關係</dt><dd>${inf.feel}</dd></dl>`;
+ if(mode=='sheet')renderSheet(ctx,st);
+}
+function setMode(m){mode=m;document.getElementById('mPlay').setAttribute('aria-pressed',m=='play');document.getElementById('mSheet').setAttribute('aria-pressed',m=='sheet');if(m=='sheet')renderSheet(ctx,STYLES[cur])}
+function setDyn(v){DYN=v;const b=document.getElementById('mDyn');b.setAttribute('aria-pressed',v);b.textContent='身體動態：'+(v?'開':'關');if(mode=='sheet')renderSheet(ctx,STYLES[cur])}
+document.getElementById('mDyn').onclick=()=>setDyn(!DYN);
+document.getElementById('mPlay').onclick=()=>setMode('play');document.getElementById('mSheet').onclick=()=>setMode('sheet');
+
+// 判斷維度表
+(function(){const t=document.getElementById('dims');let h='<thead><tr><th>維度</th>'+STYLES.map(s=>`<th>${s.short}</th>`).join('')+'</tr></thead><tbody>';
+ const LV={h:['高','lv-h'],m:['中','lv-m'],l:['低','lv-l']};
+ for(const [name,v] of DIMS){h+=`<tr><th>${name}</th>`+STYLES.map(s=>{const [l,txt]=v[s.key];return`<td><span class="lv ${LV[l][1]}">${LV[l][0]}</span>${txt}</td>`}).join('')+'</tr>'}
+ h+=`<tr><th>驗證結果</th>`+STYLES.map(s=>{const [vt,vc]=VERD[s.verdict];return`<td><span class="badge ${vc}">${vt}</span></td>`}).join('')+'</tr></tbody>';t.innerHTML=h})();
+
+// 總覽卡片（逐張產生，避免卡住首屏）
+const ov=document.getElementById('overview');
+STYLES.forEach((st,i)=>{const c=document.createElement('button');c.className='card';const [vt,vc]=VERD[st.verdict];
+ c.innerHTML=`<div class="imgs"><img alt="${st.name} 實機畫面"><img alt="${st.name} 角色設計圖"></div><div class="row"><b>${i+1}. ${st.name}</b><span class="badge ${vc}">${vt}</span></div>`;
+ c.onclick=()=>{setStyle(i);cv.scrollIntoView({behavior:'smooth',block:'center'})};ov.appendChild(c)});
+let thumbI=0;function nextThumb(){if(thumbI>=STYLES.length){G=ctx;return}const i=thumbI++,imgs=ov.children[i].querySelectorAll('img');
+ const c=mk(W,H),g=c.getContext('2d');render(g,freezeState(),STYLES[i],true);imgs[0].src=c.toDataURL('image/jpeg',.85);
+ renderSheet(g,STYLES[i]);imgs[1].src=c.toDataURL('image/jpeg',.85);G=ctx;setTimeout(nextThumb,30)}
+setTimeout(nextThumb,200);
+
+// 輸入
+let bufAim=null,touchDir=null;
+const toCanvas=ev=>{const r=cv.getBoundingClientRect();return{x:(ev.clientX-r.left)/r.width*W,y:(ev.clientY-r.top)/r.height*H}};
+addEventListener('keydown',e=>{const tag=(e.target&&e.target.tagName)||'';
+ if(/^Digit[1-7]$/.test(e.code)){setStyle(+e.code.slice(5)-1);return}
+ if(e.code=='KeyV'){setMode(mode=='play'?'sheet':'play');return}
+ if(e.code=='KeyM'){setDyn(!DYN);return}
+ if(['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].includes(e.code)&&tag!='BUTTON')e.preventDefault();
+ if(e.code=='Space'&&tag=='BUTTON')return;
+ keys[e.code]=1;if(e.code=='Space'&&!e.repeat){if(mode!='play')setMode('play');buffer=.25;bufAim=null}});
+addEventListener('keyup',e=>{keys[e.code]=0});
+cv.addEventListener('pointerdown',e=>{cv.focus();if(mode!='play')setMode('play');const m=toCanvas(e);buffer=.25;bufAim=m;
+ if(e.pointerType=='touch'){const p=S.player,dx=m.x-p.x,dy=m.y-p.y,d=Math.hypot(dx,dy);touchDir=d>40?{x:dx/d,y:dy/d}:null}});
+addEventListener('pointerup',()=>{touchDir=null});
+addEventListener('blur',()=>{for(const k in keys)keys[k]=0});
+
+// 網址參數：?style=1..7&mode=sheet|play&freeze=1（截圖用）
+const QP=new URLSearchParams(location.search);
+let frozen=QP.get('freeze')=='1';
+setStyle(clamp((+QP.get('style')||1)-1,0,6));if(QP.get('dyn')=='0')setDyn(false);if(QP.get('mode')=='sheet')setMode('sheet');
+if(frozen&&mode=='play')S=freezeState();
+let last=performance.now();
+function loop(now){const dt=Math.min(.033,(now-last)/1000);last=now;
+ if(mode=='play'){if(!frozen)update(S,dt);render(ctx,S,STYLES[cur],frozen);G=ctx}
+ requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+</script>
+</body></html>

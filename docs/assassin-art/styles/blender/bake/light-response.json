@@ -1,0 +1,530 @@
+{
+  "original": {
+    "response": {
+      "model": {
+        "variant": "original",
+        "file": "assassin.glb",
+        "unlit": false
+      },
+      "materials": [
+        "MeshStandardMaterial"
+      ],
+      "rows": [
+        {
+          "direction": 0,
+          "pixels": 3670,
+          "meanRGB": 72.16893732970027,
+          "meanLightDelta": 72.16893732970027,
+          "maxLightDelta": 236.66666666666666,
+          "changed": 3670
+        },
+        {
+          "direction": 1,
+          "pixels": 3939,
+          "meanRGB": 73.38131505458239,
+          "meanLightDelta": 73.38131505458239,
+          "maxLightDelta": 239.33333333333334,
+          "changed": 3939
+        },
+        {
+          "direction": 2,
+          "pixels": 3913,
+          "meanRGB": 76.1328051793168,
+          "meanLightDelta": 76.13186813186813,
+          "maxLightDelta": 215.33333333333334,
+          "changed": 3913
+        },
+        {
+          "direction": 3,
+          "pixels": 3876,
+          "meanRGB": 75.9937220502236,
+          "meanLightDelta": 75.99294805641554,
+          "maxLightDelta": 210.33333333333334,
+          "changed": 3876
+        },
+        {
+          "direction": 4,
+          "pixels": 3419,
+          "meanRGB": 74.9812810763381,
+          "meanLightDelta": 74.9812810763381,
+          "maxLightDelta": 227.33333333333334,
+          "changed": 3419
+        },
+        {
+          "direction": 5,
+          "pixels": 3691,
+          "meanRGB": 67.15063668382552,
+          "meanLightDelta": 67.15063668382552,
+          "maxLightDelta": 229,
+          "changed": 3691
+        },
+        {
+          "direction": 6,
+          "pixels": 3872,
+          "meanRGB": 65.94800275482093,
+          "meanLightDelta": 65.94714187327824,
+          "maxLightDelta": 227.66666666666666,
+          "changed": 3872
+        },
+        {
+          "direction": 7,
+          "pixels": 3538,
+          "meanRGB": 70.20548332391182,
+          "meanLightDelta": 70.20548332391182,
+          "maxLightDelta": 231.33333333333334,
+          "changed": 3538
+        }
+      ]
+    },
+    "scenes": [
+      {
+        "look": 0,
+        "stats": [
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          }
+        ]
+      },
+      {
+        "look": 2,
+        "stats": [
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          }
+        ]
+      },
+      {
+        "look": 4,
+        "stats": [
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  "baked": {
+    "response": {
+      "model": {
+        "variant": "baked",
+        "file": "assassin_baked.glb",
+        "unlit": true
+      },
+      "materials": [
+        "MeshBasicMaterial"
+      ],
+      "rows": [
+        {
+          "direction": 0,
+          "pixels": 3670,
+          "meanRGB": 65.60154405086286,
+          "meanLightDelta": 0,
+          "maxLightDelta": 0,
+          "changed": 0
+        },
+        {
+          "direction": 1,
+          "pixels": 3939,
+          "meanRGB": 66.84048404840485,
+          "meanLightDelta": 0,
+          "maxLightDelta": 0,
+          "changed": 0
+        },
+        {
+          "direction": 2,
+          "pixels": 3913,
+          "meanRGB": 69.1559758071386,
+          "meanLightDelta": 0,
+          "maxLightDelta": 0,
+          "changed": 0
+        },
+        {
+          "direction": 3,
+          "pixels": 3876,
+          "meanRGB": 68.24793601651187,
+          "meanLightDelta": 0,
+          "maxLightDelta": 0,
+          "changed": 0
+        },
+        {
+          "direction": 4,
+          "pixels": 3419,
+          "meanRGB": 66.47284781125086,
+          "meanLightDelta": 0,
+          "maxLightDelta": 0,
+          "changed": 0
+        },
+        {
+          "direction": 5,
+          "pixels": 3691,
+          "meanRGB": 57.573466991781814,
+          "meanLightDelta": 0,
+          "maxLightDelta": 0,
+          "changed": 0
+        },
+        {
+          "direction": 6,
+          "pixels": 3872,
+          "meanRGB": 56.637052341597794,
+          "meanLightDelta": 0,
+          "maxLightDelta": 0,
+          "changed": 0
+        },
+        {
+          "direction": 7,
+          "pixels": 3538,
+          "meanRGB": 62.096664782362915,
+          "meanLightDelta": 0,
+          "maxLightDelta": 0,
+          "changed": 0
+        }
+      ]
+    },
+    "scenes": [
+      {
+        "look": 0,
+        "stats": [
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "蘆汀長卷",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          }
+        ]
+      },
+      {
+        "look": 2,
+        "stats": [
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "逆光剪影",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          }
+        ]
+      },
+      {
+        "look": 4,
+        "stats": [
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          },
+          {
+            "name": "幽冥鬼火",
+            "center": [
+              0.5,
+              0.4326564970298523
+            ]
+          }
+        ]
+      }
+    ],
+    "errors": []
+  }
+}

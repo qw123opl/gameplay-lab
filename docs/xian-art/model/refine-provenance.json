@@ -1,0 +1,68 @@
+{
+  "codeCommit": "62f97bb7c12e2e3a1dac0d8ec74f1b544a2f6e4a",
+  "sources": {
+    "game/styles/blender/assets/xian_x1.glb": "4779a61f254b1af355137c1ccd794422003f67bdfee5e27a19b93ecc6448c6df",
+    "game/styles/blender/xian.js": "c07acd6422d310f711364b75f8997d7b96245b8bc92565286bf5fd9b031621f4",
+    "tools/blender/build_xian.py": "5593e6aa83b890ecac74156b24f85caf2283f540e074f857d48f522858e8ac90",
+    "tools/blender/refine_xian.py": "a28b9b8b16e73708288579ce574d144d4858b8ec342606e802559d2a803ce44a",
+    "tools/blender/capture-xian.mjs": "173357f90dbeb5489a0c14cbc93e778fa68102070c6a001a56cccc551edf7fca",
+    "tools/blender/check-xian.mjs": "64d42503966f4580adfaebac10dd44965da03f53c175c9f89901b25d3728f469"
+  },
+  "cases": [
+    {
+      "case": "original-normal",
+      "status": "passed",
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "commit": "62f97bb7c12e2e3a1dac0d8ec74f1b544a2f6e4a",
+      "sourcesMatch": true
+    },
+    {
+      "case": "original-low",
+      "status": "passed",
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "commit": "62f97bb7c12e2e3a1dac0d8ec74f1b544a2f6e4a",
+      "sourcesMatch": true
+    },
+    {
+      "case": "inkhat-normal",
+      "status": "passed",
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "commit": "62f97bb7c12e2e3a1dac0d8ec74f1b544a2f6e4a",
+      "sourcesMatch": true
+    },
+    {
+      "case": "inkhat-low",
+      "status": "passed",
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "commit": "62f97bb7c12e2e3a1dac0d8ec74f1b544a2f6e4a",
+      "sourcesMatch": true
+    }
+  ],
+  "runtime": "runtime-checks-refine-v5.json",
+  "artStatus": "partial: remaining folded robe self-overlap in inverted roll frames",
+  "additionalTripoCredits": 0
+}

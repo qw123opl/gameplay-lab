@@ -1,0 +1,365 @@
+{
+  "checks": [
+    {
+      "id": "default-inkhat-standard",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8774/game/styles/blender/index.html",
+        "model": "inkhat",
+        "selected": "modelInkhat",
+        "shading": {
+          "key": "scene",
+          "ramp": "off",
+          "rim": 0,
+          "active": false,
+          "keyDirectionView": [
+            -0.2795252103711001,
+            0.449236945239268,
+            0.8485586743408395
+          ],
+          "sourceBaked": false,
+          "relit": false
+        },
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    },
+    {
+      "id": "v4-toon-opt-in",
+      "pass": true,
+      "detail": {
+        "url": "http://127.0.0.1:8774/game/styles/blender/index.html?model=inkhat_v4&shading=toon&nocd=smoke",
+        "model": "inkhat_v4",
+        "selected": "modelInkhatV4",
+        "shading": {
+          "key": "camera",
+          "ramp": "3",
+          "rim": 0.22,
+          "active": true,
+          "keyDirectionView": [
+            -0.2795252103711001,
+            0.449236945239268,
+            0.8485586743408395
+          ],
+          "sourceBaked": false,
+          "relit": false
+        },
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    },
+    {
+      "id": "switch-retains-query",
+      "pass": true,
+      "detail": [
+        "http://127.0.0.1:8774/game/styles/blender/index.html?model=original&shading=toon&nocd=smoke",
+        "http://127.0.0.1:8774/game/styles/blender/index.html?model=v2&shading=toon&nocd=smoke",
+        "http://127.0.0.1:8774/game/styles/blender/index.html?model=v3&shading=toon&nocd=smoke",
+        "http://127.0.0.1:8774/game/styles/blender/index.html?model=baked&shading=toon&nocd=smoke",
+        "http://127.0.0.1:8774/game/styles/blender/index.html?model=inkhat&shading=toon&nocd=smoke",
+        "http://127.0.0.1:8774/game/styles/blender/index.html?model=inkhat_v4&shading=toon&nocd=smoke"
+      ]
+    },
+    {
+      "id": "compare-default-unchanged",
+      "pass": true,
+      "detail": [
+        {
+          "model": "inkhat",
+          "shading": false
+        },
+        {
+          "model": "inkhat",
+          "shading": false
+        },
+        {
+          "model": "inkhat",
+          "shading": false
+        }
+      ]
+    },
+    {
+      "id": "compare-pair",
+      "pass": true,
+      "detail": [
+        "inkhat",
+        "inkhat_v4"
+      ]
+    },
+    {
+      "id": "mobile-v4-no-horizontal-overflow",
+      "pass": false,
+      "detail": {
+        "targetWidth": 390,
+        "url": "http://127.0.0.1:8774/game/styles/blender/index.html?model=inkhat_v4",
+        "model": "inkhat_v4",
+        "selected": "modelInkhatV4",
+        "shading": {
+          "key": "scene",
+          "ramp": "off",
+          "rim": 0,
+          "active": false,
+          "keyDirectionView": [
+            -0.2795252103711001,
+            0.449236945239268,
+            0.8485586743408395
+          ],
+          "sourceBaked": false,
+          "relit": false
+        },
+        "width": 432,
+        "scrollWidth": 432,
+        "clientWidth": 390
+      }
+    },
+    {
+      "id": "mobile-baseline-same-width",
+      "pass": true,
+      "detail": {
+        "inkhat": {
+          "url": "http://127.0.0.1:8774/game/styles/blender/index.html?model=inkhat",
+          "model": "inkhat",
+          "selected": "modelInkhat",
+          "shading": {
+            "key": "scene",
+            "ramp": "off",
+            "rim": 0,
+            "active": false,
+            "keyDirectionView": [
+              -0.2795252103711001,
+              0.449236945239268,
+              0.8485586743408395
+            ],
+            "sourceBaked": false,
+            "relit": false
+          },
+          "width": 432,
+          "scrollWidth": 432,
+          "clientWidth": 390
+        },
+        "inkhat_v4": {
+          "url": "http://127.0.0.1:8774/game/styles/blender/index.html?model=inkhat_v4",
+          "model": "inkhat_v4",
+          "selected": "modelInkhatV4",
+          "shading": {
+            "key": "scene",
+            "ramp": "off",
+            "rim": 0,
+            "active": false,
+            "keyDirectionView": [
+              -0.2795252103711001,
+              0.449236945239268,
+              0.8485586743408395
+            ],
+            "sourceBaked": false,
+            "relit": false
+          },
+          "width": 432,
+          "scrollWidth": 432,
+          "clientWidth": 390
+        }
+      }
+    },
+    {
+      "id": "standalone-v4-offline",
+      "pass": true,
+      "detail": {
+        "url": "file:///tmp/assassin-inkhat-v4-standalone.html?verify=1&seed=12345&model=inkhat_v4",
+        "model": "inkhat_v4",
+        "selected": "modelInkhatV4",
+        "shading": {
+          "key": "scene",
+          "ramp": "off",
+          "rim": 0,
+          "active": false,
+          "keyDirectionView": [
+            -0.2795252103711001,
+            0.449236945239268,
+            0.8485586743408395
+          ],
+          "sourceBaked": false,
+          "relit": false
+        },
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    },
+    {
+      "id": "offline-move",
+      "pass": true,
+      "detail": {
+        "start": -7.5,
+        "end": -5.585835700160663
+      }
+    },
+    {
+      "id": "offline-dodge",
+      "pass": true,
+      "detail": "K triggers dodge"
+    },
+    {
+      "id": "offline-attack",
+      "pass": true,
+      "detail": "J triggers attack"
+    },
+    {
+      "id": "offline-default",
+      "pass": true,
+      "detail": {
+        "url": "file:///tmp/assassin-inkhat-v4-standalone.html",
+        "model": "inkhat",
+        "selected": "modelInkhat",
+        "shading": {
+          "key": "scene",
+          "ramp": "off",
+          "rim": 0,
+          "active": false,
+          "keyDirectionView": [
+            -0.2795252103711001,
+            0.449236945239268,
+            0.8485586743408395
+          ],
+          "sourceBaked": false,
+          "relit": false
+        },
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    },
+    {
+      "id": "offline-?model=original",
+      "pass": true,
+      "detail": {
+        "url": "file:///tmp/assassin-inkhat-v4-standalone.html?model=original",
+        "model": "original",
+        "selected": "modelOriginal",
+        "shading": {
+          "key": "scene",
+          "ramp": "off",
+          "rim": 0,
+          "active": false,
+          "keyDirectionView": [
+            -0.2795252103711001,
+            0.449236945239268,
+            0.8485586743408395
+          ],
+          "sourceBaked": false,
+          "relit": false
+        },
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    },
+    {
+      "id": "offline-?model=v2",
+      "pass": true,
+      "detail": {
+        "url": "file:///tmp/assassin-inkhat-v4-standalone.html?model=v2",
+        "model": "v2",
+        "selected": "modelV2",
+        "shading": {
+          "key": "scene",
+          "ramp": "off",
+          "rim": 0,
+          "active": false,
+          "keyDirectionView": [
+            -0.2795252103711001,
+            0.449236945239268,
+            0.8485586743408395
+          ],
+          "sourceBaked": false,
+          "relit": false
+        },
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    },
+    {
+      "id": "offline-?model=v3",
+      "pass": true,
+      "detail": {
+        "url": "file:///tmp/assassin-inkhat-v4-standalone.html?model=v3",
+        "model": "v3",
+        "selected": "modelV3",
+        "shading": {
+          "key": "scene",
+          "ramp": "off",
+          "rim": 0,
+          "active": false,
+          "keyDirectionView": [
+            -0.2795252103711001,
+            0.449236945239268,
+            0.8485586743408395
+          ],
+          "sourceBaked": false,
+          "relit": false
+        },
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    },
+    {
+      "id": "offline-?model=baked",
+      "pass": true,
+      "detail": {
+        "url": "file:///tmp/assassin-inkhat-v4-standalone.html?model=baked",
+        "model": "baked",
+        "selected": "modelBaked",
+        "shading": {
+          "key": "scene",
+          "ramp": "off",
+          "rim": 0,
+          "active": false,
+          "keyDirectionView": [
+            -0.2795252103711001,
+            0.449236945239268,
+            0.8485586743408395
+          ],
+          "sourceBaked": true,
+          "relit": false
+        },
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    },
+    {
+      "id": "offline-?model=inkhat",
+      "pass": true,
+      "detail": {
+        "url": "file:///tmp/assassin-inkhat-v4-standalone.html?model=inkhat",
+        "model": "inkhat",
+        "selected": "modelInkhat",
+        "shading": {
+          "key": "scene",
+          "ramp": "off",
+          "rim": 0,
+          "active": false,
+          "keyDirectionView": [
+            -0.2795252103711001,
+            0.449236945239268,
+            0.8485586743408395
+          ],
+          "sourceBaked": false,
+          "relit": false
+        },
+        "width": 1280,
+        "scrollWidth": 1280,
+        "clientWidth": 1280
+      }
+    }
+  ],
+  "passed": 16,
+  "total": 17,
+  "limitations": [
+    "Mobile viewport emulation only, not a physical phone or Safari.",
+    "Offline file is generated separately; tracked standalone remains unchanged."
+  ]
+}

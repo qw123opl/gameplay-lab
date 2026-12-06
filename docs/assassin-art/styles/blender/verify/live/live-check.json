@@ -1,0 +1,32 @@
+[
+  {
+    "name": "http-normal",
+    "pass": true,
+    "state": {
+      "time": 0.44589999999999985,
+      "x": -0.09881722820144447,
+      "smoke": true,
+      "nocd": {
+        "shadow": false,
+        "smoke": true,
+        "ult": false
+      }
+    },
+    "errors": []
+  },
+  {
+    "name": "standalone-offline",
+    "pass": true,
+    "state": {
+      "time": 0.4133000000000009,
+      "x": -0.11488201514111644,
+      "smoke": true,
+      "nocd": {
+        "shadow": false,
+        "smoke": true,
+        "ult": false
+      }
+    },
+    "errors": []
+  }
+]

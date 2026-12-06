@@ -1,0 +1,26 @@
+[
+  {
+    "title": "原版刺客",
+    "model": "original",
+    "bones": 57,
+    "follow": false,
+    "deterministic": false,
+    "time": 28.630499999999838
+  },
+  {
+    "title": "跟隨骨刺客",
+    "model": "v2",
+    "bones": 60,
+    "follow": true,
+    "deterministic": false,
+    "time": 28.533199999999457
+  },
+  {
+    "title": "動作修正刺客",
+    "model": "v3",
+    "bones": 60,
+    "follow": true,
+    "deterministic": false,
+    "time": 28.531599999999937
+  }
+]

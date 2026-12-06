@@ -1,0 +1,166 @@
+{
+  "source": "game/styles/blender/assets/assassin_inkhat.glb",
+  "sourceSha256": "d060e62090a5d084ab99d0bc5a44d4a99da5b839c8551a2c00142a1219314a4a",
+  "samples": 121,
+  "actions": {
+    "run": {
+      "duration": 0.6666666865348816,
+      "sourceAction": "run",
+      "baseTrack": "run__source_base",
+      "correctionTrack": "run__12_principles_v4",
+      "changedBones": [
+        "DEF-forearm.L",
+        "DEF-forearm.R",
+        "DEF-spine.003",
+        "DEF-upper_arm.L",
+        "DEF-upper_arm.R"
+      ],
+      "armKeys": null,
+      "maxAnkleAnchorError": 0,
+      "maxTipTargetError": 0
+    },
+    "dodge": {
+      "duration": 0.33000001311302185,
+      "sourceAction": "dodge",
+      "baseTrack": "dodge__source_base",
+      "correctionTrack": "dodge__12_principles_v4",
+      "changedBones": [
+        "DEF-f_index.01.L",
+        "DEF-f_index.01.R",
+        "DEF-f_index.02.L",
+        "DEF-f_index.02.R",
+        "DEF-f_index.03.L",
+        "DEF-f_index.03.R",
+        "DEF-f_middle.01.L",
+        "DEF-f_middle.01.R",
+        "DEF-f_middle.02.L",
+        "DEF-f_middle.02.R",
+        "DEF-f_middle.03.L",
+        "DEF-f_middle.03.R",
+        "DEF-f_pinky.01.L",
+        "DEF-f_pinky.01.R",
+        "DEF-f_pinky.02.L",
+        "DEF-f_pinky.02.R",
+        "DEF-f_pinky.03.L",
+        "DEF-f_pinky.03.R",
+        "DEF-f_ring.01.L",
+        "DEF-f_ring.01.R",
+        "DEF-f_ring.02.L",
+        "DEF-f_ring.02.R",
+        "DEF-f_ring.03.L",
+        "DEF-f_ring.03.R",
+        "DEF-foot.L",
+        "DEF-foot.R",
+        "DEF-forearm.L",
+        "DEF-forearm.R",
+        "DEF-hand.L",
+        "DEF-hand.R",
+        "DEF-head",
+        "DEF-hips",
+        "DEF-neck",
+        "DEF-shin.L",
+        "DEF-shin.R",
+        "DEF-spine.002",
+        "DEF-spine.003",
+        "DEF-thigh.L",
+        "DEF-thigh.R",
+        "DEF-thumb.01.L",
+        "DEF-thumb.01.R",
+        "DEF-thumb.02.L",
+        "DEF-thumb.02.R",
+        "DEF-thumb.03.L",
+        "DEF-thumb.03.R",
+        "DEF-toe.L",
+        "DEF-toe.R",
+        "DEF-upper_arm.L",
+        "DEF-upper_arm.R",
+        "Scarf1",
+        "Scarf2",
+        "Scarf3",
+        "Scarf4",
+        "root"
+      ],
+      "armKeys": null,
+      "maxAnkleAnchorError": 0,
+      "maxTipTargetError": 0
+    },
+    "flurry": {
+      "duration": 3.0,
+      "sourceAction": "flurry",
+      "baseTrack": "flurry__source_base",
+      "correctionTrack": "flurry__12_principles_v4",
+      "changedBones": [
+        "DEF-foot.L",
+        "DEF-foot.R",
+        "DEF-hips",
+        "DEF-shin.L",
+        "DEF-shin.R",
+        "DEF-thigh.L",
+        "DEF-thigh.R"
+      ],
+      "armKeys": null,
+      "maxAnkleAnchorError": 8.724499445143013e-07,
+      "maxTipTargetError": 0
+    },
+    "light2": {
+      "duration": 1.5666667222976685,
+      "sourceAction": "light2",
+      "baseTrack": "light2__source_base",
+      "correctionTrack": "light2__12_principles_v4",
+      "changedBones": [
+        "DEF-forearm.L",
+        "DEF-forearm.R",
+        "DEF-hand.L",
+        "DEF-hand.R",
+        "DEF-upper_arm.L",
+        "DEF-upper_arm.R"
+      ],
+      "armKeys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.26,
+          0.26
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.4,
+          0.4
+        ],
+        [
+          0.5,
+          0.5
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "maxAnkleAnchorError": 0,
+      "maxTipTargetError": 0.06645881407941222
+    }
+  },
+  "method": "original sampled base + COMBINE correction; no source curve edits",
+  "outputSha256": "d2d580e53f63dbf4abe839764a2a1641978df735567dd286a94ba0c77f136840",
+  "bytes": 3658228,
+  "originalBlenderActionHashesUnchanged": {
+    "backstab": "6c5af29930dc6f291382c7e1ccae90cc29d2e57592a19516f982faa3b9afe453",
+    "cast": "25f983349e7e2322e5cf6ac56f72c62f7eb9bfb79cdcefe055554b15eea2a963",
+    "chainhit": "d79806292b9bb1493a7dad3f79c9e3dd5b3959dd142bce9e3c79086e8ea73e90",
+    "charge": "ab3e54012d29f52a522bf44725e72fabdf8ad645ecd07e867214ff4f925005f6",
+    "dashstab": "637353620f436ca6415c2c19eb266aded21aa413e06a0ab283459b366c13bca4",
+    "dodge": "0402b49a1628a3eec2e178aba6d42d45c9ace33b291cec9b7990cd954d8a554a",
+    "finisher": "e6f451e12e3a9b00ee2c53aa09324ce95cccd3fcb274534f3d17488fb011dcc7",
+    "flurry": "4a05ffef81845c3d1ee1692fa7e5ff746d30f6196974355e3535bcdd6ed95c0d",
+    "hurt": "4ce0efcd5c85cba4ee8783e7db9cec90784cce103bd2794818bb5c6f7b527591",
+    "idle": "bc159cecf047b5a762500e56d7568ca8f09c0c0f5fbf44a8ef596459a67e682f",
+    "light": "f19ea74b862d1f8583024ea6c114623098b24f5d979ac2d315c44ed2ed2a7810",
+    "light2": "10efe76d4739c044bd54d1aaae28b25ed04609f5d94daf6aa5767af25f79f19c",
+    "run": "157b4067e48b14f662ead4a31229b59e87adeceee3598126718e08379660a36f"
+  }
+}

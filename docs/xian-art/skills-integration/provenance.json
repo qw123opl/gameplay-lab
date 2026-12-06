@@ -1,0 +1,18 @@
+{
+  "runtimeCommit": "32223f66e4165875edc3d4b0fc572df8c53ac52d",
+  "previousReview": "db95da96d12302aab0a7fe3ce04163235769b010",
+  "sources": {
+    "game/styles/blender/xian.js": "7cd6d01122c236da9b01164dc3776e76ecca9f13834f0df0371aacf0f9282b7b",
+    "game/styles/blender/xian-fx.js": "1931b00191e9f8a1e3e08308487ece4a3d0909cab2929b074407190e634a4fe2",
+    "game/styles/blender/xian-motion.js": "21d5cdfd426f7172f6c56497019ed987b2c9810e0df8e1a6b410f76c487f61cc",
+    "game/styles/blender/index.html": "9c7fdafa6770f7ea64d6a5d3101d90c5718af653634b03a70451b9d749719613",
+    "game/styles/blender/assets/xian_x1_v3.glb": "ecfb95725a2b3035c98a16a8be475e0106673f7320d13dc0bafd95af1544995f",
+    "game/styles/blender/assets/xian_fx.png": "719cbc376efddb1ce307c4058eb037190ccbeb5f15f9e0a71b295b106026e997",
+    "game/styles/blender/assets/xian_x1_v2.glb": "3f0530c38d86a60e28fc93ad0260cd2ce18cdc37c1629335ae70e252f925f2ec"
+  },
+  "rawWork": "evidence/xian-skills-fix/",
+  "videoMethod": "Real keyboard; 60 fps; three takes per skill; five stationary high-health targets; damage/knockback/hit-stop remain active.",
+  "maskMethod": "Same pose and camera. RGB sum >24; reject repeat-render RGB sum >6. Denominator is same pose at full opacity without enemy occlusion; preserve visible and occluded denominators separately.",
+  "verificationSourcesMatch": true,
+  "unchangedGLB": true
+}

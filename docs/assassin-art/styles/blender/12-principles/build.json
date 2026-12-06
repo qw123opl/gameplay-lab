@@ -1,0 +1,134 @@
+{
+  "sourceSha256": "a5d225f6835899f8a8109908c30fa78e4128a86099a59bda6549e933675bb990",
+  "samples": 61,
+  "actions": {
+    "light": {
+      "sourceAction": "light",
+      "baseTrack": "light__retimed_base",
+      "correctionTrack": "light__12_principles_correction",
+      "maxAnkleAnchorError": 8.679846453196227e-07,
+      "duration": 1.399999976158142,
+      "armKeys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.25,
+          0.25
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.4,
+          0.4
+        ],
+        [
+          0.52,
+          0.48
+        ],
+        [
+          0.76,
+          0.88
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "light2": {
+      "sourceAction": "light2",
+      "baseTrack": "light2__retimed_base",
+      "correctionTrack": "light2__12_principles_correction",
+      "maxAnkleAnchorError": 9.500585871514726e-07,
+      "duration": 1.5666667222976685,
+      "armKeys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.26,
+          0.26
+        ],
+        [
+          0.32,
+          0.32
+        ],
+        [
+          0.43,
+          0.43
+        ],
+        [
+          0.55,
+          0.5
+        ],
+        [
+          0.8,
+          0.86
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "finisher": {
+      "sourceAction": "finisher",
+      "baseTrack": "finisher__retimed_base",
+      "correctionTrack": "finisher__12_principles_correction",
+      "maxAnkleAnchorError": 1.4902325301594743e-06,
+      "duration": 2.0,
+      "armKeys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.27,
+          0.29
+        ],
+        [
+          0.32,
+          0.32
+        ],
+        [
+          0.44,
+          0.44
+        ],
+        [
+          0.57,
+          0.53
+        ],
+        [
+          0.82,
+          0.86
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "outputSha256": "36303520130ea654f78628c3156d2af877471de7007e6afabf19e021a1071961",
+  "bytes": 3443904,
+  "originalBlenderActionHashesUnchanged": {
+    "backstab": "6c5af29930dc6f291382c7e1ccae90cc29d2e57592a19516f982faa3b9afe453",
+    "cast": "25f983349e7e2322e5cf6ac56f72c62f7eb9bfb79cdcefe055554b15eea2a963",
+    "chainhit": "d79806292b9bb1493a7dad3f79c9e3dd5b3959dd142bce9e3c79086e8ea73e90",
+    "charge": "ab3e54012d29f52a522bf44725e72fabdf8ad645ecd07e867214ff4f925005f6",
+    "dashstab": "637353620f436ca6415c2c19eb266aded21aa413e06a0ab283459b366c13bca4",
+    "dodge": "0402b49a1628a3eec2e178aba6d42d45c9ace33b291cec9b7990cd954d8a554a",
+    "finisher": "9c90fea3c939d35cc83c47ee92289cd1a97bda87673ccb73948ea687f8df61ca",
+    "flurry": "4a05ffef81845c3d1ee1692fa7e5ff746d30f6196974355e3535bcdd6ed95c0d",
+    "hurt": "4ce0efcd5c85cba4ee8783e7db9cec90784cce103bd2794818bb5c6f7b527591",
+    "idle": "bc159cecf047b5a762500e56d7568ca8f09c0c0f5fbf44a8ef596459a67e682f",
+    "light": "c16b724d0bde006c46f036571af4f4889e82aa2979f52c2b7234d15ba68287cc",
+    "light2": "c3ace66d2b463e7abe2ea21da1e40e06cf7fc18f40d0aff9d564b2495aa3c0c6",
+    "run": "157b4067e48b14f662ead4a31229b59e87adeceee3598126718e08379660a36f"
+  }
+}

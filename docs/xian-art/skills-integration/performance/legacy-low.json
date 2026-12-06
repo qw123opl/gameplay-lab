@@ -1,0 +1,380 @@
+{
+  "quality": "low",
+  "mode": "legacy",
+  "method": "Real rAF; 2 warmup rounds then 10 rounds, each R/J/J/Q. Training HP/position/qi/cooldowns restored before each round. No recorder or concurrent verifier.",
+  "warmupRounds": 2,
+  "rounds": 10,
+  "seconds": 37.9833,
+  "frames": 2280,
+  "fps": 60.000052654719305,
+  "p50": 16.69999999999709,
+  "p95": 18.299999999999272,
+  "max": 18.80000000000291,
+  "over25": 0,
+  "peaks": {
+    "calls": 216,
+    "triangles": 37310,
+    "fxTriangles": 0
+  },
+  "memory": [
+    {
+      "round": 1,
+      "geometries": 78,
+      "textures": 33,
+      "fx": {
+        "mode": "legacy",
+        "drawCalls": 0,
+        "triangles": 0,
+        "textures": 0
+      }
+    },
+    {
+      "round": 2,
+      "geometries": 78,
+      "textures": 33,
+      "fx": {
+        "mode": "legacy",
+        "drawCalls": 0,
+        "triangles": 0,
+        "textures": 0
+      }
+    },
+    {
+      "round": 3,
+      "geometries": 78,
+      "textures": 33,
+      "fx": {
+        "mode": "legacy",
+        "drawCalls": 0,
+        "triangles": 0,
+        "textures": 0
+      }
+    },
+    {
+      "round": 4,
+      "geometries": 78,
+      "textures": 33,
+      "fx": {
+        "mode": "legacy",
+        "drawCalls": 0,
+        "triangles": 0,
+        "textures": 0
+      }
+    },
+    {
+      "round": 5,
+      "geometries": 78,
+      "textures": 33,
+      "fx": {
+        "mode": "legacy",
+        "drawCalls": 0,
+        "triangles": 0,
+        "textures": 0
+      }
+    },
+    {
+      "round": 6,
+      "geometries": 78,
+      "textures": 33,
+      "fx": {
+        "mode": "legacy",
+        "drawCalls": 0,
+        "triangles": 0,
+        "textures": 0
+      }
+    },
+    {
+      "round": 7,
+      "geometries": 78,
+      "textures": 33,
+      "fx": {
+        "mode": "legacy",
+        "drawCalls": 0,
+        "triangles": 0,
+        "textures": 0
+      }
+    },
+    {
+      "round": 8,
+      "geometries": 78,
+      "textures": 33,
+      "fx": {
+        "mode": "legacy",
+        "drawCalls": 0,
+        "triangles": 0,
+        "textures": 0
+      }
+    },
+    {
+      "round": 9,
+      "geometries": 78,
+      "textures": 33,
+      "fx": {
+        "mode": "legacy",
+        "drawCalls": 0,
+        "triangles": 0,
+        "textures": 0
+      }
+    },
+    {
+      "round": 10,
+      "geometries": 78,
+      "textures": 33,
+      "fx": {
+        "mode": "legacy",
+        "drawCalls": 0,
+        "triangles": 0,
+        "textures": 0
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "round": 0,
+      "action": "R",
+      "wall": 0.003099999856948898
+    },
+    {
+      "round": 0,
+      "action": "J point",
+      "wall": 0.701799999856949
+    },
+    {
+      "round": 0,
+      "action": "J sweep",
+      "wall": 1.4857999998569489
+    },
+    {
+      "round": 0,
+      "action": "Q",
+      "wall": 2.703399999856949
+    },
+    {
+      "round": 1,
+      "action": "R",
+      "wall": 3.803399999856949
+    },
+    {
+      "round": 1,
+      "action": "J point",
+      "wall": 4.501999999856949
+    },
+    {
+      "round": 1,
+      "action": "J sweep",
+      "wall": 5.286799999856949
+    },
+    {
+      "round": 1,
+      "action": "Q",
+      "wall": 6.502399999856949
+    },
+    {
+      "round": 2,
+      "action": "R",
+      "wall": 7.6034999998569495
+    },
+    {
+      "round": 2,
+      "action": "J point",
+      "wall": 8.303399999856948
+    },
+    {
+      "round": 2,
+      "action": "J sweep",
+      "wall": 9.086799999856948
+    },
+    {
+      "round": 2,
+      "action": "Q",
+      "wall": 10.303399999856948
+    },
+    {
+      "round": 3,
+      "action": "R",
+      "wall": 11.40349999985695
+    },
+    {
+      "round": 3,
+      "action": "J point",
+      "wall": 12.103399999856949
+    },
+    {
+      "round": 3,
+      "action": "J sweep",
+      "wall": 12.88679999985695
+    },
+    {
+      "round": 3,
+      "action": "Q",
+      "wall": 14.103399999856949
+    },
+    {
+      "round": 4,
+      "action": "R",
+      "wall": 15.20349999985695
+    },
+    {
+      "round": 4,
+      "action": "J point",
+      "wall": 15.902499999856948
+    },
+    {
+      "round": 4,
+      "action": "J sweep",
+      "wall": 16.68669999985695
+    },
+    {
+      "round": 4,
+      "action": "Q",
+      "wall": 17.901999999856947
+    },
+    {
+      "round": 5,
+      "action": "R",
+      "wall": 19.00159999985695
+    },
+    {
+      "round": 5,
+      "action": "J point",
+      "wall": 19.703499999856948
+    },
+    {
+      "round": 5,
+      "action": "J sweep",
+      "wall": 20.48679999985695
+    },
+    {
+      "round": 5,
+      "action": "Q",
+      "wall": 21.703499999856948
+    },
+    {
+      "round": 6,
+      "action": "R",
+      "wall": 22.80309999985695
+    },
+    {
+      "round": 6,
+      "action": "J point",
+      "wall": 23.50179999985695
+    },
+    {
+      "round": 6,
+      "action": "J sweep",
+      "wall": 24.28679999985695
+    },
+    {
+      "round": 6,
+      "action": "Q",
+      "wall": 25.50339999985695
+    },
+    {
+      "round": 7,
+      "action": "R",
+      "wall": 26.60229999985695
+    },
+    {
+      "round": 7,
+      "action": "J point",
+      "wall": 27.30339999985695
+    },
+    {
+      "round": 7,
+      "action": "J sweep",
+      "wall": 28.08679999985695
+    },
+    {
+      "round": 7,
+      "action": "Q",
+      "wall": 29.30189999985695
+    },
+    {
+      "round": 8,
+      "action": "R",
+      "wall": 30.40309999985695
+    },
+    {
+      "round": 8,
+      "action": "J point",
+      "wall": 31.103499999856947
+    },
+    {
+      "round": 8,
+      "action": "J sweep",
+      "wall": 31.886699999856948
+    },
+    {
+      "round": 8,
+      "action": "Q",
+      "wall": 33.10339999985695
+    },
+    {
+      "round": 9,
+      "action": "R",
+      "wall": 34.20339999985695
+    },
+    {
+      "round": 9,
+      "action": "J point",
+      "wall": 34.90179999985695
+    },
+    {
+      "round": 9,
+      "action": "J sweep",
+      "wall": 35.68579999985695
+    },
+    {
+      "round": 9,
+      "action": "Q",
+      "wall": 36.90349999985695
+    },
+    {
+      "round": 10,
+      "action": "R",
+      "wall": 38.00349999985695
+    },
+    {
+      "round": 10,
+      "action": "J point",
+      "wall": 38.70339999985695
+    },
+    {
+      "round": 10,
+      "action": "J sweep",
+      "wall": 39.48589999985695
+    },
+    {
+      "round": 10,
+      "action": "Q",
+      "wall": 40.703499999856945
+    },
+    {
+      "round": 11,
+      "action": "R",
+      "wall": 41.80209999985695
+    },
+    {
+      "round": 11,
+      "action": "J point",
+      "wall": 42.503399999856946
+    },
+    {
+      "round": 11,
+      "action": "J sweep",
+      "wall": 43.28579999985695
+    },
+    {
+      "round": 11,
+      "action": "Q",
+      "wall": 44.50169999985695
+    }
+  ],
+  "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+  "canvas": [
+    960,
+    600
+  ],
+  "devicePixelRatio": 1,
+  "errors": []
+}

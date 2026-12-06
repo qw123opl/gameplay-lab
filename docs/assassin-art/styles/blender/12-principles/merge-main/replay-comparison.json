@@ -1,0 +1,16 @@
+{
+  "variants": [
+    {
+      "model": "v2",
+      "recordedFrames": 828,
+      "inputMatchesOriginal": true,
+      "allGameplayFxStatesMatchIgnoringModel": true
+    },
+    {
+      "model": "v3",
+      "recordedFrames": 828,
+      "inputMatchesOriginal": true,
+      "allGameplayFxStatesMatchIgnoringModel": true
+    }
+  ]
+}

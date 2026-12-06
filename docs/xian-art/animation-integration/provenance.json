@@ -1,0 +1,39 @@
+{
+  "implementation_commit": "4b161fa9b1702d9b26ff2fd5d47459f2e8cb7bb3",
+  "official_cases": [
+    {
+      "name": "original-normal",
+      "recorded_head_before_commit": "7f46f690fb0045c17b8887fbea7e2fb211190a28",
+      "source_files_matched_current": 60,
+      "captures": 28,
+      "changed_pixels": 0
+    },
+    {
+      "name": "original-low",
+      "recorded_head_before_commit": "7f46f690fb0045c17b8887fbea7e2fb211190a28",
+      "source_files_matched_current": 60,
+      "captures": 28,
+      "changed_pixels": 0
+    },
+    {
+      "name": "inkhat-normal",
+      "recorded_head_before_commit": "4b161fa9b1702d9b26ff2fd5d47459f2e8cb7bb3",
+      "source_files_matched_current": 60,
+      "captures": 28,
+      "changed_pixels": 0
+    },
+    {
+      "name": "inkhat-low",
+      "recorded_head_before_commit": "4b161fa9b1702d9b26ff2fd5d47459f2e8cb7bb3",
+      "source_files_matched_current": 60,
+      "captures": 28,
+      "changed_pixels": 0
+    }
+  ],
+  "delivered_files": {
+    "game/styles/blender/index.html": "549c65eb068637bb5c12a0afbcfb4cd2a241a87df43d1df9bf70e5081882372c",
+    "game/styles/blender/xian.js": "8492bfdae70152efe1166115acce859770b2effb4fb54e97473ea79a6b9ce436",
+    "game/styles/blender/xian-motion.js": "7d71b632410a87647b16034f7baa698b8480b329c2c0b14afbc8eddd58a3d51a",
+    "game/styles/blender/assets/xian_x1_v2.glb": "3f0530c38d86a60e28fc93ad0260cd2ce18cdc37c1629335ae70e252f925f2ec"
+  }
+}

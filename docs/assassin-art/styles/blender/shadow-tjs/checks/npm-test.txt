@@ -1,0 +1,26 @@
+
+> assassin-visual-verify@1.0.0 test
+> node --test compare.test.cjs
+
+TAP version 13
+# Subtest: identical RGBA passes, even one changed channel fails
+ok 1 - identical RGBA passes, even one changed channel fails
+  ---
+  duration_ms: 2.273125
+  type: 'test'
+  ...
+# Subtest: dimension changes and blank captures cannot pass
+ok 2 - dimension changes and blank captures cannot pass
+  ---
+  duration_ms: 0.992625
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 81.552833

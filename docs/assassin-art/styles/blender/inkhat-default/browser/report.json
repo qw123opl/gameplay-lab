@@ -1,0 +1,1070 @@
+{
+  "mode": "functional-only-no-pixel-baseline",
+  "checks": [
+    {
+      "id": "no-query-default",
+      "pass": true,
+      "detail": "無參數頁載入深墨斗笠，頁首選中 inkhat，standard 打光未啟用額外 shader"
+    },
+    {
+      "id": "fixture",
+      "pass": true,
+      "detail": "固定練習靶，3200 HP，敵人 AI 暫停；玩家招式及冷卻照原邏輯"
+    },
+    {
+      "id": "canvas:idle",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "paused-clock",
+      "pass": true,
+      "detail": "真實等待不會推進模擬"
+    },
+    {
+      "id": "canvas:walk",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "walk",
+      "pass": true,
+      "detail": "WASD 移動 2.342 世界單位"
+    },
+    {
+      "id": "canvas:near-target",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-1-windup",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-1-hit",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-2-windup",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-2-hit",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-3-windup",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-3-hit",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-4-windup",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:basic-4-hit",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "FX03-combo",
+      "pass": true,
+      "detail": "light → light2 → light → finisher；靶損血 72.06"
+    },
+    {
+      "id": "FX03-visible",
+      "pass": true,
+      "detail": "普攻刃光確實顯示"
+    },
+    {
+      "id": "FX04-smoke",
+      "pass": true,
+      "detail": "Q 觸發煙幕、正常冷卻及致盲"
+    },
+    {
+      "id": "canvas:smoke-start",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:smoke-bloom",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:smoke-sustain",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:smoke-cleared",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "charge-1",
+      "pass": true,
+      "detail": "按住 J 30/60 秒，提示階級 1"
+    },
+    {
+      "id": "charge-glow-1",
+      "pass": true,
+      "detail": "刀刃蓄力亮光存在"
+    },
+    {
+      "id": "canvas:charge-1",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "FX05-tier-1",
+      "pass": true,
+      "detail": "亂舞 tier=1"
+    },
+    {
+      "id": "canvas:flurry-1-hit-1",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-1-hit-3",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-1-hit-6",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-1-recover",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "flurry-1-clear",
+      "pass": true,
+      "detail": "收招後蓄力光與斬痕清除"
+    },
+    {
+      "id": "flurry-1-damage",
+      "pass": true,
+      "detail": "靶損血 42.96，六次判定已記錄"
+    },
+    {
+      "id": "charge-2",
+      "pass": true,
+      "detail": "按住 J 60/60 秒，提示階級 2"
+    },
+    {
+      "id": "charge-glow-2",
+      "pass": true,
+      "detail": "刀刃蓄力亮光存在"
+    },
+    {
+      "id": "canvas:charge-2",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "FX05-tier-2",
+      "pass": true,
+      "detail": "亂舞 tier=2"
+    },
+    {
+      "id": "canvas:flurry-2-hit-1",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-2-hit-3",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-2-hit-6",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:flurry-2-recover",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "flurry-2-clear",
+      "pass": true,
+      "detail": "收招後蓄力光與斬痕清除"
+    },
+    {
+      "id": "flurry-2-damage",
+      "pass": true,
+      "detail": "靶損血 39.62，六次判定已記錄"
+    },
+    {
+      "id": "roll-start",
+      "pass": true,
+      "detail": "K + A 啟動翻滾"
+    },
+    {
+      "id": "canvas:roll-start",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:roll-mid",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "canvas:roll-recover",
+      "pass": true,
+      "detail": "960×600 非空白畫布"
+    },
+    {
+      "id": "roll-distance",
+      "pass": true,
+      "detail": "翻滾位移 4.083"
+    },
+    {
+      "id": "fixed-step",
+      "pass": true,
+      "detail": "每一步固定 1/60 秒"
+    },
+    {
+      "id": "variant:original/standard",
+      "pass": true,
+      "detail": "既有模型／打光參數正常載入"
+    },
+    {
+      "id": "variant:original/toon",
+      "pass": true,
+      "detail": "既有模型／打光參數正常載入"
+    },
+    {
+      "id": "variant:v2/standard",
+      "pass": true,
+      "detail": "既有模型／打光參數正常載入"
+    },
+    {
+      "id": "variant:v2/toon",
+      "pass": true,
+      "detail": "既有模型／打光參數正常載入"
+    },
+    {
+      "id": "variant:v3/standard",
+      "pass": true,
+      "detail": "既有模型／打光參數正常載入"
+    },
+    {
+      "id": "variant:v3/toon",
+      "pass": true,
+      "detail": "既有模型／打光參數正常載入"
+    },
+    {
+      "id": "variant:baked/standard",
+      "pass": true,
+      "detail": "既有模型／打光參數正常載入"
+    },
+    {
+      "id": "variant:baked/toon",
+      "pass": true,
+      "detail": "既有模型／打光參數正常載入"
+    },
+    {
+      "id": "variant:inkhat/standard",
+      "pass": true,
+      "detail": "既有模型／打光參數正常載入"
+    },
+    {
+      "id": "variant:inkhat/toon",
+      "pass": true,
+      "detail": "既有模型／打光參數正常載入"
+    },
+    {
+      "id": "toon-only-default",
+      "pass": true,
+      "detail": "只指定 toon 仍載入預設 inkhat"
+    },
+    {
+      "id": "link-preserves-toon",
+      "pass": true,
+      "detail": "切回原版模型仍保留 toon 參數"
+    },
+    {
+      "id": "compare:",
+      "pass": true,
+      "detail": "三欄預設與指定組合正常載入"
+    },
+    {
+      "id": "compare:?left=original&middle=v3&right=inkhat&rightShading=toon",
+      "pass": true,
+      "detail": "三欄預設與指定組合正常載入"
+    }
+  ],
+  "variants": [
+    {
+      "url": "http://127.0.0.1:8768/game/styles/blender/index.html?model=original&shading=standard",
+      "model": {
+        "variant": "original",
+        "file": "assassin.glb",
+        "unlit": false
+      },
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 57,
+        "bytes": 3583364,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "original"
+      },
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "selected": "modelOriginal",
+      "failedPrograms": 0,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+    },
+    {
+      "url": "http://127.0.0.1:8768/game/styles/blender/index.html?model=original&shading=toon",
+      "model": {
+        "variant": "original",
+        "file": "assassin.glb",
+        "unlit": false
+      },
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 57,
+        "bytes": 3583364,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "original"
+      },
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "selected": "modelOriginal",
+      "failedPrograms": 0,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+    },
+    {
+      "url": "http://127.0.0.1:8768/game/styles/blender/index.html?model=v2&shading=standard",
+      "model": {
+        "variant": "v2",
+        "file": "assassin_v2.glb",
+        "unlit": false
+      },
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 60,
+        "bytes": 4030268,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "v2"
+      },
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "selected": "modelV2",
+      "failedPrograms": 0,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+    },
+    {
+      "url": "http://127.0.0.1:8768/game/styles/blender/index.html?model=v2&shading=toon",
+      "model": {
+        "variant": "v2",
+        "file": "assassin_v2.glb",
+        "unlit": false
+      },
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 60,
+        "bytes": 4030268,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "v2"
+      },
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "selected": "modelV2",
+      "failedPrograms": 0,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+    },
+    {
+      "url": "http://127.0.0.1:8768/game/styles/blender/index.html?model=v3&shading=standard",
+      "model": {
+        "variant": "v3",
+        "file": "assassin_v3.glb",
+        "unlit": false
+      },
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 60,
+        "bytes": 3443904,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "v3"
+      },
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "selected": "modelV3",
+      "failedPrograms": 0,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+    },
+    {
+      "url": "http://127.0.0.1:8768/game/styles/blender/index.html?model=v3&shading=toon",
+      "model": {
+        "variant": "v3",
+        "file": "assassin_v3.glb",
+        "unlit": false
+      },
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 60,
+        "bytes": 3443904,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "v3"
+      },
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "selected": "modelV3",
+      "failedPrograms": 0,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+    },
+    {
+      "url": "http://127.0.0.1:8768/game/styles/blender/index.html?model=baked&shading=standard",
+      "model": {
+        "variant": "baked",
+        "file": "assassin_baked.glb",
+        "unlit": true
+      },
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 57,
+        "bytes": 3600076,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "baked"
+      },
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": true,
+        "relit": false
+      },
+      "selected": "modelBaked",
+      "failedPrograms": 0,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+    },
+    {
+      "url": "http://127.0.0.1:8768/game/styles/blender/index.html?model=baked&shading=toon",
+      "model": {
+        "variant": "baked",
+        "file": "assassin_baked.glb",
+        "unlit": true
+      },
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 57,
+        "bytes": 3600076,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "baked"
+      },
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": true,
+        "relit": true
+      },
+      "selected": "modelBaked",
+      "failedPrograms": 0,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+    },
+    {
+      "url": "http://127.0.0.1:8768/game/styles/blender/index.html?model=inkhat&shading=standard",
+      "model": {
+        "variant": "inkhat",
+        "file": "assassin_inkhat.glb",
+        "unlit": false
+      },
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 60,
+        "bytes": 4097368,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "inkhat"
+      },
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "selected": "modelInkhat",
+      "failedPrograms": 0,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+    },
+    {
+      "url": "http://127.0.0.1:8768/game/styles/blender/index.html?model=inkhat&shading=toon",
+      "model": {
+        "variant": "inkhat",
+        "file": "assassin_inkhat.glb",
+        "unlit": false
+      },
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 60,
+        "bytes": 4097368,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "inkhat"
+      },
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "selected": "modelInkhat",
+      "failedPrograms": 0,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+    }
+  ],
+  "default": {
+    "url": "http://127.0.0.1:8768/game/styles/blender/index.html",
+    "model": {
+      "variant": "inkhat",
+      "file": "assassin_inkhat.glb",
+      "unlit": false
+    },
+    "anim": {
+      "actions": [
+        "dodge",
+        "finisher",
+        "idle",
+        "light",
+        "run",
+        "light2",
+        "flurry",
+        "dashstab",
+        "backstab",
+        "chainhit",
+        "cast",
+        "charge",
+        "hurt"
+      ],
+      "bones": 60,
+      "bytes": 4097368,
+      "tris": 18237,
+      "meshes": 4,
+      "bodyTris": 17201,
+      "bodySkinned": true,
+      "model": "inkhat"
+    },
+    "shading": {
+      "key": "scene",
+      "ramp": "off",
+      "rim": 0,
+      "active": false,
+      "keyDirectionView": [
+        -0.2795252103711001,
+        0.449236945239268,
+        0.8485586743408395
+      ],
+      "sourceBaked": false,
+      "relit": false
+    },
+    "selected": "modelInkhat",
+    "failedPrograms": 0,
+    "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)"
+  },
+  "bot": {
+    "frames": 858,
+    "seconds": 14.3,
+    "travel": 2.342011473305493,
+    "rolled": 4.083310550817776,
+    "combo": [
+      "light",
+      "light2",
+      "light",
+      "finisher"
+    ],
+    "damage": 154.64399999999796
+  },
+  "captures": [
+    {
+      "name": "idle",
+      "frame": 30,
+      "sha256": "f5594d01655ec05a4bd85d9f03c84c01aaba41d7fe6a23cee94df743d09d5fb3"
+    },
+    {
+      "name": "walk",
+      "frame": 41,
+      "sha256": "8a217a82c2ce25cd7680a0b1d3a5c7311ca885cedaddfae55c51fe9d2c5da81e"
+    },
+    {
+      "name": "near-target",
+      "frame": 54,
+      "sha256": "ad90b552bc252327678dd8b9e7454ff64e811f8ff1e6591260c75c6cecdae9f3"
+    },
+    {
+      "name": "basic-1-windup",
+      "frame": 55,
+      "sha256": "d7314812a9ee5f46df7463e860f3ded79d65992b0915e83c920f5d224f326a00"
+    },
+    {
+      "name": "basic-1-hit",
+      "frame": 59,
+      "sha256": "4285687a34f036e8df61095b1f1339af8c0e20985dcbade6c34fa4a89592aee2"
+    },
+    {
+      "name": "basic-2-windup",
+      "frame": 82,
+      "sha256": "414e0d9e5a4fa5853fe14fb4163610d306abb81d5ed50e9fb181891720f641fe"
+    },
+    {
+      "name": "basic-2-hit",
+      "frame": 86,
+      "sha256": "85e97175676298fa3a95649e4bf51784a82a1510eee49318a9969dd788a3be66"
+    },
+    {
+      "name": "basic-3-windup",
+      "frame": 109,
+      "sha256": "2ea8b3dcadd677d4dc7050a66b9eee6a3991aae0a30c060b54127df658d21c65"
+    },
+    {
+      "name": "basic-3-hit",
+      "frame": 113,
+      "sha256": "c4cd662b373291acd61b9b6bd795bca3ca3a540e0eeb8fda11aea2424314bcba"
+    },
+    {
+      "name": "basic-4-windup",
+      "frame": 136,
+      "sha256": "4c1703d84cb6cb3a976b82325eb1051442ecb31c93a79794c80f5b6381e9338b"
+    },
+    {
+      "name": "basic-4-hit",
+      "frame": 144,
+      "sha256": "6158207fec215291d1d5dc32ba6a02cb7339c23393a64f7474f7fee07b6e5808"
+    },
+    {
+      "name": "smoke-start",
+      "frame": 202,
+      "sha256": "c6e0c59226412d972066e9a0df4272e4993cb9e07fe2f4849445ce05ea272b26"
+    },
+    {
+      "name": "smoke-bloom",
+      "frame": 220,
+      "sha256": "ba5c8bbd160f88ba87be72708d473c18028f25dbdb1d671d5015967e4018a140"
+    },
+    {
+      "name": "smoke-sustain",
+      "frame": 280,
+      "sha256": "98daa4d0f73244262d9c8c8cea9075dd21ce9bf55169e27f82159b5b85fc81a0"
+    },
+    {
+      "name": "smoke-cleared",
+      "frame": 532,
+      "sha256": "6290562e686671b21b44366b67534b6292439ab4671b3bc06675d1d23f1e8784"
+    },
+    {
+      "name": "charge-1",
+      "frame": 570,
+      "sha256": "d7c8dd41d3e1880a5c502a0cba1586fdc64bda6d99d332ae5c84866bc6377152"
+    },
+    {
+      "name": "flurry-1-hit-1",
+      "frame": 574,
+      "sha256": "29397f0d82683dae83d72cb6294426d3e49b15d2b785f5ce49c79cae3d9490cd"
+    },
+    {
+      "name": "flurry-1-hit-3",
+      "frame": 589,
+      "sha256": "88e80408ab38cabc4337e622e11a1b46887acb398e5be609813ea9fdbcc2ad99"
+    },
+    {
+      "name": "flurry-1-hit-6",
+      "frame": 610,
+      "sha256": "2daf8b90259504a75da9706cdb8bb664b9b17428946f1e05d7c8cf12a6cee4e2"
+    },
+    {
+      "name": "flurry-1-recover",
+      "frame": 658,
+      "sha256": "dba7683a2fa1322d87de188e413d4e07a365812df1e6099555a5dd976b83a662"
+    },
+    {
+      "name": "charge-2",
+      "frame": 747,
+      "sha256": "4f67a5c4876d3ff55cff1963373be8e7742604975d4d17afa29ae8cf042b65bf"
+    },
+    {
+      "name": "flurry-2-hit-1",
+      "frame": 751,
+      "sha256": "b3439e7e4e77abe242e41269abc815d4935e8124c0688e6228d818546a95bc6f"
+    },
+    {
+      "name": "flurry-2-hit-3",
+      "frame": 758,
+      "sha256": "15683dd04b52c14c19efac4684935e8024b343a44a4f36f2a2076a0c7e3e8e89"
+    },
+    {
+      "name": "flurry-2-hit-6",
+      "frame": 779,
+      "sha256": "858ca093b99ba7d088811905018e94881294bcc1aa98dd3e874ca55037647a68"
+    },
+    {
+      "name": "flurry-2-recover",
+      "frame": 827,
+      "sha256": "2078a657f67ec02a60417d5ed0f616c9064701ad5f69258f8b41fd6be4062e2d"
+    },
+    {
+      "name": "roll-start",
+      "frame": 828,
+      "sha256": "8b8a86b1215fadd2452425ab0cc4e12c1064c42ca8fe20c7a662991131f40e31"
+    },
+    {
+      "name": "roll-mid",
+      "frame": 834,
+      "sha256": "f1b4581ba57b5d20f3a7435836e17d8c9b20895a6bb874b7d1b1feffec238f29"
+    },
+    {
+      "name": "roll-recover",
+      "frame": 858,
+      "sha256": "80d198098f7e4482cfe8001ed8b3c6dcac4602c816b3791b63228a812c58c190"
+    }
+  ],
+  "stateSha256": "85c0321fbebc503d2bc9d830285cc13c1657dfc725893e99af229765033d0a74",
+  "inputSha256": "56fa5095a612fefbe0cd1360b18a2397bc9009044bc9d67958226256c50971f9",
+  "compareDefault": [
+    {
+      "model": "inkhat",
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "selected": "inkhat"
+    },
+    {
+      "model": "inkhat",
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "selected": "inkhat"
+    },
+    {
+      "model": "inkhat",
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "selected": "inkhat"
+    }
+  ],
+  "sources": {
+    "game/styles/blender/index.html": "cf558f35a04af98842282ca3aed8bd8432f8d61c13609ce891acd603d316af71",
+    "game/styles/blender/compare.html": "7afbe00d3fc91a3e6c434e3efa569394a5ada0246fad3af2bf5d6a63579e6062",
+    "game/styles/blender/shading.js": "6d78bf3ce24fd8e40e3af82e2d3b4fc396304112aabf0a0312c9921d169831e3",
+    "game/styles/blender/character.js": "396c8bbeef780810b8f021a82f6048c42b15c3c2a260be79922f399409ede395",
+    "game/styles/blender/fx.js": "218f7d62bd7e19db7eec9c1096529416ac706752668802244f4811aae23ded6e",
+    "game/styles/shared/game.js": "3a09e236dc8117e21af21481b5ab8c6023e44504a7d6cb5b13976ba015f7bdab",
+    "game/styles/blender/assets/assassin_inkhat.glb": "d060e62090a5d084ab99d0bc5a44d4a99da5b839c8551a2c00142a1219314a4a",
+    "tools/blender/verify/bot.cjs": "3ec81f8aaa357df8f1251b25e0b7391025f2bc111f24535b39e67e494b8a6fde"
+  },
+  "status": "functional-passed",
+  "score": {
+    "passed": 62,
+    "total": 62
+  }
+}

@@ -1,0 +1,18 @@
+# Keep reviewable reports and selected evidence; raw replay output remains local.
+*
+!*/
+!.gitignore
+!README.md
+!TESTS.md
+!*.log
+!report.json
+!report-low.json
+!unchanged-inputs.json
+!offline-input.json
+!default-page.png
+!default-eight-directions.png
+!compare-default.png
+!effects-contact-sheet.png
+!offline-default.png
+/blocked-verify/
+/offline/

@@ -1,0 +1,70 @@
+{
+  "originalBinaryPayloadUnchanged": true,
+  "originalActionsUnchanged": 13,
+  "nonAccessoryGeometryAndWeightsUnchanged": true,
+  "changedVertices": 2388,
+  "newBones": 3,
+  "restMatrixMaxError": 3.5762786865234375e-07,
+  "captures": {
+    "run": {
+      "frames": 150,
+      "bodyBoneMaxError": 0,
+      "bladeTipMaxError": 0,
+      "maxOffsetDegrees": [
+        6.589014644004609,
+        4.870141258612994,
+        2.8647889756554625
+      ]
+    },
+    "dodge": {
+      "frames": 90,
+      "bodyBoneMaxError": 0,
+      "bladeTipMaxError": 0,
+      "maxOffsetDegrees": [
+        6.5890146440048305,
+        4.870141258612395,
+        2.8647889756549536
+      ]
+    },
+    "flurry": {
+      "frames": 150,
+      "bodyBoneMaxError": 0,
+      "bladeTipMaxError": 0,
+      "maxOffsetDegrees": [
+        6.5890146440048305,
+        4.870141258612694,
+        2.8647889756549536
+      ]
+    }
+  },
+  "sprintLag": {
+    "window": [
+      35,
+      69
+    ],
+    "fps": 60,
+    "candidateFrames": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "meanAngularErrorDegrees": [
+      2.236151325477431,
+      1.7900412669475412,
+      1.4360263828146367,
+      1.3023594775291087,
+      1.451334098285195,
+      1.79598214221351,
+      2.220391613699855,
+      2.5872042736188843,
+      2.8255229110540396
+    ],
+    "bestFrames": 3
+  }
+}

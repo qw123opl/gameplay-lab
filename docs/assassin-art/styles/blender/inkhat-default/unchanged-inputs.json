@@ -1,0 +1,476 @@
+{
+  "base": "60cac4cc0a26cc0dcaa1f9665be282f6872ba8f5",
+  "allUnchanged": true,
+  "files": [
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/basic-1-hit.png",
+      "sha256": "e3c8f8bade3d8e3493fb0555b43665ecd7ac212f5328ae55dba69b35913da260",
+      "baseSha256": "e3c8f8bade3d8e3493fb0555b43665ecd7ac212f5328ae55dba69b35913da260"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/basic-1-windup.png",
+      "sha256": "22b22003dbbcfe1a3504add5a81511adfea81dcb91a3f5764cc11c2322df67aa",
+      "baseSha256": "22b22003dbbcfe1a3504add5a81511adfea81dcb91a3f5764cc11c2322df67aa"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/basic-2-hit.png",
+      "sha256": "89c3ad0ae47f2b7fc07154bb05efb0119f1d0bc47284dd2867bd0cea9705467a",
+      "baseSha256": "89c3ad0ae47f2b7fc07154bb05efb0119f1d0bc47284dd2867bd0cea9705467a"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/basic-2-windup.png",
+      "sha256": "1f32c53c5a2daed123ec407924b00b4a896ec92835d3f3130083c58764f888a8",
+      "baseSha256": "1f32c53c5a2daed123ec407924b00b4a896ec92835d3f3130083c58764f888a8"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/basic-3-hit.png",
+      "sha256": "8425eb2cb48228cd0374fdf40d7e6a264383d0dae45d6fa7f2de6fb4e201bd58",
+      "baseSha256": "8425eb2cb48228cd0374fdf40d7e6a264383d0dae45d6fa7f2de6fb4e201bd58"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/basic-3-windup.png",
+      "sha256": "0f4b498334c7629c6cb61aeef3dfb16be615c43abad32fd8eac8b78a48f135ed",
+      "baseSha256": "0f4b498334c7629c6cb61aeef3dfb16be615c43abad32fd8eac8b78a48f135ed"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/basic-4-hit.png",
+      "sha256": "3dec9874a30b28055532644773c058366aae0e12d68dc40108514ff3a9683e85",
+      "baseSha256": "3dec9874a30b28055532644773c058366aae0e12d68dc40108514ff3a9683e85"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/basic-4-windup.png",
+      "sha256": "32cfd940ed663eaf403c63c718b49b8e79b4c486bfc406adf4102f3b298e84f0",
+      "baseSha256": "32cfd940ed663eaf403c63c718b49b8e79b4c486bfc406adf4102f3b298e84f0"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/charge-1.png",
+      "sha256": "c625ca2efdf786c73cff887606a86b04993be9adb9ca7e3c7a78a619e787a7a0",
+      "baseSha256": "c625ca2efdf786c73cff887606a86b04993be9adb9ca7e3c7a78a619e787a7a0"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/charge-2.png",
+      "sha256": "bd42db7e29d04a66836920608ba51d1a1f3a55a9c7d0f3f925504701ef3990cd",
+      "baseSha256": "bd42db7e29d04a66836920608ba51d1a1f3a55a9c7d0f3f925504701ef3990cd"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/flurry-1-hit-1.png",
+      "sha256": "1936c36c90a19e87881c261221239eb012c0c56582188abaf5dcb21d2043128b",
+      "baseSha256": "1936c36c90a19e87881c261221239eb012c0c56582188abaf5dcb21d2043128b"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/flurry-1-hit-3.png",
+      "sha256": "31e539089c19b667f405410f427403295630fd3c333395903679498773b80e4a",
+      "baseSha256": "31e539089c19b667f405410f427403295630fd3c333395903679498773b80e4a"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/flurry-1-hit-6.png",
+      "sha256": "f5c05c3c13e1d8b724740413eb9a6a8fb0763bd5baf011580a1ea44b411436e5",
+      "baseSha256": "f5c05c3c13e1d8b724740413eb9a6a8fb0763bd5baf011580a1ea44b411436e5"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/flurry-1-recover.png",
+      "sha256": "e787bb7ed9f447e7eef3cf81b34162103c749d23b0cfffdd995da563ea0e75f4",
+      "baseSha256": "e787bb7ed9f447e7eef3cf81b34162103c749d23b0cfffdd995da563ea0e75f4"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/flurry-2-hit-1.png",
+      "sha256": "fe614cb14e0f251b514c5c9d19a13d3882eda39447d4176961ccf7361ec13ef6",
+      "baseSha256": "fe614cb14e0f251b514c5c9d19a13d3882eda39447d4176961ccf7361ec13ef6"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/flurry-2-hit-3.png",
+      "sha256": "e0b8fb4a0fd5d2dc83f26150077868eff89b2304ab7c4d6eeb12ceffb1285a27",
+      "baseSha256": "e0b8fb4a0fd5d2dc83f26150077868eff89b2304ab7c4d6eeb12ceffb1285a27"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/flurry-2-hit-6.png",
+      "sha256": "ddeac8121b9d5cac4a4f7fee392cfce620d48b8031c0562db0aba63ba3ddb7a0",
+      "baseSha256": "ddeac8121b9d5cac4a4f7fee392cfce620d48b8031c0562db0aba63ba3ddb7a0"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/flurry-2-recover.png",
+      "sha256": "63b62c144dbfa856f4271c0a5a08e083964c94f5a0a0379cb47f13ff785da6fe",
+      "baseSha256": "63b62c144dbfa856f4271c0a5a08e083964c94f5a0a0379cb47f13ff785da6fe"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/idle.png",
+      "sha256": "15814e4446968c4449fd833a24791e1efb769b609c56cf4e09c9951f070f9e7a",
+      "baseSha256": "15814e4446968c4449fd833a24791e1efb769b609c56cf4e09c9951f070f9e7a"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/manifest.json",
+      "sha256": "fb2c022b6457816fef30c13a30e0b47820264157aa2dd9e8c83743ef77820d83",
+      "baseSha256": "fb2c022b6457816fef30c13a30e0b47820264157aa2dd9e8c83743ef77820d83"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/near-target.png",
+      "sha256": "5449190dfa9938ef1e4177b03cae67abcaf3599081f829693d448ecdfa617630",
+      "baseSha256": "5449190dfa9938ef1e4177b03cae67abcaf3599081f829693d448ecdfa617630"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/roll-mid.png",
+      "sha256": "6efb4eb661127174297664c88998215a6987f28816f9d2779d43e535c1274963",
+      "baseSha256": "6efb4eb661127174297664c88998215a6987f28816f9d2779d43e535c1274963"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/roll-recover.png",
+      "sha256": "e8f3aa1ea03d847a4e175b8c41f0244d44f8311a9f29c29b51d7f522cabfa51a",
+      "baseSha256": "e8f3aa1ea03d847a4e175b8c41f0244d44f8311a9f29c29b51d7f522cabfa51a"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/roll-start.png",
+      "sha256": "54fc9a19b59597821665d61010ed9df3a11958439d5f7c77f29b8ca8a7b79ec5",
+      "baseSha256": "54fc9a19b59597821665d61010ed9df3a11958439d5f7c77f29b8ca8a7b79ec5"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/smoke-bloom.png",
+      "sha256": "739ca6f874ccc10bb23e68885afdac3b17280e0317467a6b1b4030fdd96f7815",
+      "baseSha256": "739ca6f874ccc10bb23e68885afdac3b17280e0317467a6b1b4030fdd96f7815"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/smoke-cleared.png",
+      "sha256": "7cb55f42e2436101c29acb00fe2649943d9165eb244db9b097ecb3937404cf07",
+      "baseSha256": "7cb55f42e2436101c29acb00fe2649943d9165eb244db9b097ecb3937404cf07"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/smoke-start.png",
+      "sha256": "c606b687564e8fdd18f460f7e6f478a0511eaef9b4bf17002f0c0e5f276ed843",
+      "baseSha256": "c606b687564e8fdd18f460f7e6f478a0511eaef9b4bf17002f0c0e5f276ed843"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/smoke-sustain.png",
+      "sha256": "03cf6f8333a8e5bb3bb74f1f54885589bd12f50931e6e5567531418830d43bf7",
+      "baseSha256": "03cf6f8333a8e5bb3bb74f1f54885589bd12f50931e6e5567531418830d43bf7"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-low/walk.png",
+      "sha256": "c42c701a6f1fd0a08f7f35f570aafeadec35e0cbb023e4f194ee6abb42872a99",
+      "baseSha256": "c42c701a6f1fd0a08f7f35f570aafeadec35e0cbb023e4f194ee6abb42872a99"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/basic-1-hit.png",
+      "sha256": "fce910815901320f74a6b56bd1de06ce7796787042addf9f3775781f1a04549f",
+      "baseSha256": "fce910815901320f74a6b56bd1de06ce7796787042addf9f3775781f1a04549f"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/basic-1-windup.png",
+      "sha256": "5fc488c136795335f67e8e19b9915abbdfb0759b987224fe2deaf0f545723c24",
+      "baseSha256": "5fc488c136795335f67e8e19b9915abbdfb0759b987224fe2deaf0f545723c24"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/basic-2-hit.png",
+      "sha256": "b5aaadc40d50f94184474fa08df1cf6433d024dc83b4f9c7a9cf19d0e80db1e6",
+      "baseSha256": "b5aaadc40d50f94184474fa08df1cf6433d024dc83b4f9c7a9cf19d0e80db1e6"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/basic-2-windup.png",
+      "sha256": "530a62bb28d26ee4698fdb868e770eab0cc1b5fc6c83e08d8a7b9ca6421f082c",
+      "baseSha256": "530a62bb28d26ee4698fdb868e770eab0cc1b5fc6c83e08d8a7b9ca6421f082c"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/basic-3-hit.png",
+      "sha256": "e1be177017a235ad6b904ee10dc261d50f7e9f5d6e58d10714e7c56536e7ba28",
+      "baseSha256": "e1be177017a235ad6b904ee10dc261d50f7e9f5d6e58d10714e7c56536e7ba28"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/basic-3-windup.png",
+      "sha256": "82ec55d5f0801769d2881af2aeae03865afb20198eb2006f01286a8438e71af3",
+      "baseSha256": "82ec55d5f0801769d2881af2aeae03865afb20198eb2006f01286a8438e71af3"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/basic-4-hit.png",
+      "sha256": "74393a2ca797528e888015e2a82011eff535b9e44c0e3865ec977445f383d993",
+      "baseSha256": "74393a2ca797528e888015e2a82011eff535b9e44c0e3865ec977445f383d993"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/basic-4-windup.png",
+      "sha256": "ba79958d41e1e10eb42db38fc05019047e27aa3a0c45a9849a59ff6554634f84",
+      "baseSha256": "ba79958d41e1e10eb42db38fc05019047e27aa3a0c45a9849a59ff6554634f84"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/charge-1.png",
+      "sha256": "4000200ec62e6d4ee30ae33c79046b1df24e33683667bf92e664e8f2e8f44a3c",
+      "baseSha256": "4000200ec62e6d4ee30ae33c79046b1df24e33683667bf92e664e8f2e8f44a3c"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/charge-2.png",
+      "sha256": "1fa3ea659b554ec4afd45d675e928e543a91d2537613458998616360db0419f6",
+      "baseSha256": "1fa3ea659b554ec4afd45d675e928e543a91d2537613458998616360db0419f6"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/flurry-1-hit-1.png",
+      "sha256": "f718f88d34501f16168d9127c90d704a12b8c5a9dfd39cb74f650654495d8786",
+      "baseSha256": "f718f88d34501f16168d9127c90d704a12b8c5a9dfd39cb74f650654495d8786"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/flurry-1-hit-3.png",
+      "sha256": "71a1ced3151261823d17f2fe5d4d53da5d10578b83b9574f0e39bd184728a5be",
+      "baseSha256": "71a1ced3151261823d17f2fe5d4d53da5d10578b83b9574f0e39bd184728a5be"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/flurry-1-hit-6.png",
+      "sha256": "7e077c9b863d9bb645c17b2745966f678d41dbb062305671c5e25e38d1bfbea8",
+      "baseSha256": "7e077c9b863d9bb645c17b2745966f678d41dbb062305671c5e25e38d1bfbea8"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/flurry-1-recover.png",
+      "sha256": "326626c925d693fb48afd947cdf0dc991a06e63426bf68923a733ee02912bb64",
+      "baseSha256": "326626c925d693fb48afd947cdf0dc991a06e63426bf68923a733ee02912bb64"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/flurry-2-hit-1.png",
+      "sha256": "7f6362e8f7d844752aa37885b178340087a0c33658e172b4ee7534f7296b3240",
+      "baseSha256": "7f6362e8f7d844752aa37885b178340087a0c33658e172b4ee7534f7296b3240"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/flurry-2-hit-3.png",
+      "sha256": "6fc148b0c621b7b4a49dd1ca2bb62246f06a03fa5f5d5e6147bfb28763233a21",
+      "baseSha256": "6fc148b0c621b7b4a49dd1ca2bb62246f06a03fa5f5d5e6147bfb28763233a21"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/flurry-2-hit-6.png",
+      "sha256": "4e008f2ef14b1fc4d04647f5c98009120d2981d63a4786842dbf32bee5e55f3f",
+      "baseSha256": "4e008f2ef14b1fc4d04647f5c98009120d2981d63a4786842dbf32bee5e55f3f"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/flurry-2-recover.png",
+      "sha256": "17bec8b73aa18b867fbd5f6347e2fd49bdba8de0d0cf16eeffc4878680879042",
+      "baseSha256": "17bec8b73aa18b867fbd5f6347e2fd49bdba8de0d0cf16eeffc4878680879042"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/idle.png",
+      "sha256": "31b615acf200539ed0e9e9c292e71a7ea042163d6362f794dead0d42b288818c",
+      "baseSha256": "31b615acf200539ed0e9e9c292e71a7ea042163d6362f794dead0d42b288818c"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/manifest.json",
+      "sha256": "a13b909d39d81848e7daa41cfe5ff67f18b71d5cc164f6399d36d647ec43c236",
+      "baseSha256": "a13b909d39d81848e7daa41cfe5ff67f18b71d5cc164f6399d36d647ec43c236"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/near-target.png",
+      "sha256": "753cb3c0f5327b4fbf2ed9c3bde2d73196bf9013e39b20b6f6c67f16deb97579",
+      "baseSha256": "753cb3c0f5327b4fbf2ed9c3bde2d73196bf9013e39b20b6f6c67f16deb97579"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/roll-mid.png",
+      "sha256": "e9597bb7253e04875fa4a3cddcbf0b837cd5bd1186bd9e580be6df00d390a18a",
+      "baseSha256": "e9597bb7253e04875fa4a3cddcbf0b837cd5bd1186bd9e580be6df00d390a18a"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/roll-recover.png",
+      "sha256": "ec1931f5294e527f5c7c3acbf9fc6c2cc136c30700c261aa3a3fcae9a242089d",
+      "baseSha256": "ec1931f5294e527f5c7c3acbf9fc6c2cc136c30700c261aa3a3fcae9a242089d"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/roll-start.png",
+      "sha256": "fff7a52e0502d636b7f79738fc99034ae28af91213fce8e302a09ebf69594c01",
+      "baseSha256": "fff7a52e0502d636b7f79738fc99034ae28af91213fce8e302a09ebf69594c01"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/smoke-bloom.png",
+      "sha256": "094e5eba897c42d2da632b44632912ea1ce37eee0ce007f268e78d2399f14396",
+      "baseSha256": "094e5eba897c42d2da632b44632912ea1ce37eee0ce007f268e78d2399f14396"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/smoke-cleared.png",
+      "sha256": "c71acf9874bd63db6d3451738c3a4bf9b3eadd4ec899199bc4eaa52723bb14cf",
+      "baseSha256": "c71acf9874bd63db6d3451738c3a4bf9b3eadd4ec899199bc4eaa52723bb14cf"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/smoke-start.png",
+      "sha256": "c693d8baa92693dac0c7c2154f3767933e35446840b3b82a18aa0b280ef3a5f7",
+      "baseSha256": "c693d8baa92693dac0c7c2154f3767933e35446840b3b82a18aa0b280ef3a5f7"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/smoke-sustain.png",
+      "sha256": "e0fe099d193517fd152cc14b04273453c6f2921334036fb82fe9071910a0ee19",
+      "baseSha256": "e0fe099d193517fd152cc14b04273453c6f2921334036fb82fe9071910a0ee19"
+    },
+    {
+      "file": "docs/assassin-art/styles/blender/verify/baselines/original-normal/walk.png",
+      "sha256": "fa96de256494edaec31b6989ceeafcc2777eb13fb73ba2fc8509d3d4345e9961",
+      "baseSha256": "fa96de256494edaec31b6989ceeafcc2777eb13fb73ba2fc8509d3d4345e9961"
+    },
+    {
+      "file": "game/artcheck/.gitignore",
+      "sha256": "9741a6ddd8abb4d22efa14eb0a2749596417ceb0b47a875b74454ab7a15dc5b9",
+      "baseSha256": "9741a6ddd8abb4d22efa14eb0a2749596417ceb0b47a875b74454ab7a15dc5b9"
+    },
+    {
+      "file": "game/artcheck/README.md",
+      "sha256": "2971728d02f97f652e85bd103d80e397be78b911358567a9c13fb71f3e19dfdb",
+      "baseSha256": "2971728d02f97f652e85bd103d80e397be78b911358567a9c13fb71f3e19dfdb"
+    },
+    {
+      "file": "game/artcheck/lock.json",
+      "sha256": "0e6e8cc2c8b7e67ba19fb9322e0add20c9a7d689459e2b1f0e1b5f15114fbfd9",
+      "baseSha256": "0e6e8cc2c8b7e67ba19fb9322e0add20c9a7d689459e2b1f0e1b5f15114fbfd9"
+    },
+    {
+      "file": "game/artcheck/page-lib.js",
+      "sha256": "6bf137d9b2909b9c1fad53847ddaa31206182c82e6af16ec63a04a14586d3bd8",
+      "baseSha256": "6bf137d9b2909b9c1fad53847ddaa31206182c82e6af16ec63a04a14586d3bd8"
+    },
+    {
+      "file": "game/artcheck/run.js",
+      "sha256": "666ce17263ed6f2fc696455a4c718d682e80815c5080b3a388e395f3779f02d9",
+      "baseSha256": "666ce17263ed6f2fc696455a4c718d682e80815c5080b3a388e395f3779f02d9"
+    },
+    {
+      "file": "game/artcheck/suites.js",
+      "sha256": "953991525c9d79ef72895002fc4f671bffb1a6a6890697261ef96cb0c1cdd07a",
+      "baseSha256": "953991525c9d79ef72895002fc4f671bffb1a6a6890697261ef96cb0c1cdd07a"
+    },
+    {
+      "file": "game/artcheck/trace.json",
+      "sha256": "1bef0ff1aec0ea831cd304025d884c6e3b23d9af4afb42acef240540bf44277b",
+      "baseSha256": "1bef0ff1aec0ea831cd304025d884c6e3b23d9af4afb42acef240540bf44277b"
+    },
+    {
+      "file": "game/styles/blender/assets/assassin.glb",
+      "sha256": "cab346dcea95383b7c111cb314379d33c65445a5bde240cd019f9a45129aac5c",
+      "baseSha256": "cab346dcea95383b7c111cb314379d33c65445a5bde240cd019f9a45129aac5c"
+    },
+    {
+      "file": "game/styles/blender/assets/assassin_baked.glb",
+      "sha256": "6c0dfde1226ab2cfd4a4d2ecbf6c77efa29db273fa8fdceb808ae84c93b0394d",
+      "baseSha256": "6c0dfde1226ab2cfd4a4d2ecbf6c77efa29db273fa8fdceb808ae84c93b0394d"
+    },
+    {
+      "file": "game/styles/blender/assets/assassin_inkhat.glb",
+      "sha256": "d060e62090a5d084ab99d0bc5a44d4a99da5b839c8551a2c00142a1219314a4a",
+      "baseSha256": "d060e62090a5d084ab99d0bc5a44d4a99da5b839c8551a2c00142a1219314a4a"
+    },
+    {
+      "file": "game/styles/blender/assets/assassin_v2.glb",
+      "sha256": "a5d225f6835899f8a8109908c30fa78e4128a86099a59bda6549e933675bb990",
+      "baseSha256": "a5d225f6835899f8a8109908c30fa78e4128a86099a59bda6549e933675bb990"
+    },
+    {
+      "file": "game/styles/blender/assets/assassin_v3.glb",
+      "sha256": "36303520130ea654f78628c3156d2af877471de7007e6afabf19e021a1071961",
+      "baseSha256": "36303520130ea654f78628c3156d2af877471de7007e6afabf19e021a1071961"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/bloom_ink.png",
+      "sha256": "7e1dba0ee53d8fb8bee56acc68b88e53687b3013d0f0654344767a7cf5617791",
+      "baseSha256": "7e1dba0ee53d8fb8bee56acc68b88e53687b3013d0f0654344767a7cf5617791"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/dirt_01.png",
+      "sha256": "62a285814f345be838e138ecd299f7d8a730bc529218493e51373b9f3c93fbf3",
+      "baseSha256": "62a285814f345be838e138ecd299f7d8a730bc529218493e51373b9f3c93fbf3"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/dirt_03.png",
+      "sha256": "ce5494c376513f6543f56997eaa609d0628e30c95d298e5aa352afc9dc2cf85e",
+      "baseSha256": "ce5494c376513f6543f56997eaa609d0628e30c95d298e5aa352afc9dc2cf85e"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/dry_brush.png",
+      "sha256": "9532173197041139373e3302ecb77118cec8d6c39aa835fd961b10e68821396f",
+      "baseSha256": "9532173197041139373e3302ecb77118cec8d6c39aa835fd961b10e68821396f"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/frost_arc.png",
+      "sha256": "c6bb897e8c1ea55c007055b8df4634231caee7087c1e27216755a4e7d5a68ae8",
+      "baseSha256": "c6bb897e8c1ea55c007055b8df4634231caee7087c1e27216755a4e7d5a68ae8"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/scorch_02.png",
+      "sha256": "a493ccfd95c175ca7d3ddc6d50f6f147e069cf5b2c5cee14c92a1973ba22ad5a",
+      "baseSha256": "a493ccfd95c175ca7d3ddc6d50f6f147e069cf5b2c5cee14c92a1973ba22ad5a"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/scratch_01.png",
+      "sha256": "426b39e561d7eb5c0bc704a0691a5942b1f14fae16b9760c6dd5271fa73c7e11",
+      "baseSha256": "426b39e561d7eb5c0bc704a0691a5942b1f14fae16b9760c6dd5271fa73c7e11"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/shard.png",
+      "sha256": "a0c15677f6b29177356b6bf42ca5975b2a400f03175f05bb1906f505fbb4658b",
+      "baseSha256": "a0c15677f6b29177356b6bf42ca5975b2a400f03175f05bb1906f505fbb4658b"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/slash_02.png",
+      "sha256": "6296bd15a884bd214f69f72f85207b47348c663b845a24ed46da1964c469f703",
+      "baseSha256": "6296bd15a884bd214f69f72f85207b47348c663b845a24ed46da1964c469f703"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/slash_03.png",
+      "sha256": "ae5bef4acfcc2dbe4ac191c36d131e22589c9dd2520e6b94eb13b3bd4d06c539",
+      "baseSha256": "ae5bef4acfcc2dbe4ac191c36d131e22589c9dd2520e6b94eb13b3bd4d06c539"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/smoke_flow.webp",
+      "sha256": "734bcc15c8a49f8c595a795d912cb3e24b3c9bc4fbca69c072e8d12195fb492e",
+      "baseSha256": "734bcc15c8a49f8c595a795d912cb3e24b3c9bc4fbca69c072e8d12195fb492e"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/smoke_puffs.webp",
+      "sha256": "aab0c1a78a18b6377b0ea1f3b6c869af38f68eac98b26511c8e8ab8fbeec7551",
+      "baseSha256": "aab0c1a78a18b6377b0ea1f3b6c869af38f68eac98b26511c8e8ab8fbeec7551"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/spark_02.png",
+      "sha256": "246f9af11a4409be5d3e76fe593b958cd1dfe8b3871d6caa30375c01d07b7439",
+      "baseSha256": "246f9af11a4409be5d3e76fe593b958cd1dfe8b3871d6caa30375c01d07b7439"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/spark_07.png",
+      "sha256": "dd36282b896af7d9fe9338ae332da4fa5b76a37685e9e20e3df44c79fe9257af",
+      "baseSha256": "dd36282b896af7d9fe9338ae332da4fa5b76a37685e9e20e3df44c79fe9257af"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/star_04.png",
+      "sha256": "a97bdf55b6c5022ab6b4121e862aaa6a64bf43ca4959ab4c79ce717f0395b1f2",
+      "baseSha256": "a97bdf55b6c5022ab6b4121e862aaa6a64bf43ca4959ab4c79ce717f0395b1f2"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/trace_01.png",
+      "sha256": "59743e195f93dd410c0a6f3767747c958eec6661c87e34bb17b768221c4e5332",
+      "baseSha256": "59743e195f93dd410c0a6f3767747c958eec6661c87e34bb17b768221c4e5332"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/trace_02.png",
+      "sha256": "3d9efdf48776a2280f7ab251e0d57a6ccde6da1d61c1a9309013f1f0e570ef63",
+      "baseSha256": "3d9efdf48776a2280f7ab251e0d57a6ccde6da1d61c1a9309013f1f0e570ef63"
+    },
+    {
+      "file": "game/styles/blender/assets/fx/trace_06.png",
+      "sha256": "df6b43f9b112e401c33b109988bcbf15db07711e5f9b3307c5d8e3611a2260cf",
+      "baseSha256": "df6b43f9b112e401c33b109988bcbf15db07711e5f9b3307c5d8e3611a2260cf"
+    },
+    {
+      "file": "game/styles/blender/character.js",
+      "sha256": "396c8bbeef780810b8f021a82f6048c42b15c3c2a260be79922f399409ede395",
+      "baseSha256": "396c8bbeef780810b8f021a82f6048c42b15c3c2a260be79922f399409ede395"
+    },
+    {
+      "file": "game/styles/blender/fx.js",
+      "sha256": "218f7d62bd7e19db7eec9c1096529416ac706752668802244f4811aae23ded6e",
+      "baseSha256": "218f7d62bd7e19db7eec9c1096529416ac706752668802244f4811aae23ded6e"
+    },
+    {
+      "file": "game/styles/blender/shading.js",
+      "sha256": "6d78bf3ce24fd8e40e3af82e2d3b4fc396304112aabf0a0312c9921d169831e3",
+      "baseSha256": "6d78bf3ce24fd8e40e3af82e2d3b4fc396304112aabf0a0312c9921d169831e3"
+    },
+    {
+      "file": "game/styles/shared/capture.js",
+      "sha256": "89b04f7dfda85e8b57d82a5e594dc5b427c6df8f88d3e553b8e55b1218875899",
+      "baseSha256": "89b04f7dfda85e8b57d82a5e594dc5b427c6df8f88d3e553b8e55b1218875899"
+    },
+    {
+      "file": "game/styles/shared/game.js",
+      "sha256": "3a09e236dc8117e21af21481b5ab8c6023e44504a7d6cb5b13976ba015f7bdab",
+      "baseSha256": "3a09e236dc8117e21af21481b5ab8c6023e44504a7d6cb5b13976ba015f7bdab"
+    },
+    {
+      "file": "game/styles/shared/workshop.js",
+      "sha256": "d48eb81001ada5d628d6f46468554045aff77d8d5748319d4237ba50dc60eeaf",
+      "baseSha256": "d48eb81001ada5d628d6f46468554045aff77d8d5748319d4237ba50dc60eeaf"
+    }
+  ]
+}

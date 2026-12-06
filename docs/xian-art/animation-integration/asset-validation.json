@@ -1,0 +1,402 @@
+{
+  "status": "passed",
+  "triangles": 18999,
+  "draw_primitives": 13,
+  "bytes": 7419000,
+  "sha256": "3f0530c38d86a60e28fc93ad0260cd2ce18cdc37c1629335ae70e252f925f2ec",
+  "durations": {
+    "idle": 4.0,
+    "walk": 1.399999976158142,
+    "point": 2.0,
+    "sweep": 2.200000047683716,
+    "rain": 1.5,
+    "recall": 2.0,
+    "brush": 1.7999999523162842,
+    "charge_enter": 0.30000001192092896,
+    "charge_loop": 2.0,
+    "charge_exit": 0.30000001192092896,
+    "walk_glide": 1.399999976158142
+  },
+  "loop_seams": {
+    "idle": 7.078051567077637e-07,
+    "walk": 1.7932661222630486e-07,
+    "charge_loop": 1.1920928955078125e-07,
+    "walk_glide": 1.7932661222630486e-07
+  },
+  "checks": [
+    {
+      "name": "finite X1 flying straight sword",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "finite X1 flying straight sword",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "finite meshes[0]",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "weights meshes[0]",
+      "pass": true,
+      "detail": "normalized"
+    },
+    {
+      "name": "joint indices meshes[0]",
+      "pass": true,
+      "detail": "within skin"
+    },
+    {
+      "name": "finite meshes[0]",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "weights meshes[0]",
+      "pass": true,
+      "detail": "normalized"
+    },
+    {
+      "name": "joint indices meshes[0]",
+      "pass": true,
+      "detail": "within skin"
+    },
+    {
+      "name": "finite meshes[0]",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "weights meshes[0]",
+      "pass": true,
+      "detail": "normalized"
+    },
+    {
+      "name": "joint indices meshes[0]",
+      "pass": true,
+      "detail": "within skin"
+    },
+    {
+      "name": "finite meshes[0]",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "weights meshes[0]",
+      "pass": true,
+      "detail": "normalized"
+    },
+    {
+      "name": "joint indices meshes[0]",
+      "pass": true,
+      "detail": "within skin"
+    },
+    {
+      "name": "finite meshes[0]",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "weights meshes[0]",
+      "pass": true,
+      "detail": "normalized"
+    },
+    {
+      "name": "joint indices meshes[0]",
+      "pass": true,
+      "detail": "within skin"
+    },
+    {
+      "name": "finite meshes[0]",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "weights meshes[0]",
+      "pass": true,
+      "detail": "normalized"
+    },
+    {
+      "name": "joint indices meshes[0]",
+      "pass": true,
+      "detail": "within skin"
+    },
+    {
+      "name": "finite meshes[0]",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "weights meshes[0]",
+      "pass": true,
+      "detail": "normalized"
+    },
+    {
+      "name": "joint indices meshes[0]",
+      "pass": true,
+      "detail": "within skin"
+    },
+    {
+      "name": "finite meshes[0]",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "weights meshes[0]",
+      "pass": true,
+      "detail": "normalized"
+    },
+    {
+      "name": "joint indices meshes[0]",
+      "pass": true,
+      "detail": "within skin"
+    },
+    {
+      "name": "finite meshes[0]",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "weights meshes[0]",
+      "pass": true,
+      "detail": "normalized"
+    },
+    {
+      "name": "joint indices meshes[0]",
+      "pass": true,
+      "detail": "within skin"
+    },
+    {
+      "name": "finite meshes[0]",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "weights meshes[0]",
+      "pass": true,
+      "detail": "normalized"
+    },
+    {
+      "name": "joint indices meshes[0]",
+      "pass": true,
+      "detail": "within skin"
+    },
+    {
+      "name": "finite meshes[0]",
+      "pass": true,
+      "detail": "positions"
+    },
+    {
+      "name": "weights meshes[0]",
+      "pass": true,
+      "detail": "normalized"
+    },
+    {
+      "name": "joint indices meshes[0]",
+      "pass": true,
+      "detail": "within skin"
+    },
+    {
+      "name": "triangle budget",
+      "pass": true,
+      "detail": 18999
+    },
+    {
+      "name": "one animated sword",
+      "pass": true,
+      "detail": "one node"
+    },
+    {
+      "name": "91 joints",
+      "pass": true,
+      "detail": [
+        91
+      ]
+    },
+    {
+      "name": "duration idle",
+      "pass": true,
+      "detail": 4.0
+    },
+    {
+      "name": "sword channels idle",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "loop seam idle",
+      "pass": true,
+      "detail": 7.078051567077637e-07
+    },
+    {
+      "name": "duration walk",
+      "pass": true,
+      "detail": 1.399999976158142
+    },
+    {
+      "name": "sword channels walk",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "loop seam walk",
+      "pass": true,
+      "detail": 1.7932661222630486e-07
+    },
+    {
+      "name": "duration point",
+      "pass": true,
+      "detail": 2.0
+    },
+    {
+      "name": "sword channels point",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "duration sweep",
+      "pass": true,
+      "detail": 2.200000047683716
+    },
+    {
+      "name": "sword channels sweep",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "duration rain",
+      "pass": true,
+      "detail": 1.5
+    },
+    {
+      "name": "sword channels rain",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "duration recall",
+      "pass": true,
+      "detail": 2.0
+    },
+    {
+      "name": "sword channels recall",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "duration brush",
+      "pass": true,
+      "detail": 1.7999999523162842
+    },
+    {
+      "name": "sword channels brush",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "duration charge_enter",
+      "pass": true,
+      "detail": 0.30000001192092896
+    },
+    {
+      "name": "sword channels charge_enter",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "duration charge_loop",
+      "pass": true,
+      "detail": 2.0
+    },
+    {
+      "name": "sword channels charge_loop",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "loop seam charge_loop",
+      "pass": true,
+      "detail": 1.1920928955078125e-07
+    },
+    {
+      "name": "duration charge_exit",
+      "pass": true,
+      "detail": 0.30000001192092896
+    },
+    {
+      "name": "sword channels charge_exit",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "duration walk_glide",
+      "pass": true,
+      "detail": 1.399999976158142
+    },
+    {
+      "name": "sword channels walk_glide",
+      "pass": true,
+      "detail": 2
+    },
+    {
+      "name": "loop seam walk_glide",
+      "pass": true,
+      "detail": 1.7932661222630486e-07
+    },
+    {
+      "name": "clip names",
+      "pass": true,
+      "detail": [
+        "idle",
+        "walk",
+        "point",
+        "sweep",
+        "rain",
+        "recall",
+        "brush",
+        "charge_enter",
+        "charge_loop",
+        "charge_exit",
+        "walk_glide"
+      ]
+    },
+    {
+      "name": "unchanged game/styles/blender/assets/assassin.glb",
+      "pass": true,
+      "detail": "byte exact"
+    },
+    {
+      "name": "unchanged game/styles/blender/assets/assassin_baked.glb",
+      "pass": true,
+      "detail": "byte exact"
+    },
+    {
+      "name": "unchanged game/styles/blender/assets/assassin_inkhat.glb",
+      "pass": true,
+      "detail": "byte exact"
+    },
+    {
+      "name": "unchanged game/styles/blender/assets/assassin_inkhat_v4.glb",
+      "pass": true,
+      "detail": "byte exact"
+    },
+    {
+      "name": "unchanged game/styles/blender/assets/assassin_v2.glb",
+      "pass": true,
+      "detail": "byte exact"
+    },
+    {
+      "name": "unchanged game/styles/blender/assets/assassin_v3.glb",
+      "pass": true,
+      "detail": "byte exact"
+    },
+    {
+      "name": "unchanged game/styles/blender/assets/xian_x1.glb",
+      "pass": true,
+      "detail": "byte exact"
+    }
+  ]
+}

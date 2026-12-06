@@ -1,0 +1,312 @@
+{
+  "identity": {
+    "model": "v2",
+    "anim": {
+      "actions": [
+        "dodge",
+        "finisher",
+        "idle",
+        "light",
+        "run",
+        "light2",
+        "flurry",
+        "dashstab",
+        "backstab",
+        "chainhit",
+        "cast",
+        "charge",
+        "hurt"
+      ],
+      "bones": 60,
+      "bytes": 4358496,
+      "tris": 18237,
+      "meshes": 4,
+      "bodyTris": 17201,
+      "bodySkinned": true,
+      "model": "v2"
+    },
+    "follow": true,
+    "deterministic": true
+  },
+  "checks": [
+    {
+      "id": "fixture",
+      "pass": true,
+      "detail": "固定練習靶，3200 HP，敵人 AI 暫停；玩家招式及冷卻照原邏輯"
+    },
+    {
+      "id": "paused-clock",
+      "pass": true,
+      "detail": "真實等待不會推進模擬"
+    },
+    {
+      "id": "walk",
+      "pass": true,
+      "detail": "WASD 移動 2.342 世界單位"
+    },
+    {
+      "id": "FX03-combo",
+      "pass": true,
+      "detail": "light → light2 → light → finisher；靶損血 72.06"
+    },
+    {
+      "id": "FX03-visible",
+      "pass": true,
+      "detail": "普攻刃光確實顯示"
+    },
+    {
+      "id": "FX04-smoke",
+      "pass": true,
+      "detail": "Q 觸發煙幕、正常冷卻及致盲"
+    },
+    {
+      "id": "charge-1",
+      "pass": true,
+      "detail": "按住 J 30/60 秒，提示階級 1"
+    },
+    {
+      "id": "charge-glow-1",
+      "pass": true,
+      "detail": "刀刃蓄力亮光存在"
+    },
+    {
+      "id": "FX05-tier-1",
+      "pass": true,
+      "detail": "亂舞 tier=1"
+    },
+    {
+      "id": "flurry-1-clear",
+      "pass": true,
+      "detail": "收招後蓄力光與斬痕清除"
+    },
+    {
+      "id": "flurry-1-damage",
+      "pass": true,
+      "detail": "靶損血 42.96，六次判定已記錄"
+    },
+    {
+      "id": "charge-2",
+      "pass": true,
+      "detail": "按住 J 60/60 秒，提示階級 2"
+    },
+    {
+      "id": "charge-glow-2",
+      "pass": true,
+      "detail": "刀刃蓄力亮光存在"
+    },
+    {
+      "id": "FX05-tier-2",
+      "pass": true,
+      "detail": "亂舞 tier=2"
+    },
+    {
+      "id": "flurry-2-clear",
+      "pass": true,
+      "detail": "收招後蓄力光與斬痕清除"
+    },
+    {
+      "id": "flurry-2-damage",
+      "pass": true,
+      "detail": "靶損血 39.62，六次判定已記錄"
+    },
+    {
+      "id": "roll-start",
+      "pass": true,
+      "detail": "K + A 啟動翻滾"
+    },
+    {
+      "id": "roll-distance",
+      "pass": true,
+      "detail": "翻滾位移 4.083"
+    },
+    {
+      "id": "fixed-step",
+      "pass": true,
+      "detail": "每一步固定 1/60 秒"
+    }
+  ],
+  "captures": [
+    {
+      "name": "idle",
+      "frame": 30,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "walk",
+      "frame": 41,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "near-target",
+      "frame": 54,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "basic-1-windup",
+      "frame": 55,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "basic-1-hit",
+      "frame": 59,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "basic-2-windup",
+      "frame": 82,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "basic-2-hit",
+      "frame": 86,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "basic-3-windup",
+      "frame": 109,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "basic-3-hit",
+      "frame": 113,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "basic-4-windup",
+      "frame": 136,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "basic-4-hit",
+      "frame": 144,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "smoke-start",
+      "frame": 202,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "smoke-bloom",
+      "frame": 220,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "smoke-sustain",
+      "frame": 280,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "smoke-cleared",
+      "frame": 532,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "charge-1",
+      "frame": 570,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "flurry-1-hit-1",
+      "frame": 574,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "flurry-1-hit-3",
+      "frame": 589,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "flurry-1-hit-6",
+      "frame": 610,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "flurry-1-recover",
+      "frame": 658,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "charge-2",
+      "frame": 747,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "flurry-2-hit-1",
+      "frame": 751,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "flurry-2-hit-3",
+      "frame": 758,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "flurry-2-hit-6",
+      "frame": 779,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "flurry-2-recover",
+      "frame": 827,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "roll-start",
+      "frame": 828,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "roll-mid",
+      "frame": 834,
+      "width": 960,
+      "height": 600
+    },
+    {
+      "name": "roll-recover",
+      "frame": 858,
+      "width": 960,
+      "height": 600
+    }
+  ],
+  "metrics": {
+    "frames": 858,
+    "seconds": 14.3,
+    "travel": 2.342011473305493,
+    "rolled": 4.083310550817776,
+    "combo": [
+      "light",
+      "light2",
+      "light",
+      "finisher"
+    ],
+    "damage": 154.64399999999796
+  },
+  "limitation": "Functional robot on Ego Metal; no v2 pixel regression baseline exists."
+}

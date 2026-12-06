@@ -1,0 +1,692 @@
+{
+  "production": [
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/GLTFLoader.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/assassin.glb",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/assassin_baked.glb",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/assassin_inkhat.glb",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/assassin_v2.glb",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/assassin_v3.glb",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/bloom_ink.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/dirt_01.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/dirt_03.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/dry_brush.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/frost_arc.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/scorch_02.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/scratch_01.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/shard.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/slash_02.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/slash_03.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/smoke_flow.webp",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/smoke_puffs.webp",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/spark_02.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/spark_07.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/star_04.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/trace_01.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/trace_02.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/assets/fx/trace_06.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/character.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/compare.html",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/fx.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/index.html",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/shading.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/shadow-tjs.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/testkit.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/ui.css",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/blender/ui.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/ink/art.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/ink/index.html",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/ink/preview.webp",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/shared/capture.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/shared/game.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/shared/workshop.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/vendor/CopyShader.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/vendor/EffectComposer.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/vendor/LuminosityHighPassShader.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/vendor/RenderPass.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/vendor/ShaderPass.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/vendor/UnrealBloomPass.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-normal.json",
+      "file": "game/styles/vendor/three.min.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/GLTFLoader.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/assassin.glb",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/assassin_baked.glb",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/assassin_inkhat.glb",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/assassin_v2.glb",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/assassin_v3.glb",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/bloom_ink.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/dirt_01.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/dirt_03.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/dry_brush.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/frost_arc.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/scorch_02.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/scratch_01.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/shard.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/slash_02.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/slash_03.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/smoke_flow.webp",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/smoke_puffs.webp",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/spark_02.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/spark_07.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/star_04.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/trace_01.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/trace_02.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/assets/fx/trace_06.png",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/character.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/compare.html",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/fx.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/index.html",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/shading.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/shadow-tjs.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/testkit.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/ui.css",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/blender/ui.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/ink/art.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/ink/index.html",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/ink/preview.webp",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/shared/capture.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/shared/game.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/shared/workshop.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/vendor/CopyShader.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/vendor/EffectComposer.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/vendor/LuminosityHighPassShader.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/vendor/RenderPass.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/vendor/ShaderPass.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/vendor/UnrealBloomPass.js",
+      "pass": true
+    },
+    {
+      "report": "checks/verify-low.json",
+      "file": "game/styles/vendor/three.min.js",
+      "pass": true
+    },
+    {
+      "report": "evidence/report.json",
+      "file": "game/styles/blender/shadow-tjs.js",
+      "pass": true
+    },
+    {
+      "report": "evidence/report.json",
+      "file": "game/styles/blender/fx.js",
+      "pass": true
+    },
+    {
+      "report": "evidence/report.json",
+      "file": "game/styles/blender/index.html",
+      "pass": true
+    },
+    {
+      "report": "evidence/report.json",
+      "file": "game/styles/blender/ui.js",
+      "pass": true
+    }
+  ],
+  "links": [
+    {
+      "page": "README.md",
+      "ref": "index.html",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "SKILL-STUDY.md",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/kill-side-by-side.mp4",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/kill-pair-001.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/kill-pair-005.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/kill-pair-018.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/hit-side-by-side.mp4",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/hit-pair-005.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/hit-pair-024.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/miss-side-by-side.mp4",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/miss-pair-003.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/miss-pair-012.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/kill-first12.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/live-side-by-side.mp4",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "performance.json",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "checks/npm-test.txt",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "checks/verify-normal.json",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "checks/verify-low.json",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/report.json",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/report.json",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/report.json",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "checks/artcheck-normal.json",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "checks/artcheck-low.json",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "checks/artcheck-tjs.json",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "runtime/report.json",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "runtime/impact-normal.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "runtime/impact-low.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "runtime/mobile.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "runtime/offline.png",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "checks/main-trace.json",
+      "pass": true
+    },
+    {
+      "page": "README.md",
+      "ref": "evidence/initial-report.json",
+      "pass": true
+    },
+    {
+      "page": "SKILL-STUDY.md",
+      "ref": "../../../../../game/styles/blender/shadow-tjs-LICENSE.txt",
+      "pass": true
+    },
+    {
+      "page": "index.html",
+      "ref": "README.md",
+      "pass": true
+    },
+    {
+      "page": "index.html",
+      "ref": "SKILL-STUDY.md",
+      "pass": true
+    },
+    {
+      "page": "index.html",
+      "ref": "../../../../../game/styles/blender/index.html?nocd=shadow",
+      "pass": true
+    },
+    {
+      "page": "index.html",
+      "ref": "../../../../../game/styles/blender/index.html?shadowfx=tjs&nocd=shadow",
+      "pass": true
+    },
+    {
+      "page": "index.html",
+      "ref": "evidence/kill-side-by-side.mp4",
+      "pass": true
+    },
+    {
+      "page": "index.html",
+      "ref": "evidence/kill-pair-005.png",
+      "pass": true
+    },
+    {
+      "page": "index.html",
+      "ref": "evidence/live-side-by-side.mp4",
+      "pass": true
+    },
+    {
+      "page": "index.html",
+      "ref": "evidence/kill-first12.png",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "evidence": true,
+  "runtime": true,
+  "performance": true,
+  "protectedDiff": "",
+  "passed": true
+}

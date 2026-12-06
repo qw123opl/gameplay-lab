@@ -1,0 +1,11 @@
+{
+  "base": "8527772e4c3eb56db01fa869b7636dae45f1c0a8",
+  "checkedFiles": 127,
+  "modifiedProtectedFiles": [],
+  "sha256": {
+    "game/styles/blender/assets/assassin.glb": "cab346dcea95383b7c111cb314379d33c65445a5bde240cd019f9a45129aac5c",
+    "game/styles/blender/assets/assassin_inkhat.glb": "d060e62090a5d084ab99d0bc5a44d4a99da5b839c8551a2c00142a1219314a4a",
+    "docs/assassin-art/styles/blender/verify/baselines/original-normal/manifest.json": "a13b909d39d81848e7daa41cfe5ff67f18b71d5cc164f6399d36d647ec43c236",
+    "docs/assassin-art/styles/blender/verify/baselines/original-low/manifest.json": "fb2c022b6457816fef30c13a30e0b47820264157aa2dd9e8c83743ef77820d83"
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "model": "v2",
+    "frames": 828,
+    "inputMatchesOriginal": true,
+    "stateMatchesOriginalExceptModelLabel": true,
+    "score": {
+      "passed": 50,
+      "total": 50
+    }
+  },
+  {
+    "model": "v3",
+    "frames": 828,
+    "inputMatchesOriginal": true,
+    "stateMatchesOriginalExceptModelLabel": true,
+    "score": {
+      "passed": 50,
+      "total": 50
+    }
+  },
+  {
+    "model": "baked",
+    "frames": 828,
+    "inputMatchesOriginal": true,
+    "stateMatchesOriginalExceptModelLabel": true,
+    "score": {
+      "passed": 49,
+      "total": 49
+    }
+  }
+]

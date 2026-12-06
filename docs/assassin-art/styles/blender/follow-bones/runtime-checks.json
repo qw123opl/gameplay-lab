@@ -1,0 +1,11 @@
+{
+  "zeroDtRepeated30": true,
+  "teleportReset": true,
+  "resetFx": true,
+  "finiteAndBoundedAtFps": [
+    30,
+    60,
+    120
+  ],
+  "errors": []
+}

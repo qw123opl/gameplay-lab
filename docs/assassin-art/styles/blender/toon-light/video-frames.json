@@ -1,0 +1,185 @@
+{
+  "source": "Ego Browser native Apple M4 GPU; actual canvas frames",
+  "simulationHz": 60,
+  "fps": 30,
+  "seconds": 15,
+  "variants": [
+    "original",
+    "v3",
+    "inkhat-toon"
+  ],
+  "shots": [
+    {
+      "cut": "smoke",
+      "frames": 150,
+      "events": [
+        {
+          "f": 12,
+          "code": "KeyQ",
+          "down": true
+        },
+        {
+          "f": 13,
+          "code": "KeyQ",
+          "down": false
+        },
+        {
+          "f": 100,
+          "code": "KeyD",
+          "down": true
+        },
+        {
+          "f": 126,
+          "code": "KeyD",
+          "down": false
+        },
+        {
+          "f": 155,
+          "code": "KeyJ",
+          "down": true
+        },
+        {
+          "f": 156,
+          "code": "KeyJ",
+          "down": false
+        },
+        {
+          "f": 190,
+          "code": "KeyK",
+          "down": true
+        },
+        {
+          "f": 191,
+          "code": "KeyK",
+          "down": false
+        }
+      ],
+      "reflectionFrames": []
+    },
+    {
+      "cut": "ghostfire",
+      "frames": 150,
+      "events": [
+        {
+          "f": 12,
+          "code": "KeyA",
+          "down": true
+        },
+        {
+          "f": 12,
+          "code": "KeyW",
+          "down": true
+        },
+        {
+          "f": 45,
+          "code": "KeyA",
+          "down": false
+        },
+        {
+          "f": 72,
+          "code": "KeyW",
+          "down": false
+        },
+        {
+          "f": 110,
+          "code": "KeyQ",
+          "down": true
+        },
+        {
+          "f": 111,
+          "code": "KeyQ",
+          "down": false
+        },
+        {
+          "f": 200,
+          "code": "KeyJ",
+          "down": true
+        },
+        {
+          "f": 260,
+          "code": "KeyJ",
+          "down": false
+        }
+      ],
+      "reflectionFrames": []
+    },
+    {
+      "cut": "flurry",
+      "frames": 150,
+      "events": [
+        {
+          "f": 0,
+          "code": "KeyD",
+          "down": true
+        },
+        {
+          "f": 17,
+          "code": "KeyD",
+          "down": false
+        },
+        {
+          "f": 45,
+          "code": "KeyJ",
+          "down": true
+        },
+        {
+          "f": 105,
+          "code": "KeyJ",
+          "down": false
+        },
+        {
+          "f": 180,
+          "code": "KeyJ",
+          "down": true
+        },
+        {
+          "f": 240,
+          "code": "KeyJ",
+          "down": false
+        }
+      ],
+      "reflectionFrames": [
+        108,
+        109,
+        115,
+        116,
+        123,
+        124,
+        130,
+        131,
+        137,
+        138,
+        144,
+        145,
+        259,
+        260
+      ]
+    }
+  ],
+  "selectedFrames": [
+    [
+      "smoke",
+      30,
+      "煙幕展開"
+    ],
+    [
+      "smoke",
+      78,
+      "煙幕持續"
+    ],
+    [
+      "ghostfire",
+      64,
+      "青綠鬼火"
+    ],
+    [
+      "flurry",
+      54,
+      "亂舞反射光"
+    ]
+  ],
+  "limits": [
+    "固定練習靶、無敵人 AI；不是勝率或戰術測試。",
+    "錄影由固定 60 Hz 實玩影格組成，非即時 FPS 效能量測。"
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "rows": [
+    {
+      "model": "original",
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "programErrors": 0
+    },
+    {
+      "model": "original",
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "programErrors": 0
+    },
+    {
+      "model": "v2",
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "programErrors": 0
+    },
+    {
+      "model": "v2",
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "programErrors": 0
+    },
+    {
+      "model": "v3",
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "programErrors": 0
+    },
+    {
+      "model": "v3",
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "programErrors": 0
+    },
+    {
+      "model": "baked",
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": true,
+        "relit": false
+      },
+      "programErrors": 0
+    },
+    {
+      "model": "baked",
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": true,
+        "relit": true
+      },
+      "programErrors": 0
+    },
+    {
+      "model": "inkhat",
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "programErrors": 0
+    },
+    {
+      "model": "inkhat",
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "programErrors": 0
+    }
+  ],
+  "switches": [
+    {
+      "query": "key=scene&ramp=off&rim=0",
+      "hash": "1b66bb4adeeebb1d26ed137d06d4f510de21c011b2a7e1dd364e816aa702f248"
+    },
+    {
+      "query": "key=camera&ramp=off&rim=0",
+      "hash": "2297c03a4331409e68ebdc182d110c16790ef55681cff145ee0c71855d4cd852"
+    },
+    {
+      "query": "key=camera&ramp=2&rim=0",
+      "hash": "b9895c240b99b8e7bbeb9ebaa6b5871c8d8d629394555fff17af768ecbc5da2c"
+    },
+    {
+      "query": "key=camera&ramp=3&rim=0",
+      "hash": "2a82f87f99afd5fd56fec32af8d58f5b85a15aeceb00782848b22361b3822ec4"
+    },
+    {
+      "query": "key=camera&ramp=3&rim=1",
+      "hash": "e7436f10b05115e4eb1dbff029b79a62d54b727e81ff66643118c7b194bb74b6"
+    }
+  ],
+  "standalone": {
+    "model": {
+      "variant": "inkhat",
+      "file": "assassin_inkhat.glb",
+      "unlit": false
+    },
+    "shading": {
+      "key": "camera",
+      "ramp": "3",
+      "rim": 0.22,
+      "active": true,
+      "keyDirectionView": [
+        -0.2795252103711001,
+        0.449236945239268,
+        0.8485586743408395
+      ],
+      "sourceBaked": false,
+      "relit": false
+    },
+    "frame": 90
+  },
+  "allSwitchesDistinct": true
+}

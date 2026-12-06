@@ -1,0 +1,6857 @@
+[
+  {
+    "model": "v3",
+    "shading": "standard",
+    "directions": [
+      {
+        "direction": 0,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3675,
+          "changed": 3675,
+          "meanDelta": 72.36789115646259,
+          "maxDelta": 232.33333333333334,
+          "meanRGB": [
+            73.24816326530612,
+            71.40625850340136,
+            72.44925170068028
+          ]
+        },
+        "lamp": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            73.24816326530612,
+            71.40625850340136,
+            72.44925170068028
+          ]
+        },
+        "flurry": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            73.24816326530612,
+            71.40625850340136,
+            72.44925170068028
+          ]
+        },
+        "rim": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            73.24816326530612,
+            71.40625850340136,
+            72.44925170068028
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 1,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3940,
+          "changed": 3940,
+          "meanDelta": 73.94010152284264,
+          "maxDelta": 234.33333333333334,
+          "meanRGB": [
+            75.09035532994923,
+            73.01598984771573,
+            73.71395939086294
+          ]
+        },
+        "lamp": {
+          "pixels": 3940,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            75.09035532994923,
+            73.01598984771573,
+            73.71395939086294
+          ]
+        },
+        "flurry": {
+          "pixels": 3940,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            75.09035532994923,
+            73.01598984771573,
+            73.71395939086294
+          ]
+        },
+        "rim": {
+          "pixels": 3940,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            75.09035532994923,
+            73.01598984771573,
+            73.71395939086294
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 2,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3915,
+          "changed": 3915,
+          "meanDelta": 76.34346530438485,
+          "maxDelta": 207,
+          "meanRGB": [
+            78.01021711366539,
+            75.28173690932312,
+            75.73844189016603
+          ]
+        },
+        "lamp": {
+          "pixels": 3915,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            78.01021711366539,
+            75.28173690932312,
+            75.73844189016603
+          ]
+        },
+        "flurry": {
+          "pixels": 3915,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            78.01021711366539,
+            75.28173690932312,
+            75.73844189016603
+          ]
+        },
+        "rim": {
+          "pixels": 3915,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            78.01021711366539,
+            75.28173690932312,
+            75.73844189016603
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 3,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3886,
+          "changed": 3886,
+          "meanDelta": 76.00188711614342,
+          "maxDelta": 216.66666666666666,
+          "meanRGB": [
+            80.57025218733916,
+            73.19377251672671,
+            74.24163664436439
+          ]
+        },
+        "lamp": {
+          "pixels": 3886,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            80.57025218733916,
+            73.19377251672671,
+            74.24163664436439
+          ]
+        },
+        "flurry": {
+          "pixels": 3886,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            80.57025218733916,
+            73.19377251672671,
+            74.24163664436439
+          ]
+        },
+        "rim": {
+          "pixels": 3886,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            80.57025218733916,
+            73.19377251672671,
+            74.24163664436439
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 4,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3417,
+          "changed": 3417,
+          "meanDelta": 75.2600721880792,
+          "maxDelta": 226,
+          "meanRGB": [
+            77.82616330114135,
+            73.5291191103307,
+            74.42493415276559
+          ]
+        },
+        "lamp": {
+          "pixels": 3417,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            77.82616330114135,
+            73.5291191103307,
+            74.42493415276559
+          ]
+        },
+        "flurry": {
+          "pixels": 3417,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            77.82616330114135,
+            73.5291191103307,
+            74.42493415276559
+          ]
+        },
+        "rim": {
+          "pixels": 3417,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            77.82616330114135,
+            73.5291191103307,
+            74.42493415276559
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 5,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3675,
+          "changed": 3675,
+          "meanDelta": 67.32145124716553,
+          "maxDelta": 225,
+          "meanRGB": [
+            67.64707482993197,
+            66.52136054421769,
+            67.79591836734694
+          ]
+        },
+        "lamp": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.64707482993197,
+            66.52136054421769,
+            67.79591836734694
+          ]
+        },
+        "flurry": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.64707482993197,
+            66.52136054421769,
+            67.79591836734694
+          ]
+        },
+        "rim": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.64707482993197,
+            66.52136054421769,
+            67.79591836734694
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 6,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3880,
+          "changed": 3880,
+          "meanDelta": 66.20652920962199,
+          "maxDelta": 226.66666666666666,
+          "meanRGB": [
+            66.67757731958763,
+            65.18041237113403,
+            66.76159793814433
+          ]
+        },
+        "lamp": {
+          "pixels": 3880,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            66.67757731958763,
+            65.18041237113403,
+            66.76159793814433
+          ]
+        },
+        "flurry": {
+          "pixels": 3880,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            66.67757731958763,
+            65.18041237113403,
+            66.76159793814433
+          ]
+        },
+        "rim": {
+          "pixels": 3880,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            66.67757731958763,
+            65.18041237113403,
+            66.76159793814433
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 7,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3537,
+          "changed": 3537,
+          "meanDelta": 70.36980491942325,
+          "maxDelta": 229,
+          "meanRGB": [
+            70.70483460559797,
+            69.53633022335312,
+            70.86824992931864
+          ]
+        },
+        "lamp": {
+          "pixels": 3537,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.70483460559797,
+            69.53633022335312,
+            70.86824992931864
+          ]
+        },
+        "flurry": {
+          "pixels": 3537,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.70483460559797,
+            69.53633022335312,
+            70.86824992931864
+          ]
+        },
+        "rim": {
+          "pixels": 3537,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.70483460559797,
+            69.53633022335312,
+            70.86824992931864
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      }
+    ],
+    "ghostfire": {
+      "look": "幽冥鬼火",
+      "allLights": {
+        "pixels": 3672,
+        "changed": 3672,
+        "meanDelta": 16.003449527959333,
+        "maxDelta": 54.666666666666664,
+        "meanRGB": [
+          14.458605664488017,
+          26.232843137254903,
+          26.95561002178649
+        ]
+      },
+      "lamp": {
+        "pixels": 3672,
+        "changed": 282,
+        "meanDelta": 0.3358750907770516,
+        "maxDelta": 20.666666666666668,
+        "meanRGB": [
+          14.458605664488017,
+          26.232843137254903,
+          26.95561002178649
+        ]
+      },
+      "flurry": {
+        "pixels": 3672,
+        "changed": 0,
+        "meanDelta": 0,
+        "maxDelta": 0,
+        "meanRGB": [
+          14.458605664488017,
+          26.232843137254903,
+          26.95561002178649
+        ]
+      },
+      "rim": {
+        "pixels": 3672,
+        "changed": 0,
+        "meanDelta": 0,
+        "maxDelta": 0,
+        "meanRGB": [
+          14.458605664488017,
+          26.232843137254903,
+          26.95561002178649
+        ]
+      },
+      "flurryVisible": false,
+      "flurryIntensity": 0.4,
+      "materials": [
+        "MeshStandardMaterial"
+      ]
+    },
+    "flurry": [
+      {
+        "frame": 156,
+        "attack": {
+          "name": "flurry",
+          "t": 0.05,
+          "dur": 0.5464,
+          "hitN": 1,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3429,
+          "changed": 3429,
+          "meanDelta": 69.86273937979975,
+          "maxDelta": 224.33333333333334,
+          "meanRGB": [
+            70.30096237970254,
+            68.88743073782445,
+            70.39982502187226
+          ]
+        },
+        "lamp": {
+          "pixels": 3429,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.30096237970254,
+            68.88743073782445,
+            70.39982502187226
+          ]
+        },
+        "flurry": {
+          "pixels": 3429,
+          "changed": 530,
+          "meanDelta": 0.07747642655779138,
+          "maxDelta": 1.3333333333333333,
+          "meanRGB": [
+            70.30096237970254,
+            68.88743073782445,
+            70.39982502187226
+          ]
+        },
+        "rim": {
+          "pixels": 3429,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.30096237970254,
+            68.88743073782445,
+            70.39982502187226
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 157,
+        "attack": {
+          "name": "flurry",
+          "t": 0.05,
+          "dur": 0.5464,
+          "hitN": 1,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3422,
+          "changed": 3422,
+          "meanDelta": 69.70270796804988,
+          "maxDelta": 229.33333333333334,
+          "meanRGB": [
+            70.15254237288136,
+            68.72998246639392,
+            70.22559906487434
+          ]
+        },
+        "lamp": {
+          "pixels": 3422,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.15254237288136,
+            68.72998246639392,
+            70.22559906487434
+          ]
+        },
+        "flurry": {
+          "pixels": 3422,
+          "changed": 565,
+          "meanDelta": 0.09068770699396064,
+          "maxDelta": 2,
+          "meanRGB": [
+            70.15254237288136,
+            68.72998246639392,
+            70.22559906487434
+          ]
+        },
+        "rim": {
+          "pixels": 3422,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.15254237288136,
+            68.72998246639392,
+            70.22559906487434
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 163,
+        "attack": {
+          "name": "flurry",
+          "t": 0.09999999999999999,
+          "dur": 0.5464,
+          "hitN": 2,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3813,
+          "changed": 3813,
+          "meanDelta": 69.93714485531952,
+          "maxDelta": 232.33333333333334,
+          "meanRGB": [
+            70.11513244164699,
+            69.37660634670863,
+            70.31969577760293
+          ]
+        },
+        "lamp": {
+          "pixels": 3813,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.11513244164699,
+            69.37660634670863,
+            70.31969577760293
+          ]
+        },
+        "flurry": {
+          "pixels": 3813,
+          "changed": 782,
+          "meanDelta": 0.35020543753824634,
+          "maxDelta": 6,
+          "meanRGB": [
+            70.11513244164699,
+            69.37660634670863,
+            70.31969577760293
+          ]
+        },
+        "rim": {
+          "pixels": 3813,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.11513244164699,
+            69.37660634670863,
+            70.31969577760293
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 164,
+        "attack": {
+          "name": "flurry",
+          "t": 0.09999999999999999,
+          "dur": 0.5464,
+          "hitN": 2,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3765,
+          "changed": 3765,
+          "meanDelta": 70.44833997343957,
+          "maxDelta": 232.66666666666666,
+          "meanRGB": [
+            70.61726427622843,
+            69.88180610889775,
+            70.84594953519256
+          ]
+        },
+        "lamp": {
+          "pixels": 3765,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.61726427622843,
+            69.88180610889775,
+            70.84594953519256
+          ]
+        },
+        "flurry": {
+          "pixels": 3765,
+          "changed": 790,
+          "meanDelta": 0.3379371403275786,
+          "maxDelta": 5.666666666666667,
+          "meanRGB": [
+            70.61726427622843,
+            69.88180610889775,
+            70.84594953519256
+          ]
+        },
+        "rim": {
+          "pixels": 3765,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.61726427622843,
+            69.88180610889775,
+            70.84594953519256
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 171,
+        "attack": {
+          "name": "flurry",
+          "t": 0.16666666666666666,
+          "dur": 0.5464,
+          "hitN": 3,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3755,
+          "changed": 3755,
+          "meanDelta": 67.1930758988016,
+          "maxDelta": 236,
+          "meanRGB": [
+            67.49267643142477,
+            66.28761651131825,
+            67.79893475366178
+          ]
+        },
+        "lamp": {
+          "pixels": 3755,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.49267643142477,
+            66.28761651131825,
+            67.79893475366178
+          ]
+        },
+        "flurry": {
+          "pixels": 3755,
+          "changed": 589,
+          "meanDelta": 0.13235685752330226,
+          "maxDelta": 3,
+          "meanRGB": [
+            67.49267643142477,
+            66.28761651131825,
+            67.79893475366178
+          ]
+        },
+        "rim": {
+          "pixels": 3755,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.49267643142477,
+            66.28761651131825,
+            67.79893475366178
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 172,
+        "attack": {
+          "name": "flurry",
+          "t": 0.16666666666666666,
+          "dur": 0.5464,
+          "hitN": 3,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3742,
+          "changed": 3742,
+          "meanDelta": 67.01772670586139,
+          "maxDelta": 236.66666666666666,
+          "meanRGB": [
+            67.38936397648317,
+            66.07776590058792,
+            67.58605024051309
+          ]
+        },
+        "lamp": {
+          "pixels": 3742,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.38936397648317,
+            66.07776590058792,
+            67.58605024051309
+          ]
+        },
+        "flurry": {
+          "pixels": 3742,
+          "changed": 567,
+          "meanDelta": 0.11749510065918403,
+          "maxDelta": 2.6666666666666665,
+          "meanRGB": [
+            67.38936397648317,
+            66.07776590058792,
+            67.58605024051309
+          ]
+        },
+        "rim": {
+          "pixels": 3742,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.38936397648317,
+            66.07776590058792,
+            67.58605024051309
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 178,
+        "attack": {
+          "name": "flurry",
+          "t": 0.21666666666666665,
+          "dur": 0.5464,
+          "hitN": 4,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3422,
+          "changed": 3422,
+          "meanDelta": 69.97886226378336,
+          "maxDelta": 230.66666666666666,
+          "meanRGB": [
+            70.70923436586791,
+            68.83284628872005,
+            70.39450613676213
+          ]
+        },
+        "lamp": {
+          "pixels": 3422,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.70923436586791,
+            68.83284628872005,
+            70.39450613676213
+          ]
+        },
+        "flurry": {
+          "pixels": 3422,
+          "changed": 382,
+          "meanDelta": 0.06536138710305864,
+          "maxDelta": 2,
+          "meanRGB": [
+            70.70923436586791,
+            68.83284628872005,
+            70.39450613676213
+          ]
+        },
+        "rim": {
+          "pixels": 3422,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.70923436586791,
+            68.83284628872005,
+            70.39450613676213
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 179,
+        "attack": {
+          "name": "flurry",
+          "t": 0.21666666666666665,
+          "dur": 0.5464,
+          "hitN": 4,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3421,
+          "changed": 3421,
+          "meanDelta": 69.58920393647082,
+          "maxDelta": 230.33333333333334,
+          "meanRGB": [
+            70.35954399298451,
+            68.43525285004385,
+            69.97281496638409
+          ]
+        },
+        "lamp": {
+          "pixels": 3421,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.35954399298451,
+            68.43525285004385,
+            69.97281496638409
+          ]
+        },
+        "flurry": {
+          "pixels": 3421,
+          "changed": 436,
+          "meanDelta": 0.07609860664523044,
+          "maxDelta": 2.3333333333333335,
+          "meanRGB": [
+            70.35954399298451,
+            68.43525285004385,
+            69.97281496638409
+          ]
+        },
+        "rim": {
+          "pixels": 3421,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.35954399298451,
+            68.43525285004385,
+            69.97281496638409
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 185,
+        "attack": {
+          "name": "flurry",
+          "t": 0.26666666666666666,
+          "dur": 0.5464,
+          "hitN": 5,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3424,
+          "changed": 3424,
+          "meanDelta": 70.26401869158879,
+          "maxDelta": 236,
+          "meanRGB": [
+            70.375,
+            69.77424065420561,
+            70.64281542056075
+          ]
+        },
+        "lamp": {
+          "pixels": 3424,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.375,
+            69.77424065420561,
+            70.64281542056075
+          ]
+        },
+        "flurry": {
+          "pixels": 3424,
+          "changed": 960,
+          "meanDelta": 0.272196261682243,
+          "maxDelta": 3,
+          "meanRGB": [
+            70.375,
+            69.77424065420561,
+            70.64281542056075
+          ]
+        },
+        "rim": {
+          "pixels": 3424,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.375,
+            69.77424065420561,
+            70.64281542056075
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 186,
+        "attack": {
+          "name": "flurry",
+          "t": 0.26666666666666666,
+          "dur": 0.5464,
+          "hitN": 5,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3423,
+          "changed": 3423,
+          "meanDelta": 69.81663258350375,
+          "maxDelta": 232.66666666666666,
+          "meanRGB": [
+            69.91148115687993,
+            69.32953549517967,
+            70.20888109845166
+          ]
+        },
+        "lamp": {
+          "pixels": 3423,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            69.91148115687993,
+            69.32953549517967,
+            70.20888109845166
+          ]
+        },
+        "flurry": {
+          "pixels": 3423,
+          "changed": 880,
+          "meanDelta": 0.23702405297497323,
+          "maxDelta": 3,
+          "meanRGB": [
+            69.91148115687993,
+            69.32953549517967,
+            70.20888109845166
+          ]
+        },
+        "rim": {
+          "pixels": 3423,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            69.91148115687993,
+            69.32953549517967,
+            70.20888109845166
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 192,
+        "attack": {
+          "name": "flurry",
+          "t": 0.31666666666666665,
+          "dur": 0.5464,
+          "hitN": 6,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 4051,
+          "changed": 4051,
+          "meanDelta": 67.240434460627,
+          "maxDelta": 230.66666666666666,
+          "meanRGB": [
+            67.80523327573438,
+            66.23895334485313,
+            67.6771167612935
+          ]
+        },
+        "lamp": {
+          "pixels": 4051,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.80523327573438,
+            66.23895334485313,
+            67.6771167612935
+          ]
+        },
+        "flurry": {
+          "pixels": 4051,
+          "changed": 824,
+          "meanDelta": 0.2797663128445651,
+          "maxDelta": 5.666666666666667,
+          "meanRGB": [
+            67.80523327573438,
+            66.23895334485313,
+            67.6771167612935
+          ]
+        },
+        "rim": {
+          "pixels": 4051,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.80523327573438,
+            66.23895334485313,
+            67.6771167612935
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 193,
+        "attack": {
+          "name": "flurry",
+          "t": 0.31666666666666665,
+          "dur": 0.5464,
+          "hitN": 6,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 4055,
+          "changed": 4055,
+          "meanDelta": 67.2281956432388,
+          "maxDelta": 234.33333333333334,
+          "meanRGB": [
+            67.8327990135635,
+            66.20715166461159,
+            67.6446362515413
+          ]
+        },
+        "lamp": {
+          "pixels": 4055,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.8327990135635,
+            66.20715166461159,
+            67.6446362515413
+          ]
+        },
+        "flurry": {
+          "pixels": 4055,
+          "changed": 864,
+          "meanDelta": 0.3175503493629264,
+          "maxDelta": 6,
+          "meanRGB": [
+            67.8327990135635,
+            66.20715166461159,
+            67.6446362515413
+          ]
+        },
+        "rim": {
+          "pixels": 4055,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.8327990135635,
+            66.20715166461159,
+            67.6446362515413
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      }
+    ],
+    "smoke": {
+      "before": {
+        "frame": 222,
+        "time": 3700,
+        "seed": 12345,
+        "model": "v3",
+        "player": {
+          "x": -4.652602114324156,
+          "z": 0,
+          "hp": 100,
+          "moving": 9.031796036460362e-14,
+          "combo": 0,
+          "holding": false,
+          "holdT": 0,
+          "chargeCue": 2,
+          "dodge": null,
+          "attack": null,
+          "cd": [
+            0,
+            0
+          ]
+        },
+        "smoke": {
+          "on": false,
+          "t": 0
+        },
+        "enemies": [
+          {
+            "x": -0.6137455334111291,
+            "z": 0,
+            "hp": 3144.8,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 63,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 66,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 69,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 72,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          }
+        ],
+        "fx": {
+          "fx:shadow/basic-blade": false,
+          "fx:flurry/charge-glow": false,
+          "fx:shadow/flurry-impacts": false
+        }
+      },
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "lighting": {
+        "allLights": {
+          "pixels": 3688,
+          "changed": 3688,
+          "meanDelta": 71.6477765726681,
+          "maxDelta": 234,
+          "meanRGB": [
+            72.40265726681127,
+            70.6954989154013,
+            71.84517353579176
+          ]
+        },
+        "lamp": {
+          "pixels": 3688,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            72.40265726681127,
+            70.6954989154013,
+            71.84517353579176
+          ]
+        },
+        "flurry": {
+          "pixels": 3688,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            72.40265726681127,
+            70.6954989154013,
+            71.84517353579176
+          ]
+        },
+        "rim": {
+          "pixels": 3688,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            72.40265726681127,
+            70.6954989154013,
+            71.84517353579176
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      "active": true
+    }
+  },
+  {
+    "model": "v3",
+    "shading": "toon",
+    "directions": [
+      {
+        "direction": 0,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3675,
+          "changed": 3675,
+          "meanDelta": 70.84326530612245,
+          "maxDelta": 240,
+          "meanRGB": [
+            71.581768707483,
+            69.92027210884353,
+            71.02775510204081
+          ]
+        },
+        "lamp": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            71.581768707483,
+            69.92027210884353,
+            71.02775510204081
+          ]
+        },
+        "flurry": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            71.581768707483,
+            69.92027210884353,
+            71.02775510204081
+          ]
+        },
+        "rim": {
+          "pixels": 3675,
+          "changed": 1037,
+          "meanDelta": 4.730702947845805,
+          "maxDelta": 61.666666666666664,
+          "meanRGB": [
+            71.581768707483,
+            69.92027210884353,
+            71.02775510204081
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 1,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3940,
+          "changed": 3940,
+          "meanDelta": 70.03840947546531,
+          "maxDelta": 241.66666666666666,
+          "meanRGB": [
+            71.05786802030457,
+            69.05888324873096,
+            69.99847715736041
+          ]
+        },
+        "lamp": {
+          "pixels": 3940,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            71.05786802030457,
+            69.05888324873096,
+            69.99847715736041
+          ]
+        },
+        "flurry": {
+          "pixels": 3940,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            71.05786802030457,
+            69.05888324873096,
+            69.99847715736041
+          ]
+        },
+        "rim": {
+          "pixels": 3940,
+          "changed": 623,
+          "meanDelta": 2.8416243654822333,
+          "maxDelta": 58.333333333333336,
+          "meanRGB": [
+            71.05786802030457,
+            69.05888324873096,
+            69.99847715736041
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 2,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3915,
+          "changed": 3915,
+          "meanDelta": 72.36619838229034,
+          "maxDelta": 204.33333333333334,
+          "meanRGB": [
+            73.92541507024265,
+            71.23320561941252,
+            71.93997445721584
+          ]
+        },
+        "lamp": {
+          "pixels": 3915,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            73.92541507024265,
+            71.23320561941252,
+            71.93997445721584
+          ]
+        },
+        "flurry": {
+          "pixels": 3915,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            73.92541507024265,
+            71.23320561941252,
+            71.93997445721584
+          ]
+        },
+        "rim": {
+          "pixels": 3915,
+          "changed": 588,
+          "meanDelta": 3.031587909748829,
+          "maxDelta": 56.333333333333336,
+          "meanRGB": [
+            73.92541507024265,
+            71.23320561941252,
+            71.93997445721584
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 3,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3886,
+          "changed": 3886,
+          "meanDelta": 75.46688968948362,
+          "maxDelta": 191.33333333333334,
+          "meanRGB": [
+            79.8605249613999,
+            72.64873906330416,
+            73.89140504374679
+          ]
+        },
+        "lamp": {
+          "pixels": 3886,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            79.8605249613999,
+            72.64873906330416,
+            73.89140504374679
+          ]
+        },
+        "flurry": {
+          "pixels": 3886,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            79.8605249613999,
+            72.64873906330416,
+            73.89140504374679
+          ]
+        },
+        "rim": {
+          "pixels": 3886,
+          "changed": 791,
+          "meanDelta": 2.7640247040658776,
+          "maxDelta": 62,
+          "meanRGB": [
+            79.8605249613999,
+            72.64873906330416,
+            73.89140504374679
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 4,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3417,
+          "changed": 3417,
+          "meanDelta": 74.73934250317042,
+          "maxDelta": 239.66666666666666,
+          "meanRGB": [
+            76.88206028680129,
+            73.1987123207492,
+            74.13725490196079
+          ]
+        },
+        "lamp": {
+          "pixels": 3417,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            76.88206028680129,
+            73.1987123207492,
+            74.13725490196079
+          ]
+        },
+        "flurry": {
+          "pixels": 3417,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            76.88206028680129,
+            73.1987123207492,
+            74.13725490196079
+          ]
+        },
+        "rim": {
+          "pixels": 3417,
+          "changed": 1057,
+          "meanDelta": 5.7811920788215785,
+          "maxDelta": 62,
+          "meanRGB": [
+            76.88206028680129,
+            73.1987123207492,
+            74.13725490196079
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 5,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3675,
+          "changed": 3675,
+          "meanDelta": 65.94866213151927,
+          "maxDelta": 234.66666666666666,
+          "meanRGB": [
+            66.14639455782313,
+            65.11210884353741,
+            66.58748299319728
+          ]
+        },
+        "lamp": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            66.14639455782313,
+            65.11210884353741,
+            66.58748299319728
+          ]
+        },
+        "flurry": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            66.14639455782313,
+            65.11210884353741,
+            66.58748299319728
+          ]
+        },
+        "rim": {
+          "pixels": 3675,
+          "changed": 809,
+          "meanDelta": 4.083809523809524,
+          "maxDelta": 61.666666666666664,
+          "meanRGB": [
+            66.14639455782313,
+            65.11210884353741,
+            66.58748299319728
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 6,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3880,
+          "changed": 3880,
+          "meanDelta": 63.740979381443296,
+          "maxDelta": 238,
+          "meanRGB": [
+            64.0458762886598,
+            62.69922680412371,
+            64.47783505154639
+          ]
+        },
+        "lamp": {
+          "pixels": 3880,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.0458762886598,
+            62.69922680412371,
+            64.47783505154639
+          ]
+        },
+        "flurry": {
+          "pixels": 3880,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.0458762886598,
+            62.69922680412371,
+            64.47783505154639
+          ]
+        },
+        "rim": {
+          "pixels": 3880,
+          "changed": 822,
+          "meanDelta": 3.5656357388316153,
+          "maxDelta": 60,
+          "meanRGB": [
+            64.0458762886598,
+            62.69922680412371,
+            64.47783505154639
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 7,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3537,
+          "changed": 3537,
+          "meanDelta": 68.00772782961079,
+          "maxDelta": 241.33333333333334,
+          "meanRGB": [
+            68.14758269720102,
+            67.23013853548204,
+            68.64546225614927
+          ]
+        },
+        "lamp": {
+          "pixels": 3537,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.14758269720102,
+            67.23013853548204,
+            68.64546225614927
+          ]
+        },
+        "flurry": {
+          "pixels": 3537,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.14758269720102,
+            67.23013853548204,
+            68.64546225614927
+          ]
+        },
+        "rim": {
+          "pixels": 3537,
+          "changed": 911,
+          "meanDelta": 4.689096220902837,
+          "maxDelta": 61,
+          "meanRGB": [
+            68.14758269720102,
+            67.23013853548204,
+            68.64546225614927
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      }
+    ],
+    "ghostfire": {
+      "look": "幽冥鬼火",
+      "allLights": {
+        "pixels": 3672,
+        "changed": 3672,
+        "meanDelta": 15.62763253449528,
+        "maxDelta": 56,
+        "meanRGB": [
+          14.097766884531591,
+          25.820533769063182,
+          26.601307189542485
+        ]
+      },
+      "lamp": {
+        "pixels": 3672,
+        "changed": 250,
+        "meanDelta": 0.09867465504720406,
+        "maxDelta": 7.333333333333333,
+        "meanRGB": [
+          14.097766884531591,
+          25.820533769063182,
+          26.601307189542485
+        ]
+      },
+      "flurry": {
+        "pixels": 3672,
+        "changed": 0,
+        "meanDelta": 0,
+        "maxDelta": 0,
+        "meanRGB": [
+          14.097766884531591,
+          25.820533769063182,
+          26.601307189542485
+        ]
+      },
+      "rim": {
+        "pixels": 3672,
+        "changed": 974,
+        "meanDelta": 1.4551561365286856,
+        "maxDelta": 18,
+        "meanRGB": [
+          14.097766884531591,
+          25.820533769063182,
+          26.601307189542485
+        ]
+      },
+      "flurryVisible": false,
+      "flurryIntensity": 0.4,
+      "materials": [
+        "MeshStandardMaterial"
+      ]
+    },
+    "flurry": [
+      {
+        "frame": 156,
+        "attack": {
+          "name": "flurry",
+          "t": 0.05,
+          "dur": 0.5464,
+          "hitN": 1,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3429,
+          "changed": 3429,
+          "meanDelta": 67.88257023427627,
+          "maxDelta": 237.66666666666666,
+          "meanRGB": [
+            68.08078156897055,
+            66.96675415573053,
+            68.60017497812774
+          ]
+        },
+        "lamp": {
+          "pixels": 3429,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.08078156897055,
+            66.96675415573053,
+            68.60017497812774
+          ]
+        },
+        "flurry": {
+          "pixels": 3429,
+          "changed": 301,
+          "meanDelta": 0.03587051618547681,
+          "maxDelta": 1,
+          "meanRGB": [
+            68.08078156897055,
+            66.96675415573053,
+            68.60017497812774
+          ]
+        },
+        "rim": {
+          "pixels": 3429,
+          "changed": 886,
+          "meanDelta": 4.483814523184602,
+          "maxDelta": 57.666666666666664,
+          "meanRGB": [
+            68.08078156897055,
+            66.96675415573053,
+            68.60017497812774
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 157,
+        "attack": {
+          "name": "flurry",
+          "t": 0.05,
+          "dur": 0.5464,
+          "hitN": 1,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3422,
+          "changed": 3422,
+          "meanDelta": 67.70553282680693,
+          "maxDelta": 235.33333333333334,
+          "meanRGB": [
+            67.89801285797779,
+            66.79865575686733,
+            68.41992986557568
+          ]
+        },
+        "lamp": {
+          "pixels": 3422,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.89801285797779,
+            66.79865575686733,
+            68.41992986557568
+          ]
+        },
+        "flurry": {
+          "pixels": 3422,
+          "changed": 357,
+          "meanDelta": 0.04461328657705046,
+          "maxDelta": 1.3333333333333333,
+          "meanRGB": [
+            67.89801285797779,
+            66.79865575686733,
+            68.41992986557568
+          ]
+        },
+        "rim": {
+          "pixels": 3422,
+          "changed": 862,
+          "meanDelta": 4.447496590687707,
+          "maxDelta": 58,
+          "meanRGB": [
+            67.89801285797779,
+            66.79865575686733,
+            68.41992986557568
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 163,
+        "attack": {
+          "name": "flurry",
+          "t": 0.09999999999999999,
+          "dur": 0.5464,
+          "hitN": 2,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3813,
+          "changed": 3813,
+          "meanDelta": 67.4622781711688,
+          "maxDelta": 243.33333333333334,
+          "meanRGB": [
+            67.49357461316549,
+            66.91502753737215,
+            67.9782323629688
+          ]
+        },
+        "lamp": {
+          "pixels": 3813,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.49357461316549,
+            66.91502753737215,
+            67.9782323629688
+          ]
+        },
+        "flurry": {
+          "pixels": 3813,
+          "changed": 634,
+          "meanDelta": 0.1989684412973162,
+          "maxDelta": 4.666666666666667,
+          "meanRGB": [
+            67.49357461316549,
+            66.91502753737215,
+            67.9782323629688
+          ]
+        },
+        "rim": {
+          "pixels": 3813,
+          "changed": 1194,
+          "meanDelta": 5.135763615700673,
+          "maxDelta": 61,
+          "meanRGB": [
+            67.49357461316549,
+            66.91502753737215,
+            67.9782323629688
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 164,
+        "attack": {
+          "name": "flurry",
+          "t": 0.09999999999999999,
+          "dur": 0.5464,
+          "hitN": 2,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3765,
+          "changed": 3765,
+          "meanDelta": 67.9543160690571,
+          "maxDelta": 243.33333333333334,
+          "meanRGB": [
+            68.000796812749,
+            67.39946879150067,
+            68.46268260292165
+          ]
+        },
+        "lamp": {
+          "pixels": 3765,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.000796812749,
+            67.39946879150067,
+            68.46268260292165
+          ]
+        },
+        "flurry": {
+          "pixels": 3765,
+          "changed": 652,
+          "meanDelta": 0.19867197875166004,
+          "maxDelta": 4,
+          "meanRGB": [
+            68.000796812749,
+            67.39946879150067,
+            68.46268260292165
+          ]
+        },
+        "rim": {
+          "pixels": 3765,
+          "changed": 1165,
+          "meanDelta": 5.078972996901284,
+          "maxDelta": 62.333333333333336,
+          "meanRGB": [
+            68.000796812749,
+            67.39946879150067,
+            68.46268260292165
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 171,
+        "attack": {
+          "name": "flurry",
+          "t": 0.16666666666666666,
+          "dur": 0.5464,
+          "hitN": 3,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3755,
+          "changed": 3755,
+          "meanDelta": 64.74283177984908,
+          "maxDelta": 245.66666666666666,
+          "meanRGB": [
+            64.8577896138482,
+            63.88042609853529,
+            65.49027962716379
+          ]
+        },
+        "lamp": {
+          "pixels": 3755,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.8577896138482,
+            63.88042609853529,
+            65.49027962716379
+          ]
+        },
+        "flurry": {
+          "pixels": 3755,
+          "changed": 444,
+          "meanDelta": 0.07678650687971593,
+          "maxDelta": 2.3333333333333335,
+          "meanRGB": [
+            64.8577896138482,
+            63.88042609853529,
+            65.49027962716379
+          ]
+        },
+        "rim": {
+          "pixels": 3755,
+          "changed": 932,
+          "meanDelta": 4.68202396804261,
+          "maxDelta": 62,
+          "meanRGB": [
+            64.8577896138482,
+            63.88042609853529,
+            65.49027962716379
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 172,
+        "attack": {
+          "name": "flurry",
+          "t": 0.16666666666666666,
+          "dur": 0.5464,
+          "hitN": 3,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3742,
+          "changed": 3742,
+          "meanDelta": 64.46730803491894,
+          "maxDelta": 247,
+          "meanRGB": [
+            64.59540352752539,
+            63.60903260288616,
+            65.19748797434526
+          ]
+        },
+        "lamp": {
+          "pixels": 3742,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.59540352752539,
+            63.60903260288616,
+            65.19748797434526
+          ]
+        },
+        "flurry": {
+          "pixels": 3742,
+          "changed": 384,
+          "meanDelta": 0.06502761446641725,
+          "maxDelta": 2,
+          "meanRGB": [
+            64.59540352752539,
+            63.60903260288616,
+            65.19748797434526
+          ]
+        },
+        "rim": {
+          "pixels": 3742,
+          "changed": 914,
+          "meanDelta": 4.621325494388028,
+          "maxDelta": 62,
+          "meanRGB": [
+            64.59540352752539,
+            63.60903260288616,
+            65.19748797434526
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 178,
+        "attack": {
+          "name": "flurry",
+          "t": 0.21666666666666665,
+          "dur": 0.5464,
+          "hitN": 4,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3422,
+          "changed": 3422,
+          "meanDelta": 68.38836937463472,
+          "maxDelta": 241.33333333333334,
+          "meanRGB": [
+            68.79398012857978,
+            67.35125657510228,
+            69.01987142022209
+          ]
+        },
+        "lamp": {
+          "pixels": 3422,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.79398012857978,
+            67.35125657510228,
+            69.01987142022209
+          ]
+        },
+        "flurry": {
+          "pixels": 3422,
+          "changed": 296,
+          "meanDelta": 0.04451587765439314,
+          "maxDelta": 2,
+          "meanRGB": [
+            68.79398012857978,
+            67.35125657510228,
+            69.01987142022209
+          ]
+        },
+        "rim": {
+          "pixels": 3422,
+          "changed": 900,
+          "meanDelta": 4.79972725501656,
+          "maxDelta": 59.666666666666664,
+          "meanRGB": [
+            68.79398012857978,
+            67.35125657510228,
+            69.01987142022209
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 179,
+        "attack": {
+          "name": "flurry",
+          "t": 0.21666666666666665,
+          "dur": 0.5464,
+          "hitN": 4,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3421,
+          "changed": 3421,
+          "meanDelta": 68.00155899834357,
+          "maxDelta": 242.66666666666666,
+          "meanRGB": [
+            68.40543700672318,
+            66.99210757088571,
+            68.60713241742181
+          ]
+        },
+        "lamp": {
+          "pixels": 3421,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.40543700672318,
+            66.99210757088571,
+            68.60713241742181
+          ]
+        },
+        "flurry": {
+          "pixels": 3421,
+          "changed": 320,
+          "meanDelta": 0.05086232095878398,
+          "maxDelta": 2,
+          "meanRGB": [
+            68.40543700672318,
+            66.99210757088571,
+            68.60713241742181
+          ]
+        },
+        "rim": {
+          "pixels": 3421,
+          "changed": 897,
+          "meanDelta": 4.912890967553347,
+          "maxDelta": 57.333333333333336,
+          "meanRGB": [
+            68.40543700672318,
+            66.99210757088571,
+            68.60713241742181
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 185,
+        "attack": {
+          "name": "flurry",
+          "t": 0.26666666666666666,
+          "dur": 0.5464,
+          "hitN": 5,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3424,
+          "changed": 3424,
+          "meanDelta": 68.13736370716511,
+          "maxDelta": 246,
+          "meanRGB": [
+            68.16384345794393,
+            67.64719626168224,
+            68.60105140186916
+          ]
+        },
+        "lamp": {
+          "pixels": 3424,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.16384345794393,
+            67.64719626168224,
+            68.60105140186916
+          ]
+        },
+        "flurry": {
+          "pixels": 3424,
+          "changed": 848,
+          "meanDelta": 0.20268691588785046,
+          "maxDelta": 2.3333333333333335,
+          "meanRGB": [
+            68.16384345794393,
+            67.64719626168224,
+            68.60105140186916
+          ]
+        },
+        "rim": {
+          "pixels": 3424,
+          "changed": 886,
+          "meanDelta": 4.288746105919003,
+          "maxDelta": 62.333333333333336,
+          "meanRGB": [
+            68.16384345794393,
+            67.64719626168224,
+            68.60105140186916
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 186,
+        "attack": {
+          "name": "flurry",
+          "t": 0.26666666666666666,
+          "dur": 0.5464,
+          "hitN": 5,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3423,
+          "changed": 3423,
+          "meanDelta": 67.80669977602493,
+          "maxDelta": 242.66666666666666,
+          "meanRGB": [
+            67.81945661700263,
+            67.30733274905054,
+            68.29330996202162
+          ]
+        },
+        "lamp": {
+          "pixels": 3423,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.81945661700263,
+            67.30733274905054,
+            68.29330996202162
+          ]
+        },
+        "flurry": {
+          "pixels": 3423,
+          "changed": 813,
+          "meanDelta": 0.18190670951407148,
+          "maxDelta": 2,
+          "meanRGB": [
+            67.81945661700263,
+            67.30733274905054,
+            68.29330996202162
+          ]
+        },
+        "rim": {
+          "pixels": 3423,
+          "changed": 898,
+          "meanDelta": 4.400915376375499,
+          "maxDelta": 62.333333333333336,
+          "meanRGB": [
+            67.81945661700263,
+            67.30733274905054,
+            68.29330996202162
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 192,
+        "attack": {
+          "name": "flurry",
+          "t": 0.31666666666666665,
+          "dur": 0.5464,
+          "hitN": 6,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 4051,
+          "changed": 4051,
+          "meanDelta": 64.36863325927754,
+          "maxDelta": 240,
+          "meanRGB": [
+            64.57121698346087,
+            63.46679832140212,
+            65.06788447296964
+          ]
+        },
+        "lamp": {
+          "pixels": 4051,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.57121698346087,
+            63.46679832140212,
+            65.06788447296964
+          ]
+        },
+        "flurry": {
+          "pixels": 4051,
+          "changed": 689,
+          "meanDelta": 0.18300008228420966,
+          "maxDelta": 4.333333333333333,
+          "meanRGB": [
+            64.57121698346087,
+            63.46679832140212,
+            65.06788447296964
+          ]
+        },
+        "rim": {
+          "pixels": 4051,
+          "changed": 896,
+          "meanDelta": 4.068131325598618,
+          "maxDelta": 60.333333333333336,
+          "meanRGB": [
+            64.57121698346087,
+            63.46679832140212,
+            65.06788447296964
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 193,
+        "attack": {
+          "name": "flurry",
+          "t": 0.31666666666666665,
+          "dur": 0.5464,
+          "hitN": 6,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 4055,
+          "changed": 4055,
+          "meanDelta": 64.41528976572133,
+          "maxDelta": 243.66666666666666,
+          "meanRGB": [
+            64.64907521578299,
+            63.504562268803944,
+            65.09223181257707
+          ]
+        },
+        "lamp": {
+          "pixels": 4055,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.64907521578299,
+            63.504562268803944,
+            65.09223181257707
+          ]
+        },
+        "flurry": {
+          "pixels": 4055,
+          "changed": 738,
+          "meanDelta": 0.20813810110974107,
+          "maxDelta": 5,
+          "meanRGB": [
+            64.64907521578299,
+            63.504562268803944,
+            65.09223181257707
+          ]
+        },
+        "rim": {
+          "pixels": 4055,
+          "changed": 897,
+          "meanDelta": 4.116563912864776,
+          "maxDelta": 59.666666666666664,
+          "meanRGB": [
+            64.64907521578299,
+            63.504562268803944,
+            65.09223181257707
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      }
+    ],
+    "smoke": {
+      "before": {
+        "frame": 222,
+        "time": 3700,
+        "seed": 12345,
+        "model": "v3",
+        "player": {
+          "x": -4.652602114324156,
+          "z": 0,
+          "hp": 100,
+          "moving": 9.031796036460362e-14,
+          "combo": 0,
+          "holding": false,
+          "holdT": 0,
+          "chargeCue": 2,
+          "dodge": null,
+          "attack": null,
+          "cd": [
+            0,
+            0
+          ]
+        },
+        "smoke": {
+          "on": false,
+          "t": 0
+        },
+        "enemies": [
+          {
+            "x": -0.6137455334111291,
+            "z": 0,
+            "hp": 3144.8,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 63,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 66,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 69,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 72,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          }
+        ],
+        "fx": {
+          "fx:shadow/basic-blade": false,
+          "fx:flurry/charge-glow": false,
+          "fx:shadow/flurry-impacts": false
+        }
+      },
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "lighting": {
+        "allLights": {
+          "pixels": 3688,
+          "changed": 3688,
+          "meanDelta": 70.33938900939985,
+          "maxDelta": 242,
+          "meanRGB": [
+            70.97180043383948,
+            69.4254338394794,
+            70.6209327548807
+          ]
+        },
+        "lamp": {
+          "pixels": 3688,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.97180043383948,
+            69.4254338394794,
+            70.6209327548807
+          ]
+        },
+        "flurry": {
+          "pixels": 3688,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.97180043383948,
+            69.4254338394794,
+            70.6209327548807
+          ]
+        },
+        "rim": {
+          "pixels": 3688,
+          "changed": 1019,
+          "meanDelta": 4.88882863340564,
+          "maxDelta": 61,
+          "meanRGB": [
+            70.97180043383948,
+            69.4254338394794,
+            70.6209327548807
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      "active": true
+    }
+  },
+  {
+    "model": "inkhat",
+    "shading": "toon",
+    "directions": [
+      {
+        "direction": 0,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3675,
+          "changed": 3675,
+          "meanDelta": 49.48444444444444,
+          "maxDelta": 210,
+          "meanRGB": [
+            48.89687074829932,
+            48.840272108843536,
+            50.71619047619048
+          ]
+        },
+        "lamp": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            48.89687074829932,
+            48.840272108843536,
+            50.71619047619048
+          ]
+        },
+        "flurry": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            48.89687074829932,
+            48.840272108843536,
+            50.71619047619048
+          ]
+        },
+        "rim": {
+          "pixels": 3675,
+          "changed": 1045,
+          "meanDelta": 5.284263038548753,
+          "maxDelta": 61.666666666666664,
+          "meanRGB": [
+            48.89687074829932,
+            48.840272108843536,
+            50.71619047619048
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 1,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3940,
+          "changed": 3940,
+          "meanDelta": 46.4502538071066,
+          "maxDelta": 183,
+          "meanRGB": [
+            45.99644670050761,
+            45.763451776649745,
+            47.59086294416244
+          ]
+        },
+        "lamp": {
+          "pixels": 3940,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            45.99644670050761,
+            45.763451776649745,
+            47.59086294416244
+          ]
+        },
+        "flurry": {
+          "pixels": 3940,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            45.99644670050761,
+            45.763451776649745,
+            47.59086294416244
+          ]
+        },
+        "rim": {
+          "pixels": 3940,
+          "changed": 667,
+          "meanDelta": 2.895093062605753,
+          "maxDelta": 58.333333333333336,
+          "meanRGB": [
+            45.99644670050761,
+            45.763451776649745,
+            47.59086294416244
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 2,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3915,
+          "changed": 3915,
+          "meanDelta": 47.69161345253299,
+          "maxDelta": 158.66666666666666,
+          "meanRGB": [
+            47.70651340996169,
+            46.84469987228608,
+            48.523627075351214
+          ]
+        },
+        "lamp": {
+          "pixels": 3915,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            47.70651340996169,
+            46.84469987228608,
+            48.523627075351214
+          ]
+        },
+        "flurry": {
+          "pixels": 3915,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            47.70651340996169,
+            46.84469987228608,
+            48.523627075351214
+          ]
+        },
+        "rim": {
+          "pixels": 3915,
+          "changed": 588,
+          "meanDelta": 3.083780332056194,
+          "maxDelta": 56.333333333333336,
+          "meanRGB": [
+            47.70651340996169,
+            46.84469987228608,
+            48.523627075351214
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 3,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3886,
+          "changed": 3886,
+          "meanDelta": 51.45685366272088,
+          "maxDelta": 179.66666666666666,
+          "meanRGB": [
+            54.38291302110139,
+            48.89423571796191,
+            51.09341224909933
+          ]
+        },
+        "lamp": {
+          "pixels": 3886,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            54.38291302110139,
+            48.89423571796191,
+            51.09341224909933
+          ]
+        },
+        "flurry": {
+          "pixels": 3886,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            54.38291302110139,
+            48.89423571796191,
+            51.09341224909933
+          ]
+        },
+        "rim": {
+          "pixels": 3886,
+          "changed": 801,
+          "meanDelta": 3.0070337965345684,
+          "maxDelta": 62,
+          "meanRGB": [
+            54.38291302110139,
+            48.89423571796191,
+            51.09341224909933
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 4,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3417,
+          "changed": 3417,
+          "meanDelta": 53.91200858452834,
+          "maxDelta": 214.33333333333334,
+          "meanRGB": [
+            54.844307872402695,
+            52.5976002341235,
+            54.294117647058826
+          ]
+        },
+        "lamp": {
+          "pixels": 3417,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            54.844307872402695,
+            52.5976002341235,
+            54.294117647058826
+          ]
+        },
+        "flurry": {
+          "pixels": 3417,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            54.844307872402695,
+            52.5976002341235,
+            54.294117647058826
+          ]
+        },
+        "rim": {
+          "pixels": 3417,
+          "changed": 1068,
+          "meanDelta": 6.709003999609794,
+          "maxDelta": 62,
+          "meanRGB": [
+            54.844307872402695,
+            52.5976002341235,
+            54.294117647058826
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 5,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3675,
+          "changed": 3675,
+          "meanDelta": 50.20072562358277,
+          "maxDelta": 208.66666666666666,
+          "meanRGB": [
+            49.50857142857143,
+            49.54857142857143,
+            51.545034013605445
+          ]
+        },
+        "lamp": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            49.50857142857143,
+            49.54857142857143,
+            51.545034013605445
+          ]
+        },
+        "flurry": {
+          "pixels": 3675,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            49.50857142857143,
+            49.54857142857143,
+            51.545034013605445
+          ]
+        },
+        "rim": {
+          "pixels": 3675,
+          "changed": 821,
+          "meanDelta": 4.873378684807256,
+          "maxDelta": 61.666666666666664,
+          "meanRGB": [
+            49.50857142857143,
+            49.54857142857143,
+            51.545034013605445
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 6,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3880,
+          "changed": 3880,
+          "meanDelta": 49.52207903780069,
+          "maxDelta": 209.66666666666666,
+          "meanRGB": [
+            49.01417525773196,
+            48.66288659793815,
+            50.88917525773196
+          ]
+        },
+        "lamp": {
+          "pixels": 3880,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            49.01417525773196,
+            48.66288659793815,
+            50.88917525773196
+          ]
+        },
+        "flurry": {
+          "pixels": 3880,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            49.01417525773196,
+            48.66288659793815,
+            50.88917525773196
+          ]
+        },
+        "rim": {
+          "pixels": 3880,
+          "changed": 821,
+          "meanDelta": 4.204209621993127,
+          "maxDelta": 60,
+          "meanRGB": [
+            49.01417525773196,
+            48.66288659793815,
+            50.88917525773196
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 7,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3537,
+          "changed": 3537,
+          "meanDelta": 50.31401375930638,
+          "maxDelta": 202.66666666666666,
+          "meanRGB": [
+            49.3839411931015,
+            49.778625954198475,
+            51.77947413061917
+          ]
+        },
+        "lamp": {
+          "pixels": 3537,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            49.3839411931015,
+            49.778625954198475,
+            51.77947413061917
+          ]
+        },
+        "flurry": {
+          "pixels": 3537,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            49.3839411931015,
+            49.778625954198475,
+            51.77947413061917
+          ]
+        },
+        "rim": {
+          "pixels": 3537,
+          "changed": 923,
+          "meanDelta": 5.567806992743379,
+          "maxDelta": 61,
+          "meanRGB": [
+            49.3839411931015,
+            49.778625954198475,
+            51.77947413061917
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      }
+    ],
+    "ghostfire": {
+      "look": "幽冥鬼火",
+      "allLights": {
+        "pixels": 3672,
+        "changed": 3672,
+        "meanDelta": 10.3710058097313,
+        "maxDelta": 46,
+        "meanRGB": [
+          9.985566448801743,
+          19.79384531590414,
+          20.970315904139433
+        ]
+      },
+      "lamp": {
+        "pixels": 3672,
+        "changed": 221,
+        "meanDelta": 0.08678286129266521,
+        "maxDelta": 7.333333333333333,
+        "meanRGB": [
+          9.985566448801743,
+          19.79384531590414,
+          20.970315904139433
+        ]
+      },
+      "flurry": {
+        "pixels": 3672,
+        "changed": 0,
+        "meanDelta": 0,
+        "maxDelta": 0,
+        "meanRGB": [
+          9.985566448801743,
+          19.79384531590414,
+          20.970315904139433
+        ]
+      },
+      "rim": {
+        "pixels": 3672,
+        "changed": 993,
+        "meanDelta": 1.6204611474219317,
+        "maxDelta": 18,
+        "meanRGB": [
+          9.985566448801743,
+          19.79384531590414,
+          20.970315904139433
+        ]
+      },
+      "flurryVisible": false,
+      "flurryIntensity": 0.4,
+      "materials": [
+        "MeshStandardMaterial"
+      ]
+    },
+    "flurry": [
+      {
+        "frame": 156,
+        "attack": {
+          "name": "flurry",
+          "t": 0.05,
+          "dur": 0.5464,
+          "hitN": 1,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3429,
+          "changed": 3429,
+          "meanDelta": 51.14678720715466,
+          "maxDelta": 228.66666666666666,
+          "meanRGB": [
+            50.37911927675707,
+            50.45202682997959,
+            52.609215514727325
+          ]
+        },
+        "lamp": {
+          "pixels": 3429,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            50.37911927675707,
+            50.45202682997959,
+            52.609215514727325
+          ]
+        },
+        "flurry": {
+          "pixels": 3429,
+          "changed": 284,
+          "meanDelta": 0.03450957519198989,
+          "maxDelta": 1,
+          "meanRGB": [
+            50.37911927675707,
+            50.45202682997959,
+            52.609215514727325
+          ]
+        },
+        "rim": {
+          "pixels": 3429,
+          "changed": 897,
+          "meanDelta": 5.350442305822884,
+          "maxDelta": 57.666666666666664,
+          "meanRGB": [
+            50.37911927675707,
+            50.45202682997959,
+            52.609215514727325
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 157,
+        "attack": {
+          "name": "flurry",
+          "t": 0.05,
+          "dur": 0.5464,
+          "hitN": 1,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3422,
+          "changed": 3422,
+          "meanDelta": 51.06010130527957,
+          "maxDelta": 225.66666666666666,
+          "meanRGB": [
+            50.29193454120397,
+            50.37901811805961,
+            52.5093512565751
+          ]
+        },
+        "lamp": {
+          "pixels": 3422,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            50.29193454120397,
+            50.37901811805961,
+            52.5093512565751
+          ]
+        },
+        "flurry": {
+          "pixels": 3422,
+          "changed": 329,
+          "meanDelta": 0.040619520748100525,
+          "maxDelta": 1,
+          "meanRGB": [
+            50.29193454120397,
+            50.37901811805961,
+            52.5093512565751
+          ]
+        },
+        "rim": {
+          "pixels": 3422,
+          "changed": 876,
+          "meanDelta": 5.2938827196571205,
+          "maxDelta": 58,
+          "meanRGB": [
+            50.29193454120397,
+            50.37901811805961,
+            52.5093512565751
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 163,
+        "attack": {
+          "name": "flurry",
+          "t": 0.09999999999999999,
+          "dur": 0.5464,
+          "hitN": 2,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3813,
+          "changed": 3813,
+          "meanDelta": 46.67392254567707,
+          "maxDelta": 157.33333333333334,
+          "meanRGB": [
+            45.4891161814844,
+            46.39548911618149,
+            48.13716233936533
+          ]
+        },
+        "lamp": {
+          "pixels": 3813,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            45.4891161814844,
+            46.39548911618149,
+            48.13716233936533
+          ]
+        },
+        "flurry": {
+          "pixels": 3813,
+          "changed": 551,
+          "meanDelta": 0.1068275198881021,
+          "maxDelta": 4,
+          "meanRGB": [
+            45.4891161814844,
+            46.39548911618149,
+            48.13716233936533
+          ]
+        },
+        "rim": {
+          "pixels": 3813,
+          "changed": 1220,
+          "meanDelta": 5.806451612903226,
+          "maxDelta": 61,
+          "meanRGB": [
+            45.4891161814844,
+            46.39548911618149,
+            48.13716233936533
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 164,
+        "attack": {
+          "name": "flurry",
+          "t": 0.09999999999999999,
+          "dur": 0.5464,
+          "hitN": 2,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3765,
+          "changed": 3765,
+          "meanDelta": 46.68623284639221,
+          "maxDelta": 167.33333333333334,
+          "meanRGB": [
+            45.506241699867196,
+            46.40026560424967,
+            48.15219123505976
+          ]
+        },
+        "lamp": {
+          "pixels": 3765,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            45.506241699867196,
+            46.40026560424967,
+            48.15219123505976
+          ]
+        },
+        "flurry": {
+          "pixels": 3765,
+          "changed": 552,
+          "meanDelta": 0.10101814962372731,
+          "maxDelta": 3.3333333333333335,
+          "meanRGB": [
+            45.506241699867196,
+            46.40026560424967,
+            48.15219123505976
+          ]
+        },
+        "rim": {
+          "pixels": 3765,
+          "changed": 1192,
+          "meanDelta": 5.77485613103143,
+          "maxDelta": 62.333333333333336,
+          "meanRGB": [
+            45.506241699867196,
+            46.40026560424967,
+            48.15219123505976
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 171,
+        "attack": {
+          "name": "flurry",
+          "t": 0.16666666666666666,
+          "dur": 0.5464,
+          "hitN": 3,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3755,
+          "changed": 3755,
+          "meanDelta": 49.47394584997781,
+          "maxDelta": 186.66666666666666,
+          "meanRGB": [
+            48.70039946737683,
+            48.815978695073234,
+            50.905459387483354
+          ]
+        },
+        "lamp": {
+          "pixels": 3755,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            48.70039946737683,
+            48.815978695073234,
+            50.905459387483354
+          ]
+        },
+        "flurry": {
+          "pixels": 3755,
+          "changed": 347,
+          "meanDelta": 0.04491788726142921,
+          "maxDelta": 2,
+          "meanRGB": [
+            48.70039946737683,
+            48.815978695073234,
+            50.905459387483354
+          ]
+        },
+        "rim": {
+          "pixels": 3755,
+          "changed": 945,
+          "meanDelta": 5.5650244118952505,
+          "maxDelta": 62,
+          "meanRGB": [
+            48.70039946737683,
+            48.815978695073234,
+            50.905459387483354
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 172,
+        "attack": {
+          "name": "flurry",
+          "t": 0.16666666666666666,
+          "dur": 0.5464,
+          "hitN": 3,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3742,
+          "changed": 3742,
+          "meanDelta": 49.26198111526813,
+          "maxDelta": 197.33333333333334,
+          "meanRGB": [
+            48.50801710315339,
+            48.607696419027256,
+            50.67022982362373
+          ]
+        },
+        "lamp": {
+          "pixels": 3742,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            48.50801710315339,
+            48.607696419027256,
+            50.67022982362373
+          ]
+        },
+        "flurry": {
+          "pixels": 3742,
+          "changed": 289,
+          "meanDelta": 0.03643327988597898,
+          "maxDelta": 1.6666666666666667,
+          "meanRGB": [
+            48.50801710315339,
+            48.607696419027256,
+            50.67022982362373
+          ]
+        },
+        "rim": {
+          "pixels": 3742,
+          "changed": 932,
+          "meanDelta": 5.496882237662569,
+          "maxDelta": 62,
+          "meanRGB": [
+            48.50801710315339,
+            48.607696419027256,
+            50.67022982362373
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 178,
+        "attack": {
+          "name": "flurry",
+          "t": 0.21666666666666665,
+          "dur": 0.5464,
+          "hitN": 4,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3422,
+          "changed": 3422,
+          "meanDelta": 52.04276251704656,
+          "maxDelta": 226.66666666666666,
+          "meanRGB": [
+            51.51344243132671,
+            51.2177089421391,
+            53.39713617767387
+          ]
+        },
+        "lamp": {
+          "pixels": 3422,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            51.51344243132671,
+            51.2177089421391,
+            53.39713617767387
+          ]
+        },
+        "flurry": {
+          "pixels": 3422,
+          "changed": 189,
+          "meanDelta": 0.024449639586986167,
+          "maxDelta": 1.3333333333333333,
+          "meanRGB": [
+            51.51344243132671,
+            51.2177089421391,
+            53.39713617767387
+          ]
+        },
+        "rim": {
+          "pixels": 3422,
+          "changed": 906,
+          "meanDelta": 5.639489577245276,
+          "maxDelta": 60,
+          "meanRGB": [
+            51.51344243132671,
+            51.2177089421391,
+            53.39713617767387
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 179,
+        "attack": {
+          "name": "flurry",
+          "t": 0.21666666666666665,
+          "dur": 0.5464,
+          "hitN": 4,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3421,
+          "changed": 3421,
+          "meanDelta": 51.69638507259086,
+          "maxDelta": 219.33333333333334,
+          "meanRGB": [
+            51.141479099678456,
+            50.9073370359544,
+            53.040339082139724
+          ]
+        },
+        "lamp": {
+          "pixels": 3421,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            51.141479099678456,
+            50.9073370359544,
+            53.040339082139724
+          ]
+        },
+        "flurry": {
+          "pixels": 3421,
+          "changed": 235,
+          "meanDelta": 0.0308876546818669,
+          "maxDelta": 1.3333333333333333,
+          "meanRGB": [
+            51.141479099678456,
+            50.9073370359544,
+            53.040339082139724
+          ]
+        },
+        "rim": {
+          "pixels": 3421,
+          "changed": 901,
+          "meanDelta": 5.732144597096365,
+          "maxDelta": 57.333333333333336,
+          "meanRGB": [
+            51.141479099678456,
+            50.9073370359544,
+            53.040339082139724
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 185,
+        "attack": {
+          "name": "flurry",
+          "t": 0.26666666666666666,
+          "dur": 0.5464,
+          "hitN": 5,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3424,
+          "changed": 3424,
+          "meanDelta": 45.46242211838006,
+          "maxDelta": 160,
+          "meanRGB": [
+            44.151869158878505,
+            45.25934579439252,
+            46.97605140186916
+          ]
+        },
+        "lamp": {
+          "pixels": 3424,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            44.151869158878505,
+            45.25934579439252,
+            46.97605140186916
+          ]
+        },
+        "flurry": {
+          "pixels": 3424,
+          "changed": 648,
+          "meanDelta": 0.10192757009345794,
+          "maxDelta": 2,
+          "meanRGB": [
+            44.151869158878505,
+            45.25934579439252,
+            46.97605140186916
+          ]
+        },
+        "rim": {
+          "pixels": 3424,
+          "changed": 893,
+          "meanDelta": 4.861078660436137,
+          "maxDelta": 62.333333333333336,
+          "meanRGB": [
+            44.151869158878505,
+            45.25934579439252,
+            46.97605140186916
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 186,
+        "attack": {
+          "name": "flurry",
+          "t": 0.26666666666666666,
+          "dur": 0.5464,
+          "hitN": 5,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3423,
+          "changed": 3423,
+          "meanDelta": 45.45155321842439,
+          "maxDelta": 160.66666666666666,
+          "meanRGB": [
+            44.147823546596555,
+            45.241308793456035,
+            46.96552731522057
+          ]
+        },
+        "lamp": {
+          "pixels": 3423,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            44.147823546596555,
+            45.241308793456035,
+            46.96552731522057
+          ]
+        },
+        "flurry": {
+          "pixels": 3423,
+          "changed": 595,
+          "meanDelta": 0.09105073522251436,
+          "maxDelta": 2,
+          "meanRGB": [
+            44.147823546596555,
+            45.241308793456035,
+            46.96552731522057
+          ]
+        },
+        "rim": {
+          "pixels": 3423,
+          "changed": 902,
+          "meanDelta": 4.952088810984517,
+          "maxDelta": 62.333333333333336,
+          "meanRGB": [
+            44.147823546596555,
+            45.241308793456035,
+            46.96552731522057
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 192,
+        "attack": {
+          "name": "flurry",
+          "t": 0.31666666666666665,
+          "dur": 0.5464,
+          "hitN": 6,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 4051,
+          "changed": 4051,
+          "meanDelta": 49.91532954825969,
+          "maxDelta": 213,
+          "meanRGB": [
+            49.29350777585781,
+            49.200691187361144,
+            51.25178968156011
+          ]
+        },
+        "lamp": {
+          "pixels": 4051,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            49.29350777585781,
+            49.200691187361144,
+            51.25178968156011
+          ]
+        },
+        "flurry": {
+          "pixels": 4051,
+          "changed": 589,
+          "meanDelta": 0.10581749362297375,
+          "maxDelta": 4.333333333333333,
+          "meanRGB": [
+            49.29350777585781,
+            49.200691187361144,
+            51.25178968156011
+          ]
+        },
+        "rim": {
+          "pixels": 4051,
+          "changed": 904,
+          "meanDelta": 4.82185468608574,
+          "maxDelta": 60.333333333333336,
+          "meanRGB": [
+            49.29350777585781,
+            49.200691187361144,
+            51.25178968156011
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 193,
+        "attack": {
+          "name": "flurry",
+          "t": 0.31666666666666665,
+          "dur": 0.5464,
+          "hitN": 6,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 4055,
+          "changed": 4055,
+          "meanDelta": 49.92930538429922,
+          "maxDelta": 213.66666666666666,
+          "meanRGB": [
+            49.33514180024661,
+            49.20246609124538,
+            51.25030826140567
+          ]
+        },
+        "lamp": {
+          "pixels": 4055,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            49.33514180024661,
+            49.20246609124538,
+            51.25030826140567
+          ]
+        },
+        "flurry": {
+          "pixels": 4055,
+          "changed": 644,
+          "meanDelta": 0.11944101931771475,
+          "maxDelta": 5,
+          "meanRGB": [
+            49.33514180024661,
+            49.20246609124538,
+            51.25030826140567
+          ]
+        },
+        "rim": {
+          "pixels": 4055,
+          "changed": 904,
+          "meanDelta": 4.869790382244143,
+          "maxDelta": 59.666666666666664,
+          "meanRGB": [
+            49.33514180024661,
+            49.20246609124538,
+            51.25030826140567
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      }
+    ],
+    "smoke": {
+      "before": {
+        "frame": 222,
+        "time": 3700,
+        "seed": 12345,
+        "model": "inkhat",
+        "player": {
+          "x": -4.652602114324156,
+          "z": 0,
+          "hp": 100,
+          "moving": 9.031796036460362e-14,
+          "combo": 0,
+          "holding": false,
+          "holdT": 0,
+          "chargeCue": 2,
+          "dodge": null,
+          "attack": null,
+          "cd": [
+            0,
+            0
+          ]
+        },
+        "smoke": {
+          "on": false,
+          "t": 0
+        },
+        "enemies": [
+          {
+            "x": -0.6137455334111291,
+            "z": 0,
+            "hp": 3144.8,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 63,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 66,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 69,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 72,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          }
+        ],
+        "fx": {
+          "fx:shadow/basic-blade": false,
+          "fx:flurry/charge-glow": false,
+          "fx:shadow/flurry-impacts": false
+        }
+      },
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": false,
+        "relit": false
+      },
+      "lighting": {
+        "allLights": {
+          "pixels": 3688,
+          "changed": 3688,
+          "meanDelta": 49.77024584237166,
+          "maxDelta": 209.66666666666666,
+          "meanRGB": [
+            49.15130151843818,
+            49.1222885032538,
+            51.03714750542299
+          ]
+        },
+        "lamp": {
+          "pixels": 3688,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            49.15130151843818,
+            49.1222885032538,
+            51.03714750542299
+          ]
+        },
+        "flurry": {
+          "pixels": 3688,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            49.15130151843818,
+            49.1222885032538,
+            51.03714750542299
+          ]
+        },
+        "rim": {
+          "pixels": 3688,
+          "changed": 1023,
+          "meanDelta": 5.494125090383225,
+          "maxDelta": 61,
+          "meanRGB": [
+            49.15130151843818,
+            49.1222885032538,
+            51.03714750542299
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      "active": true
+    }
+  },
+  {
+    "model": "baked",
+    "shading": "standard",
+    "directions": [
+      {
+        "direction": 0,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3674,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            65.70549809471966,
+            64.30919978225367,
+            67.00136091453457
+          ]
+        },
+        "lamp": {
+          "pixels": 3674,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            65.70549809471966,
+            64.30919978225367,
+            67.00136091453457
+          ]
+        },
+        "flurry": {
+          "pixels": 3674,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            65.70549809471966,
+            64.30919978225367,
+            67.00136091453457
+          ]
+        },
+        "rim": {
+          "pixels": 3674,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            65.70549809471966,
+            64.30919978225367,
+            67.00136091453457
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "direction": 1,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3942,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.43252156265855,
+            65.91603247082699,
+            68.48630136986301
+          ]
+        },
+        "lamp": {
+          "pixels": 3942,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.43252156265855,
+            65.91603247082699,
+            68.48630136986301
+          ]
+        },
+        "flurry": {
+          "pixels": 3942,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.43252156265855,
+            65.91603247082699,
+            68.48630136986301
+          ]
+        },
+        "rim": {
+          "pixels": 3942,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.43252156265855,
+            65.91603247082699,
+            68.48630136986301
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "direction": 2,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3917,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.0194026040337,
+            67.83150370181261,
+            70.35665049782997
+          ]
+        },
+        "lamp": {
+          "pixels": 3917,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.0194026040337,
+            67.83150370181261,
+            70.35665049782997
+          ]
+        },
+        "flurry": {
+          "pixels": 3917,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.0194026040337,
+            67.83150370181261,
+            70.35665049782997
+          ]
+        },
+        "rim": {
+          "pixels": 3917,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.0194026040337,
+            67.83150370181261,
+            70.35665049782997
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "direction": 3,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3884,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            72.31951596292483,
+            64.86585993820803,
+            67.92919670442842
+          ]
+        },
+        "lamp": {
+          "pixels": 3884,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            72.31951596292483,
+            64.86585993820803,
+            67.92919670442842
+          ]
+        },
+        "flurry": {
+          "pixels": 3884,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            72.31951596292483,
+            64.86585993820803,
+            67.92919670442842
+          ]
+        },
+        "rim": {
+          "pixels": 3884,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            72.31951596292483,
+            64.86585993820803,
+            67.92919670442842
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "direction": 4,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3412,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.36781946072685,
+            64.17057444314185,
+            66.94812426729192
+          ]
+        },
+        "lamp": {
+          "pixels": 3412,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.36781946072685,
+            64.17057444314185,
+            66.94812426729192
+          ]
+        },
+        "flurry": {
+          "pixels": 3412,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.36781946072685,
+            64.17057444314185,
+            66.94812426729192
+          ]
+        },
+        "rim": {
+          "pixels": 3412,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.36781946072685,
+            64.17057444314185,
+            66.94812426729192
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "direction": 5,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3669,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.2041428182066,
+            56.58980648678114,
+            59.406650313436906
+          ]
+        },
+        "lamp": {
+          "pixels": 3669,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.2041428182066,
+            56.58980648678114,
+            59.406650313436906
+          ]
+        },
+        "flurry": {
+          "pixels": 3669,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.2041428182066,
+            56.58980648678114,
+            59.406650313436906
+          ]
+        },
+        "rim": {
+          "pixels": 3669,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.2041428182066,
+            56.58980648678114,
+            59.406650313436906
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "direction": 6,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3878,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            56.426766374419806,
+            55.46957194430119,
+            58.59979370809696
+          ]
+        },
+        "lamp": {
+          "pixels": 3878,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            56.426766374419806,
+            55.46957194430119,
+            58.59979370809696
+          ]
+        },
+        "flurry": {
+          "pixels": 3878,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            56.426766374419806,
+            55.46957194430119,
+            58.59979370809696
+          ]
+        },
+        "rim": {
+          "pixels": 3878,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            56.426766374419806,
+            55.46957194430119,
+            58.59979370809696
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "direction": 7,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3531,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            61.83857264231096,
+            61.092608326253185,
+            64.06825261965449
+          ]
+        },
+        "lamp": {
+          "pixels": 3531,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            61.83857264231096,
+            61.092608326253185,
+            64.06825261965449
+          ]
+        },
+        "flurry": {
+          "pixels": 3531,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            61.83857264231096,
+            61.092608326253185,
+            64.06825261965449
+          ]
+        },
+        "rim": {
+          "pixels": 3531,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            61.83857264231096,
+            61.092608326253185,
+            64.06825261965449
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      }
+    ],
+    "ghostfire": {
+      "look": "幽冥鬼火",
+      "allLights": {
+        "pixels": 3672,
+        "changed": 0,
+        "meanDelta": 0,
+        "maxDelta": 0,
+        "meanRGB": [
+          22.36165577342048,
+          25.60648148148148,
+          27.795751633986928
+        ]
+      },
+      "lamp": {
+        "pixels": 3672,
+        "changed": 0,
+        "meanDelta": 0,
+        "maxDelta": 0,
+        "meanRGB": [
+          22.36165577342048,
+          25.60648148148148,
+          27.795751633986928
+        ]
+      },
+      "flurry": {
+        "pixels": 3672,
+        "changed": 0,
+        "meanDelta": 0,
+        "maxDelta": 0,
+        "meanRGB": [
+          22.36165577342048,
+          25.60648148148148,
+          27.795751633986928
+        ]
+      },
+      "rim": {
+        "pixels": 3672,
+        "changed": 0,
+        "meanDelta": 0,
+        "maxDelta": 0,
+        "meanRGB": [
+          22.36165577342048,
+          25.60648148148148,
+          27.795751633986928
+        ]
+      },
+      "flurryVisible": false,
+      "flurryIntensity": 0.4,
+      "materials": [
+        "MeshBasicMaterial"
+      ]
+    },
+    "flurry": [
+      {
+        "frame": 156,
+        "attack": {
+          "name": "flurry",
+          "t": 0.05,
+          "dur": 0.5464,
+          "hitN": 1,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3438,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.90663176265271,
+            56.53403141361257,
+            59.29842931937173
+          ]
+        },
+        "lamp": {
+          "pixels": 3438,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.90663176265271,
+            56.53403141361257,
+            59.29842931937173
+          ]
+        },
+        "flurry": {
+          "pixels": 3438,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.90663176265271,
+            56.53403141361257,
+            59.29842931937173
+          ]
+        },
+        "rim": {
+          "pixels": 3438,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.90663176265271,
+            56.53403141361257,
+            59.29842931937173
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "frame": 157,
+        "attack": {
+          "name": "flurry",
+          "t": 0.05,
+          "dur": 0.5464,
+          "hitN": 1,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3442,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.409645554909936,
+            57.0979081929111,
+            59.862579895409645
+          ]
+        },
+        "lamp": {
+          "pixels": 3442,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.409645554909936,
+            57.0979081929111,
+            59.862579895409645
+          ]
+        },
+        "flurry": {
+          "pixels": 3442,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.409645554909936,
+            57.0979081929111,
+            59.862579895409645
+          ]
+        },
+        "rim": {
+          "pixels": 3442,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.409645554909936,
+            57.0979081929111,
+            59.862579895409645
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "frame": 163,
+        "attack": {
+          "name": "flurry",
+          "t": 0.09999999999999999,
+          "dur": 0.5464,
+          "hitN": 2,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3912,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.64775051124744,
+            64.25357873210633,
+            66.68174846625767
+          ]
+        },
+        "lamp": {
+          "pixels": 3912,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.64775051124744,
+            64.25357873210633,
+            66.68174846625767
+          ]
+        },
+        "flurry": {
+          "pixels": 3912,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.64775051124744,
+            64.25357873210633,
+            66.68174846625767
+          ]
+        },
+        "rim": {
+          "pixels": 3912,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.64775051124744,
+            64.25357873210633,
+            66.68174846625767
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "frame": 164,
+        "attack": {
+          "name": "flurry",
+          "t": 0.09999999999999999,
+          "dur": 0.5464,
+          "hitN": 2,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3863,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.38648718612477,
+            63.96272327206834,
+            66.35697644317888
+          ]
+        },
+        "lamp": {
+          "pixels": 3863,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.38648718612477,
+            63.96272327206834,
+            66.35697644317888
+          ]
+        },
+        "flurry": {
+          "pixels": 3863,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.38648718612477,
+            63.96272327206834,
+            66.35697644317888
+          ]
+        },
+        "rim": {
+          "pixels": 3863,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.38648718612477,
+            63.96272327206834,
+            66.35697644317888
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "frame": 171,
+        "attack": {
+          "name": "flurry",
+          "t": 0.16666666666666666,
+          "dur": 0.5464,
+          "hitN": 3,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3755,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.67003994673768,
+            57.82423435419441,
+            60.863914780292944
+          ]
+        },
+        "lamp": {
+          "pixels": 3755,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.67003994673768,
+            57.82423435419441,
+            60.863914780292944
+          ]
+        },
+        "flurry": {
+          "pixels": 3755,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.67003994673768,
+            57.82423435419441,
+            60.863914780292944
+          ]
+        },
+        "rim": {
+          "pixels": 3755,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.67003994673768,
+            57.82423435419441,
+            60.863914780292944
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "frame": 172,
+        "attack": {
+          "name": "flurry",
+          "t": 0.16666666666666666,
+          "dur": 0.5464,
+          "hitN": 3,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3745,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.86141522029372,
+            57.89105473965287,
+            60.9260347129506
+          ]
+        },
+        "lamp": {
+          "pixels": 3745,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.86141522029372,
+            57.89105473965287,
+            60.9260347129506
+          ]
+        },
+        "flurry": {
+          "pixels": 3745,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.86141522029372,
+            57.89105473965287,
+            60.9260347129506
+          ]
+        },
+        "rim": {
+          "pixels": 3745,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.86141522029372,
+            57.89105473965287,
+            60.9260347129506
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "frame": 178,
+        "attack": {
+          "name": "flurry",
+          "t": 0.21666666666666665,
+          "dur": 0.5464,
+          "hitN": 4,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3438,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.02763234438627,
+            56.11576497963932,
+            58.92931937172775
+          ]
+        },
+        "lamp": {
+          "pixels": 3438,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.02763234438627,
+            56.11576497963932,
+            58.92931937172775
+          ]
+        },
+        "flurry": {
+          "pixels": 3438,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.02763234438627,
+            56.11576497963932,
+            58.92931937172775
+          ]
+        },
+        "rim": {
+          "pixels": 3438,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.02763234438627,
+            56.11576497963932,
+            58.92931937172775
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "frame": 179,
+        "attack": {
+          "name": "flurry",
+          "t": 0.21666666666666665,
+          "dur": 0.5464,
+          "hitN": 4,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3437,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.19813791096887,
+            56.312481815536806,
+            59.1318009892348
+          ]
+        },
+        "lamp": {
+          "pixels": 3437,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.19813791096887,
+            56.312481815536806,
+            59.1318009892348
+          ]
+        },
+        "flurry": {
+          "pixels": 3437,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.19813791096887,
+            56.312481815536806,
+            59.1318009892348
+          ]
+        },
+        "rim": {
+          "pixels": 3437,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            58.19813791096887,
+            56.312481815536806,
+            59.1318009892348
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "frame": 185,
+        "attack": {
+          "name": "flurry",
+          "t": 0.26666666666666666,
+          "dur": 0.5464,
+          "hitN": 5,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3520,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.91306818181818,
+            64.56392045454545,
+            66.909375
+          ]
+        },
+        "lamp": {
+          "pixels": 3520,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.91306818181818,
+            64.56392045454545,
+            66.909375
+          ]
+        },
+        "flurry": {
+          "pixels": 3520,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.91306818181818,
+            64.56392045454545,
+            66.909375
+          ]
+        },
+        "rim": {
+          "pixels": 3520,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.91306818181818,
+            64.56392045454545,
+            66.909375
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "frame": 186,
+        "attack": {
+          "name": "flurry",
+          "t": 0.26666666666666666,
+          "dur": 0.5464,
+          "hitN": 5,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3518,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.80017055144968,
+            64.44513928368391,
+            66.82120523024446
+          ]
+        },
+        "lamp": {
+          "pixels": 3518,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.80017055144968,
+            64.44513928368391,
+            66.82120523024446
+          ]
+        },
+        "flurry": {
+          "pixels": 3518,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.80017055144968,
+            64.44513928368391,
+            66.82120523024446
+          ]
+        },
+        "rim": {
+          "pixels": 3518,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.80017055144968,
+            64.44513928368391,
+            66.82120523024446
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "frame": 192,
+        "attack": {
+          "name": "flurry",
+          "t": 0.31666666666666665,
+          "dur": 0.5464,
+          "hitN": 6,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 4041,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.00816629547142,
+            55.834199455580304,
+            58.825290769611485
+          ]
+        },
+        "lamp": {
+          "pixels": 4041,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.00816629547142,
+            55.834199455580304,
+            58.825290769611485
+          ]
+        },
+        "flurry": {
+          "pixels": 4041,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.00816629547142,
+            55.834199455580304,
+            58.825290769611485
+          ]
+        },
+        "rim": {
+          "pixels": 4041,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.00816629547142,
+            55.834199455580304,
+            58.825290769611485
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      {
+        "frame": 193,
+        "attack": {
+          "name": "flurry",
+          "t": 0.31666666666666665,
+          "dur": 0.5464,
+          "hitN": 6,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 4045,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.098393077873915,
+            55.90259579728059,
+            58.886526576019776
+          ]
+        },
+        "lamp": {
+          "pixels": 4045,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.098393077873915,
+            55.90259579728059,
+            58.886526576019776
+          ]
+        },
+        "flurry": {
+          "pixels": 4045,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.098393077873915,
+            55.90259579728059,
+            58.886526576019776
+          ]
+        },
+        "rim": {
+          "pixels": 4045,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            57.098393077873915,
+            55.90259579728059,
+            58.886526576019776
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      }
+    ],
+    "smoke": {
+      "before": {
+        "frame": 222,
+        "time": 3700,
+        "seed": 12345,
+        "model": "baked",
+        "player": {
+          "x": -4.652602114324156,
+          "z": 0,
+          "hp": 100,
+          "moving": 9.031796036460362e-14,
+          "combo": 0,
+          "holding": false,
+          "holdT": 0,
+          "chargeCue": 2,
+          "dodge": null,
+          "attack": null,
+          "cd": [
+            0,
+            0
+          ]
+        },
+        "smoke": {
+          "on": false,
+          "t": 0
+        },
+        "enemies": [
+          {
+            "x": -0.6137455334111291,
+            "z": 0,
+            "hp": 3144.8,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 63,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 66,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 69,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 72,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          }
+        ],
+        "fx": {
+          "fx:shadow/basic-blade": false,
+          "fx:flurry/charge-glow": false,
+          "fx:shadow/flurry-impacts": false
+        }
+      },
+      "shading": {
+        "key": "scene",
+        "ramp": "off",
+        "rim": 0,
+        "active": false,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": true,
+        "relit": false
+      },
+      "lighting": {
+        "allLights": {
+          "pixels": 3686,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.89853499728703,
+            63.55480195333695,
+            66.30927835051547
+          ]
+        },
+        "lamp": {
+          "pixels": 3686,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.89853499728703,
+            63.55480195333695,
+            66.30927835051547
+          ]
+        },
+        "flurry": {
+          "pixels": 3686,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.89853499728703,
+            63.55480195333695,
+            66.30927835051547
+          ]
+        },
+        "rim": {
+          "pixels": 3686,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.89853499728703,
+            63.55480195333695,
+            66.30927835051547
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshBasicMaterial"
+        ]
+      },
+      "active": true
+    }
+  },
+  {
+    "model": "baked",
+    "shading": "toon",
+    "directions": [
+      {
+        "direction": 0,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3674,
+          "changed": 3670,
+          "meanDelta": 70.31818181818181,
+          "maxDelta": 251.66666666666666,
+          "meanRGB": [
+            71.17773543821448,
+            69.61758301578661,
+            70.15922700054436
+          ]
+        },
+        "lamp": {
+          "pixels": 3674,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            71.17773543821448,
+            69.61758301578661,
+            70.15922700054436
+          ]
+        },
+        "flurry": {
+          "pixels": 3674,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            71.17773543821448,
+            69.61758301578661,
+            70.15922700054436
+          ]
+        },
+        "rim": {
+          "pixels": 3674,
+          "changed": 1024,
+          "meanDelta": 5.534930139720559,
+          "maxDelta": 68.66666666666667,
+          "meanRGB": [
+            71.17773543821448,
+            69.61758301578661,
+            70.15922700054436
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 1,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3942,
+          "changed": 3941,
+          "meanDelta": 70.05657026889904,
+          "maxDelta": 251.33333333333334,
+          "meanRGB": [
+            71.12760020294267,
+            69.25875190258752,
+            69.78335870116692
+          ]
+        },
+        "lamp": {
+          "pixels": 3942,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            71.12760020294267,
+            69.25875190258752,
+            69.78335870116692
+          ]
+        },
+        "flurry": {
+          "pixels": 3942,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            71.12760020294267,
+            69.25875190258752,
+            69.78335870116692
+          ]
+        },
+        "rim": {
+          "pixels": 3942,
+          "changed": 617,
+          "meanDelta": 3.4874006426517843,
+          "maxDelta": 65.33333333333333,
+          "meanRGB": [
+            71.12760020294267,
+            69.25875190258752,
+            69.78335870116692
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 2,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3917,
+          "changed": 3917,
+          "meanDelta": 73.22100246787508,
+          "maxDelta": 220.33333333333334,
+          "meanRGB": [
+            74.79678325248915,
+            72.23308654582588,
+            72.63313760531018
+          ]
+        },
+        "lamp": {
+          "pixels": 3917,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            74.79678325248915,
+            72.23308654582588,
+            72.63313760531018
+          ]
+        },
+        "flurry": {
+          "pixels": 3917,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            74.79678325248915,
+            72.23308654582588,
+            72.63313760531018
+          ]
+        },
+        "rim": {
+          "pixels": 3917,
+          "changed": 586,
+          "meanDelta": 3.6773891583695004,
+          "maxDelta": 67,
+          "meanRGB": [
+            74.79678325248915,
+            72.23308654582588,
+            72.63313760531018
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 3,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3884,
+          "changed": 3882,
+          "meanDelta": 76.40370751802266,
+          "maxDelta": 214.66666666666666,
+          "meanRGB": [
+            80.86714727085479,
+            73.75617919670442,
+            74.58779608650876
+          ]
+        },
+        "lamp": {
+          "pixels": 3884,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            80.86714727085479,
+            73.75617919670442,
+            74.58779608650876
+          ]
+        },
+        "flurry": {
+          "pixels": 3884,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            80.86714727085479,
+            73.75617919670442,
+            74.58779608650876
+          ]
+        },
+        "rim": {
+          "pixels": 3884,
+          "changed": 786,
+          "meanDelta": 3.24124613800206,
+          "maxDelta": 69,
+          "meanRGB": [
+            80.86714727085479,
+            73.75617919670442,
+            74.58779608650876
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 4,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3412,
+          "changed": 3411,
+          "meanDelta": 74.91285658460336,
+          "maxDelta": 254.66666666666666,
+          "meanRGB": [
+            77.2672919109027,
+            73.51611957796014,
+            73.95515826494724
+          ]
+        },
+        "lamp": {
+          "pixels": 3412,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            77.2672919109027,
+            73.51611957796014,
+            73.95515826494724
+          ]
+        },
+        "flurry": {
+          "pixels": 3412,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            77.2672919109027,
+            73.51611957796014,
+            73.95515826494724
+          ]
+        },
+        "rim": {
+          "pixels": 3412,
+          "changed": 1059,
+          "meanDelta": 6.829816334505666,
+          "maxDelta": 67,
+          "meanRGB": [
+            77.2672919109027,
+            73.51611957796014,
+            73.95515826494724
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 5,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3669,
+          "changed": 3667,
+          "meanDelta": 63.2094121922413,
+          "maxDelta": 253,
+          "meanRGB": [
+            63.54156445898065,
+            62.60915780866721,
+            63.47751430907604
+          ]
+        },
+        "lamp": {
+          "pixels": 3669,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            63.54156445898065,
+            62.60915780866721,
+            63.47751430907604
+          ]
+        },
+        "flurry": {
+          "pixels": 3669,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            63.54156445898065,
+            62.60915780866721,
+            63.47751430907604
+          ]
+        },
+        "rim": {
+          "pixels": 3669,
+          "changed": 811,
+          "meanDelta": 4.816752975379304,
+          "maxDelta": 70.33333333333333,
+          "meanRGB": [
+            63.54156445898065,
+            62.60915780866721,
+            63.47751430907604
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 6,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3878,
+          "changed": 3870,
+          "meanDelta": 60.84639848719271,
+          "maxDelta": 253.66666666666666,
+          "meanRGB": [
+            61.20010314595152,
+            60.05286230015472,
+            61.286230015471894
+          ]
+        },
+        "lamp": {
+          "pixels": 3878,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            61.20010314595152,
+            60.05286230015472,
+            61.286230015471894
+          ]
+        },
+        "flurry": {
+          "pixels": 3878,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            61.20010314595152,
+            60.05286230015472,
+            61.286230015471894
+          ]
+        },
+        "rim": {
+          "pixels": 3878,
+          "changed": 813,
+          "meanDelta": 4.18824136152656,
+          "maxDelta": 68.33333333333333,
+          "meanRGB": [
+            61.20010314595152,
+            60.05286230015472,
+            61.286230015471894
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "direction": 7,
+        "key": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "allLights": {
+          "pixels": 3531,
+          "changed": 3529,
+          "meanDelta": 67.08326253186067,
+          "maxDelta": 253.66666666666666,
+          "meanRGB": [
+            67.40894930614557,
+            66.48654772019258,
+            67.35429056924384
+          ]
+        },
+        "lamp": {
+          "pixels": 3531,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.40894930614557,
+            66.48654772019258,
+            67.35429056924384
+          ]
+        },
+        "flurry": {
+          "pixels": 3531,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            67.40894930614557,
+            66.48654772019258,
+            67.35429056924384
+          ]
+        },
+        "rim": {
+          "pixels": 3531,
+          "changed": 910,
+          "meanDelta": 5.40016992353441,
+          "maxDelta": 68.66666666666667,
+          "meanRGB": [
+            67.40894930614557,
+            66.48654772019258,
+            67.35429056924384
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.4,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      }
+    ],
+    "ghostfire": {
+      "look": "幽冥鬼火",
+      "allLights": {
+        "pixels": 3672,
+        "changed": 3655,
+        "meanDelta": 15.845497458242557,
+        "maxDelta": 60,
+        "meanRGB": [
+          14.338507625272332,
+          26.1010348583878,
+          26.733660130718953
+        ]
+      },
+      "lamp": {
+        "pixels": 3672,
+        "changed": 229,
+        "meanDelta": 0.08306100217864924,
+        "maxDelta": 7.333333333333333,
+        "meanRGB": [
+          14.338507625272332,
+          26.1010348583878,
+          26.733660130718953
+        ]
+      },
+      "flurry": {
+        "pixels": 3672,
+        "changed": 0,
+        "meanDelta": 0,
+        "maxDelta": 0,
+        "meanRGB": [
+          14.338507625272332,
+          26.1010348583878,
+          26.733660130718953
+        ]
+      },
+      "rim": {
+        "pixels": 3672,
+        "changed": 967,
+        "meanDelta": 1.62699709513435,
+        "maxDelta": 19,
+        "meanRGB": [
+          14.338507625272332,
+          26.1010348583878,
+          26.733660130718953
+        ]
+      },
+      "flurryVisible": false,
+      "flurryIntensity": 0.4,
+      "materials": [
+        "MeshStandardMaterial"
+      ]
+    },
+    "flurry": [
+      {
+        "frame": 156,
+        "attack": {
+          "name": "flurry",
+          "t": 0.05,
+          "dur": 0.5464,
+          "hitN": 1,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3438,
+          "changed": 3434,
+          "meanDelta": 63.73715338375024,
+          "maxDelta": 254.66666666666666,
+          "meanRGB": [
+            64.39179755671903,
+            63.00029086678301,
+            63.81937172774869
+          ]
+        },
+        "lamp": {
+          "pixels": 3438,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.39179755671903,
+            63.00029086678301,
+            63.81937172774869
+          ]
+        },
+        "flurry": {
+          "pixels": 3438,
+          "changed": 222,
+          "meanDelta": 0.025111498933488463,
+          "maxDelta": 1,
+          "meanRGB": [
+            64.39179755671903,
+            63.00029086678301,
+            63.81937172774869
+          ]
+        },
+        "rim": {
+          "pixels": 3438,
+          "changed": 870,
+          "meanDelta": 5.115958890828001,
+          "maxDelta": 67.33333333333333,
+          "meanRGB": [
+            64.39179755671903,
+            63.00029086678301,
+            63.81937172774869
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 157,
+        "attack": {
+          "name": "flurry",
+          "t": 0.05,
+          "dur": 0.5464,
+          "hitN": 1,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3442,
+          "changed": 3436,
+          "meanDelta": 64.24026728646136,
+          "maxDelta": 253.33333333333334,
+          "meanRGB": [
+            64.85909355026148,
+            63.53195816385822,
+            64.32975014526438
+          ]
+        },
+        "lamp": {
+          "pixels": 3442,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.85909355026148,
+            63.53195816385822,
+            64.32975014526438
+          ]
+        },
+        "flurry": {
+          "pixels": 3442,
+          "changed": 278,
+          "meanDelta": 0.033410807669959325,
+          "maxDelta": 1,
+          "meanRGB": [
+            64.85909355026148,
+            63.53195816385822,
+            64.32975014526438
+          ]
+        },
+        "rim": {
+          "pixels": 3442,
+          "changed": 858,
+          "meanDelta": 5.010459035444509,
+          "maxDelta": 67,
+          "meanRGB": [
+            64.85909355026148,
+            63.53195816385822,
+            64.32975014526438
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 163,
+        "attack": {
+          "name": "flurry",
+          "t": 0.09999999999999999,
+          "dur": 0.5464,
+          "hitN": 2,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3912,
+          "changed": 3907,
+          "meanDelta": 68.55828220858896,
+          "maxDelta": 255,
+          "meanRGB": [
+            68.8941717791411,
+            68.16385480572598,
+            68.6168200408998
+          ]
+        },
+        "lamp": {
+          "pixels": 3912,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.8941717791411,
+            68.16385480572598,
+            68.6168200408998
+          ]
+        },
+        "flurry": {
+          "pixels": 3912,
+          "changed": 637,
+          "meanDelta": 0.2251192910702113,
+          "maxDelta": 5,
+          "meanRGB": [
+            68.8941717791411,
+            68.16385480572598,
+            68.6168200408998
+          ]
+        },
+        "rim": {
+          "pixels": 3912,
+          "changed": 1176,
+          "meanDelta": 5.8594069529652355,
+          "maxDelta": 70.66666666666667,
+          "meanRGB": [
+            68.8941717791411,
+            68.16385480572598,
+            68.6168200408998
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 164,
+        "attack": {
+          "name": "flurry",
+          "t": 0.09999999999999999,
+          "dur": 0.5464,
+          "hitN": 2,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3863,
+          "changed": 3859,
+          "meanDelta": 68.17671930278712,
+          "maxDelta": 255,
+          "meanRGB": [
+            68.54620761066529,
+            67.76883251359047,
+            68.21511778410562
+          ]
+        },
+        "lamp": {
+          "pixels": 3863,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.54620761066529,
+            67.76883251359047,
+            68.21511778410562
+          ]
+        },
+        "flurry": {
+          "pixels": 3863,
+          "changed": 634,
+          "meanDelta": 0.22452325481059626,
+          "maxDelta": 5,
+          "meanRGB": [
+            68.54620761066529,
+            67.76883251359047,
+            68.21511778410562
+          ]
+        },
+        "rim": {
+          "pixels": 3863,
+          "changed": 1147,
+          "meanDelta": 5.822417809992234,
+          "maxDelta": 70,
+          "meanRGB": [
+            68.54620761066529,
+            67.76883251359047,
+            68.21511778410562
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 171,
+        "attack": {
+          "name": "flurry",
+          "t": 0.16666666666666666,
+          "dur": 0.5464,
+          "hitN": 3,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3755,
+          "changed": 3753,
+          "meanDelta": 62.43968042609853,
+          "maxDelta": 255,
+          "meanRGB": [
+            62.73501997336884,
+            61.744340878828226,
+            62.83968042609853
+          ]
+        },
+        "lamp": {
+          "pixels": 3755,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            62.73501997336884,
+            61.744340878828226,
+            62.83968042609853
+          ]
+        },
+        "flurry": {
+          "pixels": 3755,
+          "changed": 421,
+          "meanDelta": 0.07820683533067022,
+          "maxDelta": 2.3333333333333335,
+          "meanRGB": [
+            62.73501997336884,
+            61.744340878828226,
+            62.83968042609853
+          ]
+        },
+        "rim": {
+          "pixels": 3755,
+          "changed": 912,
+          "meanDelta": 5.266844207723036,
+          "maxDelta": 68,
+          "meanRGB": [
+            62.73501997336884,
+            61.744340878828226,
+            62.83968042609853
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 172,
+        "attack": {
+          "name": "flurry",
+          "t": 0.16666666666666666,
+          "dur": 0.5464,
+          "hitN": 3,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3745,
+          "changed": 3745,
+          "meanDelta": 62.49924343569204,
+          "maxDelta": 255,
+          "meanRGB": [
+            62.812283044058745,
+            61.8128170894526,
+            62.87263017356475
+          ]
+        },
+        "lamp": {
+          "pixels": 3745,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            62.812283044058745,
+            61.8128170894526,
+            62.87263017356475
+          ]
+        },
+        "flurry": {
+          "pixels": 3745,
+          "changed": 405,
+          "meanDelta": 0.07102803738317758,
+          "maxDelta": 2.3333333333333335,
+          "meanRGB": [
+            62.812283044058745,
+            61.8128170894526,
+            62.87263017356475
+          ]
+        },
+        "rim": {
+          "pixels": 3745,
+          "changed": 910,
+          "meanDelta": 5.2508233199821985,
+          "maxDelta": 69.33333333333333,
+          "meanRGB": [
+            62.812283044058745,
+            61.8128170894526,
+            62.87263017356475
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 178,
+        "attack": {
+          "name": "flurry",
+          "t": 0.21666666666666665,
+          "dur": 0.5464,
+          "hitN": 4,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3438,
+          "changed": 3433,
+          "meanDelta": 63.85059142912546,
+          "maxDelta": 255,
+          "meanRGB": [
+            64.73211169284468,
+            62.99301919720768,
+            63.82664339732403
+          ]
+        },
+        "lamp": {
+          "pixels": 3438,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.73211169284468,
+            62.99301919720768,
+            63.82664339732403
+          ]
+        },
+        "flurry": {
+          "pixels": 3438,
+          "changed": 260,
+          "meanDelta": 0.041981772348264494,
+          "maxDelta": 2,
+          "meanRGB": [
+            64.73211169284468,
+            62.99301919720768,
+            63.82664339732403
+          ]
+        },
+        "rim": {
+          "pixels": 3438,
+          "changed": 894,
+          "meanDelta": 5.467810742679853,
+          "maxDelta": 67.33333333333333,
+          "meanRGB": [
+            64.73211169284468,
+            62.99301919720768,
+            63.82664339732403
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 179,
+        "attack": {
+          "name": "flurry",
+          "t": 0.21666666666666665,
+          "dur": 0.5464,
+          "hitN": 4,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3437,
+          "changed": 3433,
+          "meanDelta": 63.92716516341771,
+          "maxDelta": 252.33333333333334,
+          "meanRGB": [
+            64.76287459994181,
+            63.09455920861216,
+            63.92406168169916
+          ]
+        },
+        "lamp": {
+          "pixels": 3437,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            64.76287459994181,
+            63.09455920861216,
+            63.92406168169916
+          ]
+        },
+        "flurry": {
+          "pixels": 3437,
+          "changed": 284,
+          "meanDelta": 0.04839491804868587,
+          "maxDelta": 2,
+          "meanRGB": [
+            64.76287459994181,
+            63.09455920861216,
+            63.92406168169916
+          ]
+        },
+        "rim": {
+          "pixels": 3437,
+          "changed": 882,
+          "meanDelta": 5.553486567743187,
+          "maxDelta": 66.66666666666667,
+          "meanRGB": [
+            64.76287459994181,
+            63.09455920861216,
+            63.92406168169916
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 185,
+        "attack": {
+          "name": "flurry",
+          "t": 0.26666666666666666,
+          "dur": 0.5464,
+          "hitN": 5,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3520,
+          "changed": 3515,
+          "meanDelta": 68.08361742424242,
+          "maxDelta": 255,
+          "meanRGB": [
+            68.42926136363636,
+            67.69630681818182,
+            68.12528409090909
+          ]
+        },
+        "lamp": {
+          "pixels": 3520,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.42926136363636,
+            67.69630681818182,
+            68.12528409090909
+          ]
+        },
+        "flurry": {
+          "pixels": 3520,
+          "changed": 958,
+          "meanDelta": 0.25037878787878787,
+          "maxDelta": 2.6666666666666665,
+          "meanRGB": [
+            68.42926136363636,
+            67.69630681818182,
+            68.12528409090909
+          ]
+        },
+        "rim": {
+          "pixels": 3520,
+          "changed": 823,
+          "meanDelta": 4.695454545454545,
+          "maxDelta": 70.66666666666667,
+          "meanRGB": [
+            68.42926136363636,
+            67.69630681818182,
+            68.12528409090909
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 186,
+        "attack": {
+          "name": "flurry",
+          "t": 0.26666666666666666,
+          "dur": 0.5464,
+          "hitN": 5,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 3518,
+          "changed": 3516,
+          "meanDelta": 68.05410270987304,
+          "maxDelta": 255,
+          "meanRGB": [
+            68.38573052870949,
+            67.65946560545764,
+            68.11711199545196
+          ]
+        },
+        "lamp": {
+          "pixels": 3518,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            68.38573052870949,
+            67.65946560545764,
+            68.11711199545196
+          ]
+        },
+        "flurry": {
+          "pixels": 3518,
+          "changed": 861,
+          "meanDelta": 0.2127155580822437,
+          "maxDelta": 2.6666666666666665,
+          "meanRGB": [
+            68.38573052870949,
+            67.65946560545764,
+            68.11711199545196
+          ]
+        },
+        "rim": {
+          "pixels": 3518,
+          "changed": 835,
+          "meanDelta": 4.893121091529278,
+          "maxDelta": 69,
+          "meanRGB": [
+            68.38573052870949,
+            67.65946560545764,
+            68.11711199545196
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.18,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 192,
+        "attack": {
+          "name": "flurry",
+          "t": 0.31666666666666665,
+          "dur": 0.5464,
+          "hitN": 6,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 4041,
+          "changed": 4040,
+          "meanDelta": 61.305369957931205,
+          "maxDelta": 255,
+          "meanRGB": [
+            61.64488987874289,
+            60.56743380351398,
+            61.70378619153675
+          ]
+        },
+        "lamp": {
+          "pixels": 4041,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            61.64488987874289,
+            60.56743380351398,
+            61.70378619153675
+          ]
+        },
+        "flurry": {
+          "pixels": 4041,
+          "changed": 647,
+          "meanDelta": 0.1928565536583354,
+          "maxDelta": 4.333333333333333,
+          "meanRGB": [
+            61.64488987874289,
+            60.56743380351398,
+            61.70378619153675
+          ]
+        },
+        "rim": {
+          "pixels": 4041,
+          "changed": 892,
+          "meanDelta": 4.843520580714345,
+          "maxDelta": 66.33333333333333,
+          "meanRGB": [
+            61.64488987874289,
+            60.56743380351398,
+            61.70378619153675
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      {
+        "frame": 193,
+        "attack": {
+          "name": "flurry",
+          "t": 0.31666666666666665,
+          "dur": 0.5464,
+          "hitN": 6,
+          "hits": 6,
+          "tier": 2
+        },
+        "allLights": {
+          "pixels": 4045,
+          "changed": 4044,
+          "meanDelta": 61.5516275236918,
+          "maxDelta": 255,
+          "meanRGB": [
+            61.92262051915946,
+            60.799258343634115,
+            61.93300370828183
+          ]
+        },
+        "lamp": {
+          "pixels": 4045,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            61.92262051915946,
+            60.799258343634115,
+            61.93300370828183
+          ]
+        },
+        "flurry": {
+          "pixels": 4045,
+          "changed": 690,
+          "meanDelta": 0.2172229089410795,
+          "maxDelta": 5,
+          "meanRGB": [
+            61.92262051915946,
+            60.799258343634115,
+            61.93300370828183
+          ]
+        },
+        "rim": {
+          "pixels": 4045,
+          "changed": 901,
+          "meanDelta": 4.990111248454882,
+          "maxDelta": 66.33333333333333,
+          "meanRGB": [
+            61.92262051915946,
+            60.799258343634115,
+            61.93300370828183
+          ]
+        },
+        "flurryVisible": true,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      }
+    ],
+    "smoke": {
+      "before": {
+        "frame": 222,
+        "time": 3700,
+        "seed": 12345,
+        "model": "baked",
+        "player": {
+          "x": -4.652602114324156,
+          "z": 0,
+          "hp": 100,
+          "moving": 9.031796036460362e-14,
+          "combo": 0,
+          "holding": false,
+          "holdT": 0,
+          "chargeCue": 2,
+          "dodge": null,
+          "attack": null,
+          "cd": [
+            0,
+            0
+          ]
+        },
+        "smoke": {
+          "on": false,
+          "t": 0
+        },
+        "enemies": [
+          {
+            "x": -0.6137455334111291,
+            "z": 0,
+            "hp": 3144.8,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 63,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 66,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 69,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          },
+          {
+            "x": 72,
+            "z": 0,
+            "hp": 3200,
+            "dead": 0,
+            "blind": 0
+          }
+        ],
+        "fx": {
+          "fx:shadow/basic-blade": false,
+          "fx:flurry/charge-glow": false,
+          "fx:shadow/flurry-impacts": false
+        }
+      },
+      "shading": {
+        "key": "camera",
+        "ramp": "3",
+        "rim": 0.22,
+        "active": true,
+        "keyDirectionView": [
+          -0.2795252103711001,
+          0.449236945239268,
+          0.8485586743408395
+        ],
+        "sourceBaked": true,
+        "relit": true
+      },
+      "lighting": {
+        "allLights": {
+          "pixels": 3686,
+          "changed": 3685,
+          "meanDelta": 69.32980647495026,
+          "maxDelta": 252.66666666666666,
+          "meanRGB": [
+            70.12750949538795,
+            68.6101465002713,
+            69.25176342919154
+          ]
+        },
+        "lamp": {
+          "pixels": 3686,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.12750949538795,
+            68.6101465002713,
+            69.25176342919154
+          ]
+        },
+        "flurry": {
+          "pixels": 3686,
+          "changed": 0,
+          "meanDelta": 0,
+          "maxDelta": 0,
+          "meanRGB": [
+            70.12750949538795,
+            68.6101465002713,
+            69.25176342919154
+          ]
+        },
+        "rim": {
+          "pixels": 3686,
+          "changed": 1014,
+          "meanDelta": 5.6664858021342015,
+          "maxDelta": 68.66666666666667,
+          "meanRGB": [
+            70.12750949538795,
+            68.6101465002713,
+            69.25176342919154
+          ]
+        },
+        "flurryVisible": false,
+        "flurryIntensity": 0.63,
+        "materials": [
+          "MeshStandardMaterial"
+        ]
+      },
+      "active": true
+    }
+  }
+]

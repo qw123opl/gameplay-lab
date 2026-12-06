@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "runId": "2026-11-30T16-00-48-088Z",
+  "status": "passed",
+  "shading": "standard",
+  "cases": [
+    {
+      "model": "original",
+      "quality": "low",
+      "pass": true,
+      "status": "passed",
+      "exitCode": 0,
+      "captures": 28,
+      "changedPixels": 0,
+      "score": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "report": "original-low/report.md",
+      "json": "original-low/report.json"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "base": "8e8f875afd7cb674196832be3e22c5b74bfce71e",
+  "allUnchanged": true,
+  "sha256": {
+    "game/styles/blender/assets/assassin.glb": "cab346dcea95383b7c111cb314379d33c65445a5bde240cd019f9a45129aac5c",
+    "game/styles/blender/assets/assassin_v2.glb": "a5d225f6835899f8a8109908c30fa78e4128a86099a59bda6549e933675bb990",
+    "game/styles/blender/fx.js": "f9e683c3ae9497fb48a2d4c38764c14f9da7cbcecca74243b3b853a5ef64fef5",
+    "game/styles/blender/testkit.js": "e577f87c761417fc0c0469c5d845fc7846100130365185083bf6c47d69b04365",
+    "game/styles/shared/game.js": "3a09e236dc8117e21af21481b5ab8c6023e44504a7d6cb5b13976ba015f7bdab",
+    "game/index.html": "91ce393fe07bfdd82a6c6f5cde4fa149d8baf0ac310060e78fd71bd1b648c2d4",
+    "game/styles/blender/assets/fx/scratch_01.png": "426b39e561d7eb5c0bc704a0691a5942b1f14fae16b9760c6dd5271fa73c7e11",
+    "game/styles/blender/assets/fx/smoke_puffs.webp": "aab0c1a78a18b6377b0ea1f3b6c869af38f68eac98b26511c8e8ab8fbeec7551",
+    "game/styles/blender/assets/fx/dry_brush.png": "9532173197041139373e3302ecb77118cec8d6c39aa835fd961b10e68821396f",
+    "game/styles/blender/assets/fx/scorch_02.png": "a493ccfd95c175ca7d3ddc6d50f6f147e069cf5b2c5cee14c92a1973ba22ad5a",
+    "game/styles/blender/assets/fx/spark_02.png": "246f9af11a4409be5d3e76fe593b958cd1dfe8b3871d6caa30375c01d07b7439",
+    "game/styles/blender/assets/fx/trace_02.png": "3d9efdf48776a2280f7ab251e0d57a6ccde6da1d61c1a9309013f1f0e570ef63",
+    "game/styles/blender/assets/fx/trace_01.png": "59743e195f93dd410c0a6f3767747c958eec6661c87e34bb17b768221c4e5332",
+    "game/styles/blender/assets/fx/slash_02.png": "6296bd15a884bd214f69f72f85207b47348c663b845a24ed46da1964c469f703",
+    "game/styles/blender/assets/fx/star_04.png": "a97bdf55b6c5022ab6b4121e862aaa6a64bf43ca4959ab4c79ce717f0395b1f2",
+    "game/styles/blender/assets/fx/slash_03.png": "ae5bef4acfcc2dbe4ac191c36d131e22589c9dd2520e6b94eb13b3bd4d06c539",
+    "game/styles/blender/assets/fx/trace_06.png": "df6b43f9b112e401c33b109988bcbf15db07711e5f9b3307c5d8e3611a2260cf",
+    "game/styles/blender/assets/fx/spark_07.png": "dd36282b896af7d9fe9338ae332da4fa5b76a37685e9e20e3df44c79fe9257af",
+    "game/styles/blender/assets/fx/smoke_flow.webp": "734bcc15c8a49f8c595a795d912cb3e24b3c9bc4fbca69c072e8d12195fb492e",
+    "game/styles/blender/assets/fx/dirt_01.png": "62a285814f345be838e138ecd299f7d8a730bc529218493e51373b9f3c93fbf3",
+    "game/styles/blender/assets/fx/bloom_ink.png": "7e1dba0ee53d8fb8bee56acc68b88e53687b3013d0f0654344767a7cf5617791",
+    "game/styles/blender/assets/fx/dirt_03.png": "ce5494c376513f6543f56997eaa609d0628e30c95d298e5aa352afc9dc2cf85e",
+    "game/styles/blender/assets/fx/shard.png": "a0c15677f6b29177356b6bf42ca5975b2a400f03175f05bb1906f505fbb4658b",
+    "game/styles/blender/assets/fx/frost_arc.png": "c6bb897e8c1ea55c007055b8df4634231caee7087c1e27216755a4e7d5a68ae8",
+    "game/artcheck/page-lib.js": "6bf137d9b2909b9c1fad53847ddaa31206182c82e6af16ec63a04a14586d3bd8",
+    "game/artcheck/run.js": "666ce17263ed6f2fc696455a4c718d682e80815c5080b3a388e395f3779f02d9",
+    "game/artcheck/suites.js": "953991525c9d79ef72895002fc4f671bffb1a6a6890697261ef96cb0c1cdd07a"
+  }
+}

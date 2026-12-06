@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FX01 影襲：現版與 TJS 方法</title>
+<style>body{margin:0;background:#eee9da;color:#263b32;font:16px system-ui}main{max-width:1500px;margin:auto;padding:24px}h1{font-size:26px}nav,label,.controls{display:flex;gap:12px;align-items:center;flex-wrap:wrap}a{color:#783e34}video,img{width:100%;background:#151b19;border-radius:6px}button,select{font:inherit;padding:9px;border:1px solid #879186;background:#faf7ed;border-radius:4px}input{flex:1;min-width:240px}.labels{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-weight:bold;padding:12px}small{display:block;margin:8px 0;color:#546154}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:650px){.grid{grid-template-columns:1fr}}</style></head>
+<body><main><h1>FX01 影襲：現版與 TJS 方法</h1>
+<p>同一份遊戲與模型。預設維持現版；TJS 是可選的墨刃實驗。<a href="README.md">完整驗收、效能與取捨</a> · <a href="SKILL-STUDY.md">技能摘要</a></p>
+<nav><a href="../../../../../game/styles/blender/index.html?nocd=shadow">試玩現版</a><a href="../../../../../game/styles/blender/index.html?shadowfx=tjs&nocd=shadow">試玩 TJS（E 影襲）</a></nav>
+<div class="labels"><span>左：現版定案</span><span>右：TJS 墨刃實驗</span></div>
+<label>情境 <select id="scenario"><option value="kill">擊殺</option><option value="hit">命中未擊殺</option><option value="miss">空揮</option></select></label>
+<video id="movie" controls loop playsinline preload="metadata" src="evidence/kill-side-by-side.mp4"></video>
+<div class="controls"><button id="prev">前一幀</button><button id="next">後一幀</button><input id="frame" type="range" min="0" max="90" value="0" aria-label="影格"><output id="label">F0 / 90</output><button id="slow">0.25 倍速</button></div>
+<small>固定種子、真實 E 鍵輸入，每格完整 update／pose／render；91 幀按 60 FPS 編碼。滑桿逐幀看影片，以下為原尺寸 PNG 關鍵幀。</small>
+<label>PNG 關鍵幀 <select id="still"></select></label><img id="shot" src="evidence/kill-pair-005.png" alt="左現版右 TJS 的同一影格">
+<h2>未暫停的實際錄影</h2><video controls playsinline preload="metadata" src="evidence/live-side-by-side.mp4"></video>
+<small>兩次獨立的正常 RAF 遊玩錄影，各按 E 三次；牆鐘與載入時間不同，因此不同步。精準命中比較請看上方固定步進影片。此錄影使用 Apple M4 Metal；FPS 數據另在未錄影時獨立取樣。</small>
+<h2>起手到命中的連續 12 幀</h2><img src="evidence/kill-first12.png" alt="由左至右、由上至下為 F1 到 F12；每格左現版右 TJS">
+<p>由左至右、由上至下為 F1–F12，每小格左現版、右 TJS。</p>
+</main><script>
+const frames=[0,1,2,3,5,8,12,18,24,36,60,90];
+for(const f of frames){const o=document.createElement('option');o.value=f;o.textContent='F'+f;still.append(o)}still.value=5;
+function show(){shot.src='evidence/'+scenario.value+'-pair-'+String(still.value).padStart(3,'0')+'.png'}
+let movieURL;
+async function loadMovie(){const src='evidence/'+scenario.value+'-side-by-side.mp4';try{const response=await fetch(src);if(!response.ok)throw Error(response.status);const next=URL.createObjectURL(await response.blob());movie.src=next;if(movieURL)URL.revokeObjectURL(movieURL);movieURL=next;}catch{movie.src=src;}}
+scenario.onchange=()=>{loadMovie();frame.value=0;label.value='F0 / 90';show()};still.onchange=show;loadMovie();
+function seek(f){movie.pause();frame.value=Math.max(0,Math.min(90,f));movie.currentTime=Number(frame.value)/60+.001;label.value='F'+frame.value+' / 90'}
+frame.oninput=()=>seek(Number(frame.value));prev.onclick=()=>seek(Number(frame.value)-1);next.onclick=()=>seek(Number(frame.value)+1);
+movie.ontimeupdate=()=>{if(!movie.paused){frame.value=Math.min(90,Math.floor(movie.currentTime*60));label.value='F'+frame.value+' / 90'}};
+slow.onclick=()=>{movie.playbackRate=movie.playbackRate===.25?1:.25;slow.textContent=movie.playbackRate===.25?'恢復原速':'0.25 倍速';movie.play()};
+</script></body></html>

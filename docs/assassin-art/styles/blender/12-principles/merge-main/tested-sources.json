@@ -1,0 +1,27 @@
+[
+  {
+    "report": "original-report",
+    "files": 48,
+    "mismatches": []
+  },
+  {
+    "report": "v2-report",
+    "files": 48,
+    "mismatches": []
+  },
+  {
+    "report": "v3-report",
+    "files": 48,
+    "mismatches": []
+  },
+  {
+    "report": "v2-functional",
+    "files": 9,
+    "mismatches": []
+  },
+  {
+    "report": "v3-functional",
+    "files": 9,
+    "mismatches": []
+  }
+]

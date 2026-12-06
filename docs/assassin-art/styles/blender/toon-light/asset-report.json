@@ -1,0 +1,27 @@
+{
+  "source": "game/styles/blender/assets/assassin_v3.glb",
+  "destination": "game/styles/blender/assets/assassin_inkhat.glb",
+  "sourceSha256": "36303520130ea654f78628c3156d2af877471de7007e6afabf19e021a1071961",
+  "destinationSha256": "d060e62090a5d084ab99d0bc5a44d4a99da5b839c8551a2c00142a1219314a4a",
+  "generatedRawSha256": "0ec95a0a6bf36259814e36ebe4e1743f720e42565a25f399b91130365e5d70ec",
+  "generatedSize": [
+    1254,
+    1254
+  ],
+  "textureSize": [
+    1024,
+    1024
+  ],
+  "textureSha256": "b991826ca7981c58e7f85dd4ff0e762180ccbeeae1a5a232ffb29e10997d6915",
+  "integration": "Normalized UV sampling; HatFollow triangle mask + 2px gutter; non-hat UVs excluded; pale weave limited to outer 3D radius .415..437",
+  "hatTriangles": 804,
+  "changedPixels": 177862,
+  "nonHatChangedPixels": 0,
+  "overlappingTexelsExcluded": 0,
+  "originalBinaryPrefixUnchanged": true,
+  "geometryUVWeightsNodesSkinsAnimationsMaterialsUnchanged": true,
+  "imageEncoding": "WebP lossless; EXT_texture_webp required",
+  "bones": 60,
+  "actions": 13,
+  "bytes": 4097368
+}

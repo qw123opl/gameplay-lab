@@ -1,0 +1,45 @@
+Code executed successfully: 14:25:15 | INFO: Data are loaded, start creating Blender stuff
+14:25:15 | INFO: Blender create Mesh node BladeL
+14:25:15 | INFO: Blender create Mesh node BladeR
+14:25:15 | INFO: Blender create Mesh node Body
+14:25:15 | INFO: Blender create Mesh node ScarfTail
+14:25:15 | INFO: glTF import finished in 0.25s
+14:25:15 | INFO: Data are loaded, start creating Blender stuff
+14:25:15 | INFO: Blender create Mesh node BladeL
+14:25:15 | INFO: Blender create Mesh node BladeR
+14:25:15 | INFO: Blender create Mesh node Body
+14:25:15 | INFO: Blender create Mesh node ScarfTail
+14:25:15 | INFO: glTF import finished in 0.24s
+{
+  "sourceSha256": "cab346dcea95383b7c111cb314379d33c65445a5bde240cd019f9a45129aac5c",
+  "outputSha256": "a5d225f6835899f8a8109908c30fa78e4128a86099a59bda6549e933675bb990",
+  "bytes": 4030268,
+  "bonesBefore": 57,
+  "bonesAfter": 60,
+  "meshes": [
+    "BladeL",
+    "BladeR",
+    "Body",
+    "ScarfTail"
+  ],
+  "actions": [
+    "dodge",
+    "finisher",
+    "idle",
+    "light",
+    "run",
+    "light2",
+    "flurry",
+    "dashstab",
+    "backstab",
+    "chainhit",
+    "cast",
+    "charge",
+    "hurt"
+  ],
+  "assignedVertices": {
+    "hat": 1012,
+    "sheath": 1376
+  },
+  "robe": "Unchanged: largest connected island joins coat, torso, hood and upper arms."
+}

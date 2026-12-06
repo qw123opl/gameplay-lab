@@ -1,0 +1,24 @@
+{
+ "numbers": "5e57c7e7",
+ "fns": {
+  "update": "1f8e72e1",
+  "updatePlayer": "b7b2936b",
+  "updateEnemy": "3e9774e",
+  "doHits": "6d53a175",
+  "hitEnemy": "f9ed8e1f",
+  "startAttack": "3b8d7b80",
+  "beginMove": "412e3c27",
+  "startDodge": "c046fcd3",
+  "contact": "c303180a",
+  "perfectDodge": "e856a2c8",
+  "hurtPlayer": "2777446b",
+  "atkP": "6e5c5c69",
+  "weaponAt": "24df6902",
+  "canAttack": "654a7ee3",
+  "canDodge": "b324ffbe",
+  "trySkill": "cfe276b6",
+  "ninTick": "86789c6d",
+  "grant": "2d9cc43a"
+ },
+ "style": "ec42a12"
+}

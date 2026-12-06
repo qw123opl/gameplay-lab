@@ -1,0 +1,101 @@
+{
+  "offline": true,
+  "rows": [
+    {
+      "model": "v2",
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 60,
+        "bytes": 4358496,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "v2"
+      },
+      "follow": true,
+      "deterministic": false,
+      "manual": false,
+      "time": 0.1485,
+      "active": "modelV2"
+    },
+    {
+      "model": "original",
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 57,
+        "bytes": 3911604,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "original"
+      },
+      "follow": false,
+      "deterministic": false,
+      "manual": false,
+      "time": 0.15109999999999996,
+      "active": "modelOriginal"
+    },
+    {
+      "model": "v3",
+      "anim": {
+        "actions": [
+          "dodge",
+          "finisher",
+          "idle",
+          "light",
+          "run",
+          "light2",
+          "flurry",
+          "dashstab",
+          "backstab",
+          "chainhit",
+          "cast",
+          "charge",
+          "hurt"
+        ],
+        "bones": 60,
+        "bytes": 3772144,
+        "tris": 18237,
+        "meshes": 4,
+        "bodyTris": 17201,
+        "bodySkinned": true,
+        "model": "v3"
+      },
+      "follow": true,
+      "deterministic": false,
+      "manual": false,
+      "time": 0.16590000000000008,
+      "active": "modelV3"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "base": "69d2cc7c28b857acd9843461e069bc7d752d261e",
+  "renderer": "Chromium SwiftShader (not hardware performance evidence)",
+  "official": [
+    {
+      "variant": "original",
+      "low": false,
+      "passes": 50,
+      "failures": 2,
+      "pageErrors": []
+    },
+    {
+      "variant": "original",
+      "low": true,
+      "passes": 10,
+      "failures": 0,
+      "pageErrors": []
+    },
+    {
+      "variant": "baked",
+      "low": false,
+      "passes": 50,
+      "failures": 2,
+      "pageErrors": []
+    },
+    {
+      "variant": "baked",
+      "low": true,
+      "passes": 10,
+      "failures": 0,
+      "pageErrors": []
+    }
+  ],
+  "traceComparedWithMain": [
+    {
+      "variant": "original",
+      "frames": 2400,
+      "identical": true
+    },
+    {
+      "variant": "baked",
+      "frames": 2400,
+      "identical": true
+    }
+  ],
+  "fxRegression": [
+    {
+      "scene": "light-hit",
+      "frames": 231,
+      "identical": true
+    },
+    {
+      "scene": "smoke",
+      "frames": 329,
+      "identical": true
+    },
+    {
+      "scene": "flurry-full",
+      "frames": 184,
+      "identical": true
+    }
+  ],
+  "play-baked.mp4": {
+    "sha256": "43dc5b199972e136ec86777b92962e8a3780069ceb66cde8ef31ec2e400b8741",
+    "frames": 779,
+    "fps": 60,
+    "duration": 12.983333333333333
+  },
+  "blenderOnlyUpdate": {
+    "rerun": [
+      "baked normal",
+      "baked low",
+      "two offline variants and retired URL fallback",
+      "two iframe comparison",
+      "asset invariants"
+    ],
+    "inherited": [
+      "original normal and low",
+      "FX03/04/05 exact pixel comparison"
+    ],
+    "mainSync": "Deferred until coordinator notification"
+  }
+}

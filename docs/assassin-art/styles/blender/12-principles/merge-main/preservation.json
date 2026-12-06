@@ -1,0 +1,68 @@
+[
+  {
+    "ref": "origin/main",
+    "file": "game/styles/blender/assets/assassin.glb",
+    "current": "cab346dcea95383b7c111cb314379d33c65445a5bde240cd019f9a45129aac5c",
+    "expected": "cab346dcea95383b7c111cb314379d33c65445a5bde240cd019f9a45129aac5c"
+  },
+  {
+    "ref": "origin/main",
+    "file": "game/styles/blender/assets/assassin_v2.glb",
+    "current": "a5d225f6835899f8a8109908c30fa78e4128a86099a59bda6549e933675bb990",
+    "expected": "a5d225f6835899f8a8109908c30fa78e4128a86099a59bda6549e933675bb990"
+  },
+  {
+    "ref": "HEAD",
+    "file": "game/styles/blender/assets/assassin_v3.glb",
+    "current": "36303520130ea654f78628c3156d2af877471de7007e6afabf19e021a1071961",
+    "expected": "36303520130ea654f78628c3156d2af877471de7007e6afabf19e021a1071961"
+  },
+  {
+    "ref": "HEAD",
+    "file": "docs/assassin-art/styles/blender/12-principles/correction-layers.blend",
+    "current": "24d97f57088136c9c4202b77ead1ae70b1cdf6a619f09655400f6cf68cc68602",
+    "expected": "24d97f57088136c9c4202b77ead1ae70b1cdf6a619f09655400f6cf68cc68602"
+  },
+  {
+    "ref": "origin/main",
+    "file": "game/styles/blender/testkit.js",
+    "current": "a086c922c4532c9057ef7ee519ed7d5458b03d49e8468ca731fe30762bd1f6b4",
+    "expected": "a086c922c4532c9057ef7ee519ed7d5458b03d49e8468ca731fe30762bd1f6b4"
+  },
+  {
+    "ref": "origin/main",
+    "file": "game/styles/blender/fx.js",
+    "current": "f9e683c3ae9497fb48a2d4c38764c14f9da7cbcecca74243b3b853a5ef64fef5",
+    "expected": "f9e683c3ae9497fb48a2d4c38764c14f9da7cbcecca74243b3b853a5ef64fef5"
+  },
+  {
+    "ref": "origin/main",
+    "file": "game/styles/shared/game.js",
+    "current": "3a09e236dc8117e21af21481b5ab8c6023e44504a7d6cb5b13976ba015f7bdab",
+    "expected": "3a09e236dc8117e21af21481b5ab8c6023e44504a7d6cb5b13976ba015f7bdab"
+  },
+  {
+    "ref": "origin/main",
+    "file": "tools/blender/verify/bot.cjs",
+    "current": "3ec81f8aaa357df8f1251b25e0b7391025f2bc111f24535b39e67e494b8a6fde",
+    "expected": "3ec81f8aaa357df8f1251b25e0b7391025f2bc111f24535b39e67e494b8a6fde"
+  },
+  {
+    "ref": "origin/main",
+    "file": "tools/blender/verify/compare.cjs",
+    "current": "f344898362de2d43919ef2d73c8360d984dcf713cad4a9bfaa88a5e2e33e55d4",
+    "expected": "f344898362de2d43919ef2d73c8360d984dcf713cad4a9bfaa88a5e2e33e55d4"
+  },
+  {
+    "ref": "HEAD",
+    "file": "game/styles/blender/compare.html",
+    "current": "ecd48ecfb004d0e8d430de2908eca21d9676e3751d65992342c75bf3b731524a",
+    "expected": "ecd48ecfb004d0e8d430de2908eca21d9676e3751d65992342c75bf3b731524a"
+  },
+  {
+    "ref": "HEAD",
+    "file": "game/styles/blender/character.js",
+    "current": "ca008dcfa0f4e73877f704ed04074a83f4cf29fe1dc1c953f54f9a2290d89953",
+    "expected": "ca008dcfa0f4e73877f704ed04074a83f4cf29fe1dc1c953f54f9a2290d89953"
+  }
+]

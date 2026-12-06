@@ -1,0 +1,1995 @@
+{
+  "rows": [
+    {
+      "frame": 0,
+      "time": 1.183333333333334,
+      "area": 4505,
+      "hero": 2471,
+      "ratio": 1.8231485228652367,
+      "occludedHero": 2461,
+      "occludedRatio": 1.830556684274685,
+      "contrast": 2.4686606986116715,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.7500000000000007,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "point",
+      "clipTime": 0.6666666666666674
+    },
+    {
+      "frame": 1,
+      "time": 1.2000000000000006,
+      "area": 4471,
+      "hero": 2572,
+      "ratio": 1.7383359253499222,
+      "occludedHero": 2541,
+      "occludedRatio": 1.759543486816214,
+      "contrast": 2.301902457793953,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.7666666666666674,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0
+    },
+    {
+      "frame": 2,
+      "time": 1.2166666666666672,
+      "area": 4400,
+      "hero": 2570,
+      "ratio": 1.7120622568093384,
+      "occludedHero": 2504,
+      "occludedRatio": 1.7571884984025559,
+      "contrast": 2.1474641640444623,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.7833333333333341,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.016666666666666607
+    },
+    {
+      "frame": 3,
+      "time": 1.2333333333333338,
+      "area": 4384,
+      "hero": 2621,
+      "ratio": 1.6726440289965663,
+      "occludedHero": 2517,
+      "occludedRatio": 1.7417560588001588,
+      "contrast": 1.9837868165729424,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.8000000000000008,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.033333333333333215
+    },
+    {
+      "frame": 4,
+      "time": 1.2500000000000004,
+      "area": 4315,
+      "hero": 2783,
+      "ratio": 1.5504850880344951,
+      "occludedHero": 2640,
+      "occludedRatio": 1.634469696969697,
+      "contrast": 1.840571576681085,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.8166666666666675,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.04999999999999982
+    },
+    {
+      "frame": 5,
+      "time": 1.266666666666667,
+      "area": 4052,
+      "hero": 2879,
+      "ratio": 1.407433136505731,
+      "occludedHero": 2698,
+      "occludedRatio": 1.501853224610823,
+      "contrast": 1.706155719772345,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.8333333333333343,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.06666666666666643
+    },
+    {
+      "frame": 6,
+      "time": 1.2833333333333337,
+      "area": 3791,
+      "hero": 3160,
+      "ratio": 1.1996835443037974,
+      "occludedHero": 2949,
+      "occludedRatio": 1.285520515428959,
+      "contrast": 1.575420266700172,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.850000000000001,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.08333333333333304
+    },
+    {
+      "frame": 7,
+      "time": 1.3000000000000003,
+      "area": 3577,
+      "hero": 3310,
+      "ratio": 1.0806646525679757,
+      "occludedHero": 3078,
+      "occludedRatio": 1.1621182586094867,
+      "contrast": 1.452931265241903,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.8666666666666677,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.09999999999999964
+    },
+    {
+      "frame": 8,
+      "time": 1.3166666666666669,
+      "area": 3110,
+      "hero": 3381,
+      "ratio": 0.9198461993493049,
+      "occludedHero": 3143,
+      "occludedRatio": 0.9895004772510341,
+      "contrast": 1.3406714774014308,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.8833333333333344,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.11666666666666625
+    },
+    {
+      "frame": 9,
+      "time": 1.3333333333333335,
+      "area": 2793,
+      "hero": 3406,
+      "ratio": 0.8200234879624193,
+      "occludedHero": 3156,
+      "occludedRatio": 0.8849809885931559,
+      "contrast": 1.229644420857104,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.9000000000000011,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.13333333333333286
+    },
+    {
+      "frame": 10,
+      "time": 1.35,
+      "area": 2089,
+      "hero": 3420,
+      "ratio": 0.6108187134502924,
+      "occludedHero": 3181,
+      "occludedRatio": 0.6567117258723671,
+      "contrast": 1.1360824924822734,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.9166666666666679,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.14999999999999947
+    },
+    {
+      "frame": 11,
+      "time": 1.3666666666666667,
+      "area": 0,
+      "hero": 3420,
+      "ratio": 0,
+      "occludedHero": 3185,
+      "occludedRatio": 0,
+      "contrast": 1,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 0.9333333333333346,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 150,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.16666666666666607
+    },
+    {
+      "frame": 12,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 13,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 14,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 15,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 16,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 17,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 18,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 19,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 20,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 21,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 22,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 23,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 24,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 25,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 26,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 27,
+      "time": 1.6333333333333324,
+      "area": 4286,
+      "hero": 2554,
+      "ratio": 1.678151918559123,
+      "occludedHero": 2522,
+      "occludedRatio": 1.6994448850118953,
+      "contrast": 4.9202509199810684,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.2000000000000006,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.4333333333333318
+    },
+    {
+      "frame": 28,
+      "time": 1.6333333333333324,
+      "area": 4943,
+      "hero": 2600,
+      "ratio": 1.9011538461538462,
+      "occludedHero": 2584,
+      "occludedRatio": 1.9129256965944272,
+      "contrast": 4.58133457094943,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.2166666666666672,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.4333333333333318
+    },
+    {
+      "frame": 29,
+      "time": 1.6333333333333324,
+      "area": 5687,
+      "hero": 2596,
+      "ratio": 2.190677966101695,
+      "occludedHero": 2580,
+      "occludedRatio": 2.204263565891473,
+      "contrast": 4.476550305462817,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.2333333333333338,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.4333333333333318
+    },
+    {
+      "frame": 30,
+      "time": 1.6333333333333324,
+      "area": 6480,
+      "hero": 2603,
+      "ratio": 2.489435266999616,
+      "occludedHero": 2587,
+      "occludedRatio": 2.50483185156552,
+      "contrast": 4.460419097628092,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.2500000000000004,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.4333333333333318
+    },
+    {
+      "frame": 31,
+      "time": 1.6333333333333324,
+      "area": 6970,
+      "hero": 2600,
+      "ratio": 2.6807692307692306,
+      "occludedHero": 2567,
+      "occludedRatio": 2.7152317880794703,
+      "contrast": 4.403231936851112,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.266666666666667,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.4333333333333318
+    },
+    {
+      "frame": 32,
+      "time": 1.649999999999999,
+      "area": 7244,
+      "hero": 2577,
+      "ratio": 2.811020566550252,
+      "occludedHero": 2538,
+      "occludedRatio": 2.854215918045705,
+      "contrast": 4.410481120035355,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.2833333333333337,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.4499999999999984
+    },
+    {
+      "frame": 33,
+      "time": 1.6666666666666656,
+      "area": 7286,
+      "hero": 2534,
+      "ratio": 2.8752959747434885,
+      "occludedHero": 2497,
+      "occludedRatio": 2.917901481778134,
+      "contrast": 4.407482133018926,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.3000000000000003,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.466666666666665
+    },
+    {
+      "frame": 34,
+      "time": 1.6833333333333322,
+      "area": 7332,
+      "hero": 2419,
+      "ratio": 3.031004547333609,
+      "occludedHero": 2379,
+      "occludedRatio": 3.081967213114754,
+      "contrast": 4.207811845370532,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.3166666666666669,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.4833333333333316
+    },
+    {
+      "frame": 35,
+      "time": 1.6999999999999988,
+      "area": 7323,
+      "hero": 2338,
+      "ratio": 3.132164242942686,
+      "occludedHero": 2295,
+      "occludedRatio": 3.1908496732026146,
+      "contrast": 4.053957593872436,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.3333333333333335,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.4999999999999982
+    },
+    {
+      "frame": 36,
+      "time": 1.7166666666666655,
+      "area": 7370,
+      "hero": 2314,
+      "ratio": 3.1849611063094208,
+      "occludedHero": 2270,
+      "occludedRatio": 3.246696035242291,
+      "contrast": 3.7911851974906465,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.35,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.5166666666666648
+    },
+    {
+      "frame": 37,
+      "time": 1.733333333333332,
+      "area": 7388,
+      "hero": 2273,
+      "ratio": 3.2503299604047515,
+      "occludedHero": 2231,
+      "occludedRatio": 3.3115194979829674,
+      "contrast": 3.54864468488328,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.3666666666666667,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.5333333333333314
+    },
+    {
+      "frame": 38,
+      "time": 1.7499999999999987,
+      "area": 7391,
+      "hero": 2275,
+      "ratio": 3.248791208791209,
+      "occludedHero": 2227,
+      "occludedRatio": 3.3188145487202516,
+      "contrast": 3.287840772570387,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.3833333333333333,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.549999999999998
+    },
+    {
+      "frame": 39,
+      "time": 1.7666666666666653,
+      "area": 7387,
+      "hero": 2254,
+      "ratio": 3.277284826974268,
+      "occludedHero": 2198,
+      "occludedRatio": 3.3607825295723384,
+      "contrast": 3.0261278547522026,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.4,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.5666666666666647
+    },
+    {
+      "frame": 40,
+      "time": 1.7833333333333319,
+      "area": 7322,
+      "hero": 2137,
+      "ratio": 3.426298549368273,
+      "occludedHero": 2081,
+      "occludedRatio": 3.518500720807304,
+      "contrast": 2.7177139285175365,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.4166666666666665,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.5833333333333313
+    },
+    {
+      "frame": 41,
+      "time": 1.7999999999999985,
+      "area": 7230,
+      "hero": 2198,
+      "ratio": 3.289353958143767,
+      "occludedHero": 2158,
+      "occludedRatio": 3.35032437442076,
+      "contrast": 2.410847104025982,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.4333333333333331,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.5999999999999979
+    },
+    {
+      "frame": 42,
+      "time": 1.816666666666665,
+      "area": 6957,
+      "hero": 2206,
+      "ratio": 3.153671804170444,
+      "occludedHero": 2163,
+      "occludedRatio": 3.216366158113731,
+      "contrast": 2.1837096777552865,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.4499999999999997,
+        "quads": 95,
+        "triangles": 190,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": "sweep"
+      },
+      "clip": "sweep",
+      "clipTime": 0.6166666666666645
+    },
+    {
+      "frame": 43,
+      "time": 1.8333333333333317,
+      "area": 5475,
+      "hero": 2213,
+      "ratio": 2.474017171260732,
+      "occludedHero": 2165,
+      "occludedRatio": 2.5288683602771362,
+      "contrast": 3.049155282706794,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.4666666666666663,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.6333333333333311
+    },
+    {
+      "frame": 44,
+      "time": 1.8499999999999983,
+      "area": 5451,
+      "hero": 2211,
+      "ratio": 2.4654002713704206,
+      "occludedHero": 2162,
+      "occludedRatio": 2.521276595744681,
+      "contrast": 2.837242636937392,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.483333333333333,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.6499999999999977
+    },
+    {
+      "frame": 45,
+      "time": 1.866666666666665,
+      "area": 5404,
+      "hero": 2219,
+      "ratio": 2.4353312302839116,
+      "occludedHero": 2164,
+      "occludedRatio": 2.497227356746765,
+      "contrast": 2.634677703080692,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.4999999999999996,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.6666666666666643
+    },
+    {
+      "frame": 46,
+      "time": 1.8833333333333315,
+      "area": 5366,
+      "hero": 2221,
+      "ratio": 2.416028815848717,
+      "occludedHero": 2164,
+      "occludedRatio": 2.479667282809612,
+      "contrast": 2.4369639672882393,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.5166666666666662,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.6833333333333309
+    },
+    {
+      "frame": 47,
+      "time": 1.8999999999999981,
+      "area": 5323,
+      "hero": 2227,
+      "ratio": 2.3902110462505615,
+      "occludedHero": 2165,
+      "occludedRatio": 2.458660508083141,
+      "contrast": 2.2526534650183523,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.5333333333333328,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.6999999999999975
+    },
+    {
+      "frame": 48,
+      "time": 1.9166666666666647,
+      "area": 5287,
+      "hero": 2243,
+      "ratio": 2.35711101203745,
+      "occludedHero": 2168,
+      "occludedRatio": 2.4386531365313653,
+      "contrast": 2.078744929818621,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.5499999999999994,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.7166666666666641
+    },
+    {
+      "frame": 49,
+      "time": 1.9333333333333313,
+      "area": 5259,
+      "hero": 2238,
+      "ratio": 2.3498659517426272,
+      "occludedHero": 2154,
+      "occludedRatio": 2.4415041782729805,
+      "contrast": 1.916864678957709,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.566666666666666,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.7333333333333307
+    },
+    {
+      "frame": 50,
+      "time": 1.949999999999998,
+      "area": 5211,
+      "hero": 2278,
+      "ratio": 2.287532923617208,
+      "occludedHero": 2187,
+      "occludedRatio": 2.382716049382716,
+      "contrast": 1.769835310418004,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.5833333333333326,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.7499999999999973
+    },
+    {
+      "frame": 51,
+      "time": 1.9666666666666646,
+      "area": 5022,
+      "hero": 2327,
+      "ratio": 2.1581435324452083,
+      "occludedHero": 2217,
+      "occludedRatio": 2.2652232746955345,
+      "contrast": 1.635505605939789,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.5999999999999992,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.7666666666666639
+    },
+    {
+      "frame": 52,
+      "time": 1.9833333333333312,
+      "area": 4660,
+      "hero": 2400,
+      "ratio": 1.9416666666666667,
+      "occludedHero": 2276,
+      "occludedRatio": 2.047451669595782,
+      "contrast": 1.5142985083389706,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.6166666666666658,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.7833333333333306
+    },
+    {
+      "frame": 53,
+      "time": 1.9999999999999978,
+      "area": 4419,
+      "hero": 2417,
+      "ratio": 1.8282995448903598,
+      "occludedHero": 2262,
+      "occludedRatio": 1.953580901856764,
+      "contrast": 1.4027357169089318,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.6333333333333324,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.7999999999999972
+    },
+    {
+      "frame": 54,
+      "time": 2.0166666666666644,
+      "area": 4084,
+      "hero": 2458,
+      "ratio": 1.661513425549227,
+      "occludedHero": 2292,
+      "occludedRatio": 1.7818499127399652,
+      "contrast": 1.2980860621464654,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.649999999999999,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.8166666666666638
+    },
+    {
+      "frame": 55,
+      "time": 2.033333333333331,
+      "area": 3812,
+      "hero": 2547,
+      "ratio": 1.496662740478995,
+      "occludedHero": 2380,
+      "occludedRatio": 1.6016806722689076,
+      "contrast": 1.1969241882994133,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.6666666666666656,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.8333333333333304
+    },
+    {
+      "frame": 56,
+      "time": 2.0499999999999976,
+      "area": 3115,
+      "hero": 2617,
+      "ratio": 1.1902942300343906,
+      "occludedHero": 2455,
+      "occludedRatio": 1.2688391038696538,
+      "contrast": 1.1091772446684194,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.6833333333333322,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.849999999999997
+    },
+    {
+      "frame": 57,
+      "time": 2.066666666666664,
+      "area": 0,
+      "hero": 2676,
+      "ratio": 0,
+      "occludedHero": 2511,
+      "occludedRatio": 0,
+      "contrast": 1,
+      "noise": 0,
+      "fx": {
+        "mode": "ink",
+        "clock": 1.6999999999999988,
+        "quads": 13,
+        "triangles": 26,
+        "peakTriangles": 190,
+        "drawCalls": 1,
+        "textures": 1,
+        "textureSize": [
+          1024,
+          1024
+        ],
+        "geometryCapacity": 3072,
+        "impacts": 1,
+        "paths": 0,
+        "falling": 0,
+        "reserves": 0,
+        "overflow": 0,
+        "pools": {
+          "impacts": 24,
+          "paths": 4,
+          "falls": 8
+        },
+        "stroke": null
+      },
+      "clip": "sweep",
+      "clipTime": 0.8666666666666636
+    },
+    {
+      "frame": 58,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 59,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 60,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 61,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 62,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 63,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 64,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 65,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 66,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 67,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 68,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 69,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 70,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 71,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 72,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 73,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 74,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 75,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 76,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 77,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 78,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 79,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 80,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 81,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 82,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 83,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 84,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 85,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 86,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 87,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 88,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 89,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 90,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 91,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 92,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 93,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 94,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    },
+    {
+      "frame": 95,
+      "area": 0,
+      "ratio": 0,
+      "noise": 0
+    }
+  ],
+  "peak": {
+    "frame": 40,
+    "time": 1.7833333333333319,
+    "area": 7322,
+    "hero": 2137,
+    "ratio": 3.426298549368273,
+    "occludedHero": 2081,
+    "occludedRatio": 3.518500720807304,
+    "contrast": 2.7177139285175365,
+    "noise": 0,
+    "fx": {
+      "mode": "ink",
+      "clock": 1.4166666666666665,
+      "quads": 95,
+      "triangles": 190,
+      "peakTriangles": 190,
+      "drawCalls": 1,
+      "textures": 1,
+      "textureSize": [
+        1024,
+        1024
+      ],
+      "geometryCapacity": 3072,
+      "impacts": 1,
+      "paths": 0,
+      "falling": 0,
+      "reserves": 0,
+      "overflow": 0,
+      "pools": {
+        "impacts": 24,
+        "paths": 4,
+        "falls": 8
+      },
+      "stroke": "sweep"
+    },
+    "clip": "sweep",
+    "clipTime": 0.5833333333333313
+  },
+  "errors": []
+}

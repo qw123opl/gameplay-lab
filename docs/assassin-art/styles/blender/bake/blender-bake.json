@@ -1,0 +1,29 @@
+{
+  "source": "game/styles/blender/assets/assassin.glb",
+  "destination": "game/styles/blender/assets/assassin_baked.glb",
+  "source_sha256": "cab346dcea95383b7c111cb314379d33c65445a5bde240cd019f9a45129aac5c",
+  "destination_sha256": "6c0dfde1226ab2cfd4a4d2ecbf6c77efa29db273fa8fdceb808ae84c93b0394d",
+  "blender": "5.3.0",
+  "engine": "Cycles CPU",
+  "samples": 64,
+  "seed": 7,
+  "bake": "DIFFUSE: color + direct + indirect",
+  "pose": "REST",
+  "world_strength": 0.65,
+  "softbox_watts": 160,
+  "softbox_size": 5,
+  "softbox_position": [
+    0,
+    0,
+    5
+  ],
+  "texture": [
+    1024,
+    1024
+  ],
+  "jpeg_quality": 95,
+  "bytes": 3600076,
+  "body": "Existing UVs, baked illumination and self-occlusion",
+  "accessories": "Original vertex pigments, unlit; no new texture or geometry",
+  "tripo_credits_spent": 0
+}

@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>連續一閃實驗</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;900&display=swap">
+<style>
+:root{
+ --bg:#17161b;--panel:#211f27;--line:#36333f;--fg:#ebe5d6;--muted:#a7a1b0;--accent:#cfa64e;--hp:#e0463a;
+ --display:"Noto Serif TC","Songti TC","PMingLiU",serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+ color-scheme:dark;
+}
+html,body{background:var(--bg);color:var(--fg)}
+body{font-family:var(--body);font-size:15px;line-height:1.65;margin:0}
+.wrap{max-width:1280px;margin:0 auto;padding:16px 16px 60px;display:flex;flex-direction:column;gap:16px}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(24px,4vw,34px);margin:0;letter-spacing:.04em}
+h2{font-family:var(--display);font-weight:900;font-size:19px;margin:0}
+p{margin:0}.lede{color:var(--muted);max-width:70ch}.lede b{color:var(--fg)}
+button{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:5px 11px;cursor:pointer}
+button:hover{border-color:var(--accent)}button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--accent);color:#1a160c;border-color:var(--accent);font-weight:700}
+kbd{font-family:ui-monospace,monospace;font-size:12px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:0 5px}
+.note{color:var(--muted);font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;align-items:start}
+@media (max-width:980px){.stage{grid-template-columns:minmax(0,1fr)}}
+#view{position:relative;width:100%;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:#000;touch-action:none;outline:none;user-select:none;-webkit-user-select:none}
+@media (max-width:640px) and (orientation:portrait){#view{aspect-ratio:4/5}}
+#view canvas{display:block;width:100%;height:100%}
+#hud{position:absolute;left:10px;top:10px;display:flex;flex-direction:column;gap:4px;pointer-events:none;font-size:13px;text-shadow:0 1px 2px #000}
+#hpBox{display:flex;gap:4px}
+#hpBox i{width:18px;height:10px;background:var(--hp);border:1px solid #000;border-radius:2px}
+#hpBox i.off{background:#0008}
+#timing{position:absolute;left:0;right:0;bottom:14%;text-align:center;font:700 18px ui-monospace,monospace;pointer-events:none;text-shadow:0 1px 3px #000;opacity:0;transition:opacity .5s}
+#timing.on{opacity:1;transition:none}
+#timing.ok{color:#ffe9a8}#timing.bad{color:#ff9a8a}
+#banner{position:absolute;left:0;right:0;top:14%;text-align:center;font-family:var(--display);font-weight:900;font-size:clamp(28px,7vw,64px);letter-spacing:.25em;color:#fff;text-shadow:0 2px 0 #000,0 0 22px #000;opacity:0;pointer-events:none}
+#banner.on{animation:ban 1.1s ease-out}
+@keyframes ban{0%{opacity:0;transform:scale(1.7)}10%{opacity:1;transform:scale(1)}70%{opacity:1}100%{opacity:0}}
+#chainBox{position:absolute;left:50%;top:9%;width:160px;height:5px;margin-left:-80px;background:#0008;border-radius:3px;overflow:hidden;opacity:0;pointer-events:none}
+#chainFill{height:100%;width:100%;background:#ffe9a8}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+#hurt{position:absolute;inset:0;box-shadow:inset 0 0 120px 30px #c81e14;opacity:0;pointer-events:none}
+aside{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;min-width:0}
+.row{display:grid;grid-template-columns:1fr 120px 58px;gap:8px;align-items:center;font-size:13px}
+.row output{font-family:ui-monospace,monospace;text-align:right;color:var(--accent)}
+.row input{width:100%}
+table{border-collapse:collapse;font-size:14px;width:100%}td{padding:3px 0;vertical-align:top}td:first-child{white-space:nowrap;padding-right:12px;color:var(--accent)}
+ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+</style></head><body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:6px">
+ <h1>連續一閃實驗</h1>
+ <p class="lede">敵人出招的<b>那一瞬間</b>按攻擊，就一刀斬殺；斬殺後的短時間內，下一隻會立刻撲上來，再抓準一次就是<b>連鎖</b>。這頁要驗證兩件事：俯視鏡頭下一閃爽不爽，以及敵人的起手動作看不看得清楚。</p>
+</header>
+<div class="stage">
+ <div>
+  <div id="view" tabindex="0" aria-label="遊戲畫面">
+   <div id="hud"><div id="hpBox" role="img" aria-label="生命"></div><div id="stat"></div></div>
+   <div id="chainBox"><div id="chainFill"></div></div>
+   <div id="banner" aria-live="polite"></div><div id="timing"></div>
+   <div id="flash"></div><div id="hurt"></div>
+  </div>
+  <div class="bar" style="margin-top:8px"><button id="sndBtn" aria-pressed="true">音效</button><button id="resetBtn">重來（R）</button><span class="note" id="info"></span></div>
+ </div>
+ <aside>
+  <h2>操作</h2>
+  <table>
+   <tr><td>攻擊</td><td><kbd>Space</kbd>、<kbd>J</kbd> 或滑鼠左鍵；手機點畫面右半邊</td></tr>
+   <tr><td>移動</td><td><kbd>WASD</kbd> 或方向鍵；手機在左半邊拖曳</td></tr>
+   <tr><td>重來</td><td><kbd>R</kbd></td></tr>
+  </table>
+  <p class="note">敵人拉刀到底、刀尖閃一下白光之後，刀揮到你身上的前一刻按攻擊。按太早會變成普通攻擊，而且有一小段硬直不能一閃。畫面下方會顯示你這次按得早或晚幾毫秒。</p>
+  <h2>判定組合</h2>
+  <div class="bar" id="presets"></div>
+  <h2>預警方式</h2>
+  <div class="bar" id="toggles"></div>
+  <h2>可調數值</h2>
+  <div id="panel" style="display:flex;flex-direction:column;gap:6px"></div>
+  <div class="bar"><button id="copyBtn">複製這組設定的網址</button></div>
+ </aside>
+</div>
+<section class="cols">
+ <div class="box"><h2>請你比較的地方</h2><ul>
+  <li><b>起手方向</b>：「水平拉刀」和「垂直舉刀」切換看看。我的預期是俯視下垂直舉刀幾乎看不出來，把俯角拉到 85 度更明顯。</li>
+  <li><b>預警</b>：把地面扇形、刀尖閃光、提示音一個一個關掉，看只靠動作抓不抓得到時機。</li>
+  <li><b>判定窗口</b>：寬鬆、標準、嚴格三組。太寬會變成亂按也中，太窄會覺得不公平。</li>
+  <li><b>重量感</b>：頓幀、慢動作、鏡頭推近三個數值各自拉到 0，看少了哪一個最空。</li>
+ </ul></div>
+ <div class="box"><h2>照實說</h2><ul>
+  <li>我沒看到參考影片，只讀到標題，所以這是照「一閃」這個機制的一般做法做的，不是照影片還原。</li>
+  <li>所有數值都是我猜的起始值，沒有人實際玩過。</li>
+  <li>我只在無頭瀏覽器跑過邏輯，沒有量過實機幀率，手機也沒實測。</li>
+  <li>角色是幾何體拼的，只有一種敵人、一種出招。</li>
+ </ul></div>
+</section>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+<script>
+// =====================================================================
+// 連續一閃實驗：three.js r128，正交鏡頭俯視 2.5D，模型全部程式生成
+// 座標：XZ 是地面，Y 朝上。角色本地 +X 是正面。
+// =====================================================================
+const T=THREE,clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),lerp=(a,b,t)=>a+(b-a)*t,eo=t=>1-(1-t)*(1-t),TAU=Math.PI*2;
+const $=id=>document.getElementById(id);
+
+// ---------- 可調參數：網址參數優先，面板可即時改 ----------
+const DEFS=[
+ {k:'win',  label:'判定窗口（擊中前）',min:20, max:400,step:10, def:140,unit:'ms'},
+ {k:'late', label:'擊中後仍算',        min:0,  max:150,step:10, def:40, unit:'ms'},
+ {k:'cue',  label:'刀尖閃光提前',      min:0,  max:600,step:10, def:260,unit:'ms'},
+ {k:'windup',label:'起手時間',         min:300,max:1500,step:50,def:800,unit:'ms'},
+ {k:'lock', label:'按空的硬直',        min:100,max:900,step:20, def:420,unit:'ms'},
+ {k:'chain',label:'連鎖時限',          min:500,max:4000,step:100,def:1800,unit:'ms'},
+ {k:'chainw',label:'連鎖時起手倍率',   min:.3, max:1,  step:.05,def:.6, unit:'x'},
+ {k:'hs',   label:'頓幀',              min:0,  max:400,step:10, def:160,unit:'ms'},
+ {k:'slow', label:'慢動作速度',        min:.05,max:1,  step:.05,def:.25,unit:'x'},
+ {k:'slowdur',label:'慢動作長度',      min:0,  max:1500,step:50,def:550,unit:'ms'},
+ {k:'push', label:'鏡頭推近',          min:1,  max:1.8,step:.05,def:1.3,unit:'x'},
+ {k:'pitch',label:'鏡頭俯角',          min:35, max:88, step:1,  def:55, unit:'°'},
+ {k:'n',    label:'敵人數量',          min:1,  max:6,  step:1,  def:3,  unit:''},
+];
+const TOGGLES=[
+ {k:'ground',label:'地面扇形',def:1},{k:'glint',label:'刀尖閃光',def:1},{k:'beep',label:'提示音',def:1},
+ {k:'showwin',label:'顯示判定窗口',def:0},{k:'wind',label:'水平拉刀',def:1,off:'垂直舉刀'},
+];
+const PRESETS={寬鬆:{win:240,late:80,cue:320},標準:{win:140,late:40,cue:260},嚴格:{win:70,late:20,cue:220}};
+const qs=new URLSearchParams(location.search),P={};
+for(const d of DEFS){const v=parseFloat(qs.get(d.k));P[d.k]=isFinite(v)?clamp(v,d.min,d.max):d.def}
+for(const d of TOGGLES){const v=qs.get(d.k);P[d.k]=v==null?d.def:(v==='1'||v==='h')?1:0}
+function shareURL(){const u=new URLSearchParams();for(const d of DEFS)if(P[d.k]!==d.def)u.set(d.k,P[d.k]);for(const d of TOGGLES)if(P[d.k]!==d.def)u.set(d.k,P[d.k]);const s=u.toString();return location.pathname+(s?'?'+s:'')}
+function syncURL(){try{history.replaceState(null,'',shareURL())}catch(e){}}
+function buildPanel(){
+ const pn=$('panel');pn.innerHTML='';
+ for(const d of DEFS){const r=document.createElement('label');r.className='row';
+  r.innerHTML=`<span>${d.label}</span><input type="range" min="${d.min}" max="${d.max}" step="${d.step}" value="${P[d.k]}"><output>${P[d.k]}${d.unit}</output>`;
+  const inp=r.querySelector('input'),out=r.querySelector('output');
+  inp.addEventListener('input',()=>{P[d.k]=parseFloat(inp.value);out.textContent=P[d.k]+d.unit;syncURL();markPreset();if(d.k==='n')resetWave()});
+  pn.appendChild(r)}
+ const tg=$('toggles');tg.innerHTML='';
+ for(const d of TOGGLES){const b=document.createElement('button');
+  const paint=()=>{if(d.off){b.textContent=P[d.k]?d.label:d.off;b.setAttribute('aria-pressed','false')}else{b.textContent=d.label;b.setAttribute('aria-pressed',P[d.k]?'true':'false')}};
+  b.addEventListener('click',()=>{P[d.k]=P[d.k]?0:1;paint();syncURL()});paint();tg.appendChild(b)}
+ const pr=$('presets');pr.innerHTML='';
+ for(const name in PRESETS){const b=document.createElement('button');b.textContent=name;b.dataset.p=name;
+  b.addEventListener('click',()=>{Object.assign(P,PRESETS[name]);buildPanel();syncURL()});pr.appendChild(b)}
+ markPreset();
+}
+function markPreset(){for(const b of $('presets').children){const p=PRESETS[b.dataset.p];b.setAttribute('aria-pressed',Object.keys(p).every(k=>P[k]===p[k])?'true':'false')}}
+
+// ---------- 場景 ----------
+const view=$('view');
+const renderer=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=T.PCFSoftShadowMap;renderer.outputEncoding=T.sRGBEncoding;
+view.insertBefore(renderer.domElement,view.firstChild);
+const scene=new T.Scene();scene.background=new T.Color(0x14161b);
+const VH=13,cam=new T.OrthographicCamera(-10,10,VH/2,-VH/2,.1,200);
+function resize(){const w=view.clientWidth,h=view.clientHeight;renderer.setSize(w,h,false);const a=w/h;cam.left=-VH*a/2;cam.right=VH*a/2;cam.top=VH/2;cam.bottom=-VH/2;cam.updateProjectionMatrix()}
+addEventListener('resize',resize);
+scene.add(new T.HemisphereLight(0xbfd0ff,0x40352f,.5));
+const sun=new T.DirectionalLight(0xffe2b8,.8);sun.position.set(-10,18,8);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-16,right:16,top:16,bottom:-16,near:1,far:60});scene.add(sun);
+// 地面：畫格線與同心圓，移動和距離才看得出來
+const ARENA=9;
+(function(){const c=document.createElement('canvas');c.width=c.height=1024;const g=c.getContext('2d');
+ g.fillStyle='#262a33';g.fillRect(0,0,1024,1024);
+ g.strokeStyle='#30353f';g.lineWidth=2;for(let i=0;i<=16;i++){g.beginPath();g.moveTo(i*64,0);g.lineTo(i*64,1024);g.moveTo(0,i*64);g.lineTo(1024,i*64);g.stroke()}
+ g.strokeStyle='#596273';g.lineWidth=5;g.beginPath();g.arc(512,512,ARENA/12*512,0,TAU);g.stroke();
+ const tex=new T.CanvasTexture(c);tex.encoding=T.sRGBEncoding;
+ const m=new T.Mesh(new T.PlaneGeometry(24,24),new T.MeshStandardMaterial({map:tex,roughness:1}));m.rotation.x=-Math.PI/2;m.receiveShadow=true;scene.add(m)})();
+
+// ---------- 角色模型 ----------
+function mat(c,em){return new T.MeshStandardMaterial({color:c,roughness:.7,emissive:em||0,emissiveIntensity:em?1:0})}
+function mesh(g,m,x,y,z,par){const o=new T.Mesh(g,m);o.position.set(x||0,y||0,z||0);o.castShadow=true;par&&par.add(o);return o}
+// 回傳 {root, body, upper, lower, arm, blade, tip}；arm 是持刀的肩關節，刀沿 arm 的 +X 伸出
+function makeFighter(o){
+ const root=new T.Group(),body=new T.Group(),upper=new T.Group(),lower=new T.Group();root.add(body);body.add(lower);body.add(upper);
+ const s=o.size||1,bm=mat(o.color),dm=mat(o.dark);
+ mesh(new T.CylinderGeometry(.3*s,.36*s,.7*s,12),dm,0,.35*s,0,lower);
+ mesh(new T.CylinderGeometry(.44*s,.32*s,.75*s,12),bm,0,1.05*s,0,upper);
+ mesh(new T.SphereGeometry(.27*s,14,10),mat(o.skin||0xe8c9a0),0,1.68*s,0,upper);
+ if(o.hat)mesh(new T.ConeGeometry(.62*s,.3*s,18),mat(o.hat),0,1.9*s,0,upper);
+ if(o.horn){mesh(new T.ConeGeometry(.09*s,.4*s,6),mat(0xe9e2cf),.05,1.98*s,.17*s,upper);mesh(new T.ConeGeometry(.09*s,.4*s,6),mat(0xe9e2cf),.05,1.98*s,-.17*s,upper)}
+ // 肩甲與正面標記：俯視時用來看出朝向
+ mesh(new T.BoxGeometry(.3*s,.14*s,1.06*s),dm,0,1.38*s,0,upper);
+ mesh(new T.BoxGeometry(.2*s,.3*s,.3*s),mat(o.accent,o.accent),.38*s,1.15*s,0,upper);
+ const arm=new T.Group();arm.position.set(.1*s,1.2*s,-.48*s);upper.add(arm);
+ mesh(new T.BoxGeometry(.6*s,.16*s,.16*s),bm,.3*s,0,0,arm);
+ const L=o.blade,bladeM=new T.MeshStandardMaterial({color:o.steel||0xe6eef5,roughness:.25,metalness:.2,emissive:o.steel||0xe6eef5,emissiveIntensity:.35});
+ const blade=mesh(new T.BoxGeometry(L,.07,o.bladeW||.16),bladeM,.55*s+L/2,0,0,arm);
+ const tip=new T.Object3D();tip.position.set(.55*s+L,0,0);arm.add(tip);
+ return {root,body,upper,lower,arm,blade,tip,bm,dm,bladeM,s};
+}
+const face=(o,a)=>{o.rotation.y=-a}; // a 是 atan2(dz,dx)
+
+// ---------- 特效 ----------
+// 刀尖閃光貼圖：四芒星
+const starTex=(function(){const c=document.createElement('canvas');c.width=c.height=128;const g=c.getContext('2d');g.translate(64,64);
+ const rg=g.createRadialGradient(0,0,0,0,0,60);rg.addColorStop(0,'#fff');rg.addColorStop(.25,'#fffd');rg.addColorStop(1,'#fff0');g.fillStyle=rg;
+ for(let i=0;i<2;i++){g.beginPath();g.moveTo(0,-62);g.quadraticCurveTo(4,-4,62,0);g.quadraticCurveTo(4,4,0,62);g.quadraticCurveTo(-4,4,-62,0);g.quadraticCurveTo(-4,-4,0,-62);g.fill();g.rotate(Math.PI/4);g.scale(.45,.45)}
+ return new T.CanvasTexture(c)})();
+const fx=[]; // {o, t, dur, upd(o,p,dt)}，一律用真實時間，慢動作時特效不變慢
+function addFx(o,dur,upd){scene.add(o);fx.push({o,t:0,dur,upd})}
+function trail(x0,z0,x1,z1,w,col,dur){
+ const dx=x1-x0,dz=z1-z0,len=Math.hypot(dx,dz),m=new T.Mesh(new T.PlaneGeometry(len,w),new T.MeshBasicMaterial({color:col,transparent:true,blending:T.AdditiveBlending,depthTest:false,side:T.DoubleSide}));
+ m.rotation.order='YXZ';m.rotation.y=-Math.atan2(dz,dx);m.rotation.x=-Math.PI/2;m.position.set((x0+x1)/2,1.0,(z0+z1)/2);m.renderOrder=5;
+ addFx(m,dur,(o,p)=>{o.material.opacity=1-p;o.scale.y=1-p*.8});
+}
+const boxG=new T.BoxGeometry(.12,.12,.12);
+function burst(x,y,z,n,col,spd){for(let i=0;i<n;i++){const m=new T.Mesh(boxG,new T.MeshBasicMaterial({color:col,transparent:true}));m.position.set(x,y,z);
+ const a=Math.random()*TAU,s=spd*(.4+Math.random()),vy=2+Math.random()*4,v=[Math.cos(a)*s,vy,Math.sin(a)*s];
+ addFx(m,.5+Math.random()*.4,(o,p,dt)=>{v[1]-=14*dt;o.position.x+=v[0]*dt;o.position.y=Math.max(.06,o.position.y+v[1]*dt);o.position.z+=v[2]*dt;o.material.opacity=1-p;o.rotation.x+=9*dt;o.rotation.z+=7*dt})}}
+function glint(obj){const sp=new T.Sprite(new T.SpriteMaterial({map:starTex,transparent:true,depthTest:false,blending:T.AdditiveBlending}));sp.renderOrder=9;
+ addFx(sp,.22,(o,p)=>{obj.getWorldPosition(o.position);const s=(p<.3?p/.3:1-(p-.3)/.7)*3.2+.2;o.scale.set(s,s,1);o.material.rotation=p*1.2})}
+
+// ---------- 音效：全部即時合成 ----------
+let AC=null,sndOn=true;
+function ac(){if(!AC){try{AC=new (window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state==='suspended')AC.resume();return AC}
+function tone(f,dur,type,vol,f2,delay){const a=sndOn&&ac();if(!a)return;const t=a.currentTime+(delay||0),o=a.createOscillator(),g=a.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+dur);
+ g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g);g.connect(a.destination);o.start(t);o.stop(t+dur+.02)}
+function noise(dur,vol,freq,q,delay){const a=sndOn&&ac();if(!a)return;const t=a.currentTime+(delay||0),n=Math.floor(a.sampleRate*dur),b=a.createBuffer(1,n,a.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1;
+ const s=a.createBufferSource(),f=a.createBiquadFilter(),g=a.createGain();s.buffer=b;f.type='bandpass';f.frequency.value=freq;f.Q.value=q||1;g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.0001,t+dur);s.connect(f);f.connect(g);g.connect(a.destination);s.start(t)}
+const SFX={
+ cue(){tone(2400,.12,'sine',.18,3200)},
+ swing(){noise(.12,.18,1800,1.2)},
+ hit(){noise(.08,.3,900,1);tone(160,.1,'square',.12,80)},
+ issen(c){noise(.2,.55,3200,.8);tone(90,.35,'sine',.6,40);tone(1760*Math.pow(1.122,Math.min(c-1,6)),.9,'sine',.2,null,.02);tone(2640*Math.pow(1.122,Math.min(c-1,6)),.7,'sine',.1,null,.02)},
+ cut(){noise(.25,.35,500,.7);tone(70,.25,'sine',.4,35)},
+ hurt(){noise(.18,.4,300,.8);tone(120,.2,'sawtooth',.2,60)},
+ enemySwing(){noise(.16,.22,700,1)},
+};
+
+// ---------- 狀態 ----------
+const REACH=2.7,ISSEN_RANGE=3.6;
+let gt=0,hitstop=0,slowT=0,issenFreeze=false,zoom=1,trauma=0,waveT=0,chain=0,chainT=0;
+const stats={issen:0,best:0,hurt:0};
+const pl={m:makeFighter({color:0xf2ead8,dark:0xa33a2e,accent:0xff5a3c,hat:0xd9b36a,blade:1.35}),x:0,z:0,a:0,hp:5,atkT:0,atkHit:false,inv:0,kb:[0,0],dash:0};
+scene.add(pl.m.root);
+let enemies=[],attacker=null,gap=0;
+function makeEnemy(i,n){const m=makeFighter({color:0x3d2a4d,dark:0x1c1524,accent:0xff8a2a,skin:0x8fae7a,horn:true,blade:1.9,bladeW:.24,size:1.12,steel:0xdfe6ee});
+ // 地面扇形預警：底色加上隨時間長大的填色
+ const half=.75,sg=new T.CircleGeometry(REACH+.5,24,-half,half*2);
+ const base=new T.Mesh(sg,new T.MeshBasicMaterial({color:0xff3b2a,transparent:true,opacity:0,depthWrite:false}));base.rotation.x=-Math.PI/2;base.position.y=.03;
+ const fill=new T.Mesh(sg,new T.MeshBasicMaterial({color:0xff3b2a,transparent:true,opacity:0,depthWrite:false}));fill.rotation.x=-Math.PI/2;fill.position.y=.05;
+ m.root.add(base);m.root.add(fill);scene.add(m.root);
+ const ang=i/n*TAU+.6;
+ return {m,base,fill,x:Math.cos(ang)*6,z:Math.sin(ang)*6,a:ang+Math.PI,ang,dir:i%2?1:-1,hp:3,st:'circle',t:0,W:0,tHit:0,pending:false,cued:false,flinch:0,dead:false,cutT:0,uv:null};
+}
+function resetWave(){for(const e of enemies)scene.remove(e.m.root);enemies=[];const n=Math.round(P.n);for(let i=0;i<n;i++)enemies.push(makeEnemy(i,n));attacker=null;gap=1.2;waveT=0;chain=0;chainT=0;pl.hp=5;pl.x=pl.z=0;pl.atkT=0;pl.inv=0;drawHP()}
+function drawHP(){const b=$('hpBox');b.innerHTML='';for(let i=0;i<5;i++){const s=document.createElement('i');if(i>=pl.hp)s.className='off';b.appendChild(s)}}
+function banner(txt){const b=$('banner');b.textContent=txt;b.classList.remove('on');void b.offsetWidth;b.classList.add('on')}
+let timingTO=0;
+function timing(txt,ok){const t=$('timing');t.textContent=txt;t.className='on '+(ok?'ok':'bad');clearTimeout(timingTO);timingTO=setTimeout(()=>t.classList.remove('on'),700)}
+
+// ---------- 輸入 ----------
+const keys={};let stick=[0,0];
+function press(){
+ ac();
+ // 先看有沒有正在出招的敵人落在判定窗口內
+ const e=attacker;
+ if(e&&!e.dead&&(e.st==='windup'||e.st==='strike')){
+  const dt=(gt-e.tHit)*1000,d=Math.hypot(e.x-pl.x,e.z-pl.z);
+  if(pl.atkT<=0&&dt>=-P.win&&dt<=P.late&&d<ISSEN_RANGE){doIssen(e,dt);return}
+  if(Math.abs(dt)<700)timing(pl.atkT>0?'硬直中，按不出來':dt<0?`太早 ${Math.round(-dt-P.win)} ms`:`太晚 ${Math.round(dt-P.late)} ms`,false);
+ }
+ if(pl.atkT>0)return;
+ // 普通攻擊：面向最近的敵人
+ let best=null,bd=4;for(const q of enemies){if(q.dead)continue;const d=Math.hypot(q.x-pl.x,q.z-pl.z);if(d<bd){bd=d;best=q}}
+ if(best)pl.a=Math.atan2(best.z-pl.z,best.x-pl.x);
+ pl.atkT=P.lock/1000;pl.atkHit=false;SFX.swing();
+}
+function doIssen(e,dt){
+ const dx=e.x-pl.x,dz=e.z-pl.z,d=Math.hypot(dx,dz)||1,ux=dx/d,uz=dz/d,x0=pl.x,z0=pl.z;
+ chain=chainT>0?chain+1:1;chainT=P.chain/1000;stats.issen++;stats.best=Math.max(stats.best,chain);
+ // 穿過敵人，停在另一側
+ pl.x=e.x+ux*1.7;pl.z=e.z+uz*1.7;pl.a=Math.atan2(uz,ux);pl.atkT=0;pl.inv=.5;pl.dash=.5;pl.kb=[0,0];
+ trail(x0,z0,pl.x+ux*.8,pl.z+uz*.8,.9,0xffffff,.45);trail(e.x-uz*2.4,e.z+ux*2.4,e.x+uz*2.4,e.z-ux*2.4,.16,0xfff0b0,.6);
+ e.st='cut';e.cutT=.3;e.pending=false;e.cx=-uz;e.cz=ux;e.dead=true;
+ hitstop=P.hs/1000;issenFreeze=true;slowT=P.slowdur/1000;trauma=1;
+ $('flash').style.transition='none';$('flash').style.opacity=.85;requestAnimationFrame(()=>{$('flash').style.transition='opacity .25s';$('flash').style.opacity=0});
+ SFX.issen(chain);banner(chain===1?'一閃':['','','二連','三連','四連','五連','六連'][chain]+'一閃');
+ timing(`一閃　${dt<0?'提前':'延後'} ${Math.abs(Math.round(dt))} ms`,true);
+ // 連鎖：最近的下一隻立刻撲上來，起手縮短
+ let nx=null,nd=1e9;for(const q of enemies){if(q.dead)continue;const dd=Math.hypot(q.x-pl.x,q.z-pl.z);if(dd<nd){nd=dd;nx=q}}
+ attacker=nx;gap=0;if(nx){nx.st='leap';nx.t=0;nx.chained=true}
+}
+addEventListener('keydown',ev=>{if(ev.target.tagName==='INPUT')return;const k=ev.key.toLowerCase();if([' ','arrowup','arrowdown','arrowleft','arrowright'].includes(k))ev.preventDefault();
+ if(ev.repeat)return;keys[k]=1;if(k===' '||k==='j')press();if(k==='r')resetWave()});
+addEventListener('keyup',ev=>{keys[ev.key.toLowerCase()]=0});
+let stickId=null,stick0=null;
+view.addEventListener('pointerdown',ev=>{view.focus();const r=view.getBoundingClientRect();
+ if(ev.pointerType==='touch'&&ev.clientX-r.left<r.width*.4){stickId=ev.pointerId;stick0=[ev.clientX,ev.clientY];return}
+ if(ev.button===0)press()});
+addEventListener('pointermove',ev=>{if(ev.pointerId===stickId){const dx=ev.clientX-stick0[0],dy=ev.clientY-stick0[1],l=Math.hypot(dx,dy);stick=l>8?[dx/l,dy/l]:[0,0]}});
+addEventListener('pointerup',ev=>{if(ev.pointerId===stickId){stickId=null;stick=[0,0]}});
+view.addEventListener('contextmenu',ev=>ev.preventDefault());
+$('sndBtn').addEventListener('click',()=>{sndOn=!sndOn;$('sndBtn').setAttribute('aria-pressed',sndOn)});
+$('resetBtn').addEventListener('click',resetWave);
+$('copyBtn').addEventListener('click',()=>{const u=location.origin+shareURL();(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{$('copyBtn').textContent='已複製'},()=>{$('copyBtn').textContent=u});setTimeout(()=>{$('copyBtn').textContent='複製這組設定的網址'},1800)});
+
+// ---------- 更新 ----------
+function hurtPlayer(e){
+ if(pl.inv>0)return;
+ const dx=pl.x-e.x,dz=pl.z-e.z,d=Math.hypot(dx,dz)||1;pl.hp--;pl.inv=.6;pl.kb=[dx/d*9,dz/d*9];pl.atkT=0;stats.hurt++;chain=0;chainT=0;
+ hitstop=.07;issenFreeze=false;trauma=.7;SFX.hurt();drawHP();burst(pl.x,1,pl.z,10,0xff5a3c,4);
+ $('hurt').style.transition='none';$('hurt').style.opacity=.9;requestAnimationFrame(()=>{$('hurt').style.transition='opacity .4s';$('hurt').style.opacity=0});
+ if(pl.hp<=0){banner('敗');waveT=1.6}
+}
+function updPlayer(dt){
+ let mx=(keys.d||keys.arrowright?1:0)-(keys.a||keys.arrowleft?1:0)+stick[0],mz=(keys.s||keys.arrowdown?1:0)-(keys.w||keys.arrowup?1:0)+stick[1];
+ const ml=Math.hypot(mx,mz);pl.inv-=dt;pl.dash-=dt;
+ if(pl.atkT>0){
+  const T0=P.lock/1000,el=T0-pl.atkT;pl.atkT-=dt;
+  // 判定在出手後 0.07 秒
+  if(!pl.atkHit&&el>=.07){pl.atkHit=true;
+   for(const e of enemies){if(e.dead)continue;const dx=e.x-pl.x,dz=e.z-pl.z,d=Math.hypot(dx,dz);let da=Math.atan2(dz,dx)-pl.a;da=Math.atan2(Math.sin(da),Math.cos(da));
+    if(d<2.6&&Math.abs(da)<1.1){e.hp--;hitstop=Math.max(hitstop,.045);issenFreeze=false;trauma=Math.max(trauma,.3);SFX.hit();burst(e.x,1.1,e.z,5,0xffe9a8,3);
+     // 起手中的敵人是霸體，打不斷；其他狀態會晃一下
+     if(e.st!=='windup'&&e.st!=='strike'&&e.st!=='leap'){e.flinch=.25;e.x+=dx/d*.4;e.z+=dz/d*.4}
+     if(e.hp<=0){e.dead=true;e.st='cut';e.cutT=0;e.t=0;e.cx=-dz/d;e.cz=dx/d;if(attacker===e){attacker=null;gap=.8}}}}}
+ }else if(ml>.1&&pl.dash<=.3){mx/=ml;mz/=ml;pl.x+=mx*5.2*dt;pl.z+=mz*5.2*dt;pl.a=Math.atan2(mz,mx)}
+ pl.x+=pl.kb[0]*dt;pl.z+=pl.kb[1]*dt;pl.kb[0]*=Math.pow(.002,dt);pl.kb[1]*=Math.pow(.002,dt);
+ const r=Math.hypot(pl.x,pl.z);if(r>ARENA-.5){pl.x*=(ARENA-.5)/r;pl.z*=(ARENA-.5)/r}
+ // 姿勢
+ const m=pl.m;m.root.position.set(pl.x,0,pl.z);face(m.root,pl.a);
+ let armY=-.9,lean=0;
+ if(pl.atkT>0){const p=1-pl.atkT/(P.lock/1000);armY=p<.3?lerp(1.5,-1.5,eo(p/.3)):lerp(-1.5,-.9,(p-.3)/.7);lean=p<.3?-.25:lerp(-.25,0,(p-.3)/.7)}
+ else if(pl.dash>0){armY=-.25;lean=-.4*clamp(pl.dash/.5,0,1)}
+ m.arm.rotation.set(0,armY,0);m.body.rotation.z=lean;
+ m.root.visible=!(pl.inv>0&&pl.dash<=0&&Math.floor(pl.inv*20)%2);
+}
+function updEnemy(e,dt){
+ const m=e.m,dx=pl.x-e.x,dz=pl.z-e.z,d=Math.hypot(dx,dz)||1,toP=Math.atan2(dz,dx);
+ const turn=(rate)=>{let da=toP-e.a;da=Math.atan2(Math.sin(da),Math.cos(da));e.a+=clamp(da,-rate*dt,rate*dt)};
+ let armY=.5,armZ=0,lean=0,twist=0,glow=0,gOp=0,gFill=0,inWin=false;
+ e.t+=dt;
+ if(e.st==='cut'){ // 一閃後先定住，過一拍才分開
+  if(e.cutT>0){e.cutT-=dt/Math.max(ts,.001);if(e.cutT<=0){SFX.cut();burst(e.x,1.1,e.z,26,0xff8a2a,6);burst(e.x,1.1,e.z,10,0xffffff,8);trauma=Math.max(trauma,.5);e.t=0}else{armY=e.poseY;armZ=e.poseZ;glow=e.poseG}}
+  if(e.cutT<=0){const p=e.t;const sx=Math.cos(e.a),sz=Math.sin(e.a);
+   // 上半身沿斬線方向滑落，下半身倒下，之後縮小消失
+   const lx=e.cx*sx+e.cz*sz,lz=-e.cx*sz+e.cz*sx; // 世界方向轉回角色本地
+   m.upper.position.set(lx*p*1.6,-Math.min(1,p*p*4)*.7,lz*p*1.6);m.upper.rotation.z=p*2.2;m.lower.rotation.z=-Math.min(1.5,p*4);
+   const s=clamp(1.6-p*1.4,0,1);m.root.scale.setScalar(s);if(s<=0&&m.root.parent){scene.remove(m.root)}
+   armY=1.2}
+ }else if(e.flinch>0){e.flinch-=dt;lean=.35;turn(4)}
+ else if(e.st==='circle'){ // 繞著玩家等輪到自己
+  e.ang+=.3*e.dir*dt;const tx=pl.x+Math.cos(e.ang)*5.4,tz=pl.z+Math.sin(e.ang)*5.4,vx=tx-e.x,vz=tz-e.z,vl=Math.hypot(vx,vz);
+  if(vl>.1){const sp=Math.min(2.6,vl*2);e.x+=vx/vl*sp*dt;e.z+=vz/vl*sp*dt}turn(5);
+ }else if(e.st==='approach'||e.st==='leap'){
+  const sp=e.st==='leap'?15:4.6;turn(12);if(d>REACH-.6){e.x+=dx/d*sp*dt;e.z+=dz/d*sp*dt}
+  if(e.st==='leap'){lean=-.45;armY=1.4}
+  if(d<=REACH-.5||e.t>2.5){e.st='windup';e.t=0;e.W=P.windup/1000*(e.chained?P.chainw:1);e.tHit=gt+e.W;e.cued=false;e.pending=false;tone(180,e.W,'sawtooth',.05,420)}
+ }else if(e.st==='windup'||e.st==='strike'){
+  const left=e.tHit-gt,a=clamp(1-left/e.W,0,1);
+  if(left>.15)turn(6); // 出手前 0.15 秒鎖定方向
+  // 起手：水平拉刀（刀往身後水平拉開）或垂直舉刀（刀舉過頭）
+  const pull=eo(clamp(a*1.5,0,1)),shake=a>.7?Math.sin(gt*70)*.05:0;
+  if(P.wind){armY=lerp(.5,2.5,pull)+shake;twist=.7*pull}else{armZ=lerp(0,2.0,pull)+shake}
+  lean=.28*pull;glow=a*a;gOp=.16+.1*a;gFill=a;
+  inWin=left*1000<=P.win&&left*1000>=-P.late;
+  if(!e.cued&&left*1000<=P.cue){e.cued=true;if(P.glint)glint(m.tip);if(P.beep)SFX.cue()}
+  if(e.st==='windup'&&left<=.06){e.st='strike';e.t=0;SFX.enemySwing()}
+  if(e.st==='strike'){const p=clamp(e.t/.14,0,1);if(P.wind){armY=lerp(2.5,-1.3,eo(p));twist=lerp(.7,-.5,p)}else{armZ=lerp(2.0,-.45,eo(p))}lean=lerp(.28,-.4,p);
+   if(e.t<.1){e.x+=Math.cos(e.a)*7*dt;e.z+=Math.sin(e.a)*7*dt}
+   if(!e.pending&&gt>=e.tHit){e.pending=true}
+   // 擊中判定延到「擊中後仍算」的時間過了才結算，讓稍晚按也能一閃
+   if(e.pending&&gt>=e.tHit+P.late/1000){e.pending=false;e.st='recover';e.t=0;
+    let da=toP-e.a;da=Math.atan2(Math.sin(da),Math.cos(da));if(d<REACH+.4&&Math.abs(da)<.9)hurtPlayer(e)}}
+  e.poseY=armY;e.poseZ=armZ;e.poseG=glow;
+ }else if(e.st==='recover'){ // 收招硬直
+  if(P.wind){armY=-1.3;twist=-.5}else armZ=-.45;lean=-.4*clamp(1-e.t/.6,0,1);
+  if(e.t>.75){e.st='circle';e.chained=false;e.ang=Math.atan2(e.z-pl.z,e.x-pl.x);if(attacker===e){attacker=null;gap=.7}}
+ }
+ const r=Math.hypot(e.x,e.z);if(r>ARENA){e.x*=ARENA/r;e.z*=ARENA/r}
+ m.root.position.set(e.x,0,e.z);face(m.root,e.a);
+ m.arm.rotation.set(0,armY,armZ);m.body.rotation.z=lean;m.upper.rotation.y=twist;
+ m.bm.emissive.setRGB(glow*.9,glow*.12,glow*.05);m.bm.emissiveIntensity=1;m.bladeM.emissiveIntensity=.35+glow*.9;
+ const on=P.ground&&gOp>0;e.base.material.opacity=on?gOp:0;e.fill.material.opacity=on?.3:0;e.fill.scale.setScalar(Math.max(.001,gFill));
+ e.fill.material.color.setHex(P.showwin&&inWin?0xffe680:0xff3b2a);if(P.showwin&&inWin&&on)e.fill.material.opacity=.7;
+}
+let ts=1;
+function step(rdt){
+ // 真實時間的東西：特效、鏡頭、頓幀、慢動作
+ for(let i=fx.length-1;i>=0;i--){const f=fx[i];f.t+=rdt;const p=f.t/f.dur;if(p>=1){scene.remove(f.o);f.o.material&&f.o.material.dispose();fx.splice(i,1)}else f.upd(f.o,p,rdt)}
+ let frozen=false;if(hitstop>0){hitstop-=rdt;frozen=true}else if(slowT>0)slowT-=rdt;
+ ts=frozen?0:slowT>0?lerp(1,P.slow,clamp(slowT/(P.slowdur/1000*.35+.001),0,1)):1;
+ const dt=rdt*ts;
+ if(!frozen){gt+=dt;
+  if(pl.hp>0)updPlayer(dt);
+  // 導演：一次只讓一隻出招
+  const alive=enemies.filter(e=>!e.dead);
+  if(!attacker&&alive.length&&pl.hp>0){gap-=dt;if(gap<=0){let b=null,bd=1e9;for(const e of alive){if(e.st!=='circle')continue;const d=Math.hypot(e.x-pl.x,e.z-pl.z);if(d<bd){bd=d;b=e}}if(b){attacker=b;b.st='approach';b.t=0}}}
+  for(const e of enemies)updEnemy(e,dt);
+  // 玩家與敵人不重疊（敵人讓開）
+  for(const e of alive){const dx=e.x-pl.x,dz=e.z-pl.z,d=Math.hypot(dx,dz)||1;if(d<1.5){e.x=pl.x+dx/d*1.5;e.z=pl.z+dz/d*1.5}}
+  // 敵人彼此推開
+  for(let i=0;i<alive.length;i++)for(let j=i+1;j<alive.length;j++){const a=alive[i],b=alive[j],dx=b.x-a.x,dz=b.z-a.z,d=Math.hypot(dx,dz)||1;if(d<1.5){const p=(1.5-d)/2;a.x-=dx/d*p;a.z-=dz/d*p;b.x+=dx/d*p;b.z+=dz/d*p}}
+  if(chainT>0){chainT-=dt;if(chainT<=0)chain=0}
+  if(!alive.length&&waveT<=0&&pl.hp>0){waveT=1.8;if(chain>=enemies.length&&enemies.length>1)setTimeout(()=>banner('全數一閃'),700)}
+ }
+ if(waveT>0){waveT-=rdt;if(waveT<=0)resetWave()}
+ // 鏡頭：跟隨、俯角、推近、震動
+ const zt=(slowT>0||(frozen&&issenFreeze))?P.push:1;zoom=lerp(zoom,zt,1-Math.exp(-(zt>zoom?20:4)*rdt));cam.zoom=zoom;cam.updateProjectionMatrix();
+ trauma=Math.max(0,trauma-rdt*2.2);const sh=trauma*trauma*.35,pr=P.pitch*Math.PI/180;
+ camT.x=lerp(camT.x,pl.x*.6,1-Math.exp(-8*rdt));camT.z=lerp(camT.z,pl.z*.6,1-Math.exp(-8*rdt));
+ const cx=camT.x+(Math.random()-.5)*sh,cz=camT.z+(Math.random()-.5)*sh;
+ cam.position.set(cx,Math.sin(pr)*40,cz+Math.cos(pr)*40);cam.lookAt(cx,0,cz);
+ // 畫面濾鏡：一閃定格時黑白高對比，慢動作時降飽和
+ const f=frozen&&issenFreeze?'grayscale(1) contrast(1.6) brightness(1.1)':slowT>0?'saturate(.55) contrast(1.12)':'';
+ if(f!==curF){curF=f;renderer.domElement.style.filter=f}
+ // 介面
+ $('stat').textContent=`一閃 ${stats.issen}　最高連鎖 ${stats.best}　被擊中 ${stats.hurt}`;
+ $('chainBox').style.opacity=chainT>0&&enemies.some(e=>!e.dead)?1:0;$('chainFill').style.width=clamp(chainT/(P.chain/1000),0,1)*100+'%';
+}
+const camT={x:0,z:0};let curF='';
+let last=0;
+function frame(t){requestAnimationFrame(frame);const rdt=Math.min(.05,(t-last)/1000||0);last=t;if(!window.__manual){step(rdt);renderer.render(scene,cam)}}
+buildPanel();resize();resetWave();drawHP();
+// 給無頭瀏覽器測試用
+window.__issen={P,pl,stats,step,press,render:()=>renderer.render(scene,cam),get enemies(){return enemies},get attacker(){return attacker},get gt(){return gt},get chain(){return chain}};
+requestAnimationFrame(frame);
+</script>
+</body></html>

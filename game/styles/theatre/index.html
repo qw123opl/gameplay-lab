@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>彩影戲臺 · 近戰試演</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+
+<style>
+/* 版面：標題、遊戲畫面（內含血條與觸控按鍵）、操作說明、可調項目 */
+:root{
+ --bg:#17161b;--panel:#211f27;--line:#36333f;--fg:#ebe5d6;--muted:#a7a1b0;--accent:#cfa64e;--hp:#e0463a;
+ --display:"Noto Serif TC","Songti TC","PMingLiU",serif;--body:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+ color-scheme:dark;
+}
+html,body{background:var(--bg);color:var(--fg)}
+body{font-family:var(--body);font-size:15px;line-height:1.65;margin:0}
+.wrap{max-width:1280px;margin:0 auto;padding-block:16px 60px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:16px}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(24px,4vw,34px);margin:0;letter-spacing:.04em}
+h2{font-family:var(--display);font-weight:900;font-size:20px;margin:0}
+h3{font-size:16px;margin:0}p{margin:0}
+.lede{color:var(--muted);max-width:68ch}.lede b{color:var(--fg)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer}
+button:hover{border-color:var(--accent)}button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+button[aria-pressed="true"]{background:var(--accent);color:#1a160c;border-color:var(--accent);font-weight:700}
+kbd{font-family:ui-monospace,monospace;font-size:12px;background:var(--panel);border:1px solid var(--line);border-radius:4px;padding:0 5px}
+.note{color:var(--muted);font-size:13px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;align-items:start}
+@media (max-width:980px){.stage{grid-template-columns:minmax(0,1fr)}}
+#view{position:relative;width:100%;max-width:960px;aspect-ratio:16/10;border-radius:6px;overflow:hidden;background:#000;touch-action:none;outline:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+@media (max-width:640px) and (orientation:portrait){#view{aspect-ratio:4/5}}
+#view canvas{display:block;width:100%;height:100%}
+/* 畫面內的資訊：血條、擊倒數、提示字 */
+#hud{position:absolute;left:10px;top:10px;display:flex;flex-direction:column;gap:4px;pointer-events:none;font-size:12px;text-shadow:0 1px 2px #000}
+#hpBox{width:min(40vw,200px);height:12px;background:#0009;border:1px solid #000;border-radius:3px;overflow:hidden}
+#hpFill{height:100%;width:100%;background:var(--hp);transition:width .12s}
+#fps{position:absolute;right:10px;top:8px;font:12px ui-monospace,monospace;color:#fffb;pointer-events:none;text-shadow:0 1px 2px #000}
+#banner{position:absolute;left:0;right:0;top:16%;text-align:center;font-family:var(--display);font-weight:900;font-size:clamp(22px,5vw,40px);letter-spacing:.2em;color:#fff;text-shadow:0 2px 0 #000,0 0 18px #000;opacity:0;pointer-events:none}
+#banner.on{animation:ban .9s ease-out}
+@keyframes ban{0%{opacity:0;transform:scale(1.5)}12%{opacity:1;transform:scale(1)}70%{opacity:1}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){#banner.on{animation:ban .9s steps(1)}}
+/* 觸控按鍵：左十字方向鍵，右攻擊與閃避 */
+#touch{position:absolute;inset:0;display:none;pointer-events:none}
+#touch.on{display:block}
+#pad{position:absolute;left:14px;bottom:14px;width:136px;height:136px;border-radius:50%;background:#0005;border:1px solid #fff3;pointer-events:auto;touch-action:none}
+#pad::before,#pad::after{content:"";position:absolute;background:#fff3;border-radius:6px}
+#pad::before{left:50%;top:12px;bottom:12px;width:40px;margin-left:-20px}
+#pad::after{top:50%;left:12px;right:12px;height:40px;margin-top:-20px}
+#nub{position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px;border-radius:50%;background:#fff9;z-index:1}
+.tb{position:absolute;border-radius:50%;border:2px solid #fff6;background:#0006;color:#fff;font-weight:700;pointer-events:auto;touch-action:none;display:grid;place-items:center;padding:0}
+.tb.down{background:#fff5}
+#bAtk{right:16px;bottom:22px;width:88px;height:88px;font-size:18px}
+#bDodge{right:112px;bottom:14px;width:66px;height:66px;font-size:15px}
+#bSk0{right:110px;bottom:88px;width:60px;height:60px;font-size:13px;border-color:#8fe8ffaa}
+#bSk1{right:34px;bottom:120px;width:60px;height:60px;font-size:13px;border-color:#8fe8ffaa}
+#bUlt{right:98px;bottom:156px;width:58px;height:58px;font-size:12px;border-color:#ffd76a;color:#ffe9a8}
+.tb.cd{opacity:.4}
+#qiBox{width:min(30vw,150px);height:6px;background:#0009;border:1px solid #000;border-radius:3px;overflow:hidden}
+#qiFill{height:100%;width:0;background:#e2b24c}
+#qiBox.full #qiFill{background:#fff2b0;box-shadow:0 0 8px #ffd76a}
+aside,.box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+ul{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px}
+section{display:flex;flex-direction:column;gap:12px}
+/* 刺客實驗面板 */
+#ninLab{display:none;margin-top:10px}#ninLab.on{display:flex}
+.sl{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:4px 18px}
+.sl label{display:grid;grid-template-columns:9.5em minmax(0,1fr) 3.4em;gap:8px;align-items:center;font-size:13px}
+.sl input{width:100%;accent-color:var(--accent)}.sl output{font:12px ui-monospace,monospace;color:var(--accent);text-align:right}
+/* 殺機倒數：畫面下方中央的大數字和縮短的橫條 */
+#edgeBox{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);display:none;flex-direction:column;align-items:center;gap:4px;pointer-events:none;text-shadow:0 2px 0 #000,0 0 14px #000}
+#edgeBox.on{display:flex}#edgeBox b{font-family:var(--display);font-weight:900;font-size:clamp(15px,2.6vw,22px);letter-spacing:.3em;color:#ff5a5a}
+#edgeNum{font:900 clamp(34px,7vw,60px)/1 ui-monospace,monospace;color:#fff;font-variant-numeric:tabular-nums}
+#edgeBar{width:min(46vw,300px);height:8px;background:#000a;border:1px solid #000;border-radius:4px;overflow:hidden}#edgeFill{height:100%;width:100%;background:#ff3a3a;box-shadow:0 0 10px #ff3a3a}
+#ninHud{font-weight:700}
+/* 翻滾充能格：滿格是亮菱形，充能中的那格由下往上填 */
+#dashPips{display:none;gap:7px;align-items:center;margin-top:2px}#dashPips.on{display:flex}
+#dashPips i{width:15px;height:15px;transform:rotate(45deg);border:2px solid #000;background:linear-gradient(to top right,#8fe8ff var(--f,0%),#0009 var(--f,0%));box-shadow:0 0 0 1px #8fe8ff88}
+#dashPips i.full{background:#8fe8ff;box-shadow:0 0 8px #8fe8ff}#dashPips.empty i{box-shadow:0 0 0 2px #ff5a5a}
+table{border-collapse:collapse;font-size:14px;width:100%}td{padding:3px 0;vertical-align:top}td:first-child{white-space:nowrap;padding-right:12px;color:var(--accent)}
+:root{--bg:#171725;--panel:#282239;--line:#50405a;--fg:#ffebc8;--muted:#ccb6b2;--accent:#f8b35e;}
+header a{align-self:flex-start;font-size:13px;text-underline-offset:4px} header{border-bottom:1px solid var(--line);padding-bottom:14px} #view{outline:1px solid var(--line)} #hud,#fps{color:#fff3df}
+</style></head><body>
+<div class="wrap">
+<header style="display:flex;flex-direction:column;gap:6px">
+ <a href="../" style="color:inherit">← 選擇風格</a><h1>彩影戲臺</h1>
+ <p class="lede">皮影武生踏上織錦戲臺，雙袖翻轉、彩刃交錯，迎戰獅面石魈。</p>
+</header>
+<div class="stage">
+ <div>
+  <div id="view" tabindex="0" aria-label="遊戲畫面">
+   <div id="hud"><div id="hpBox" role="img" aria-label="生命"><div id="hpFill"></div></div><div id="qiBox" role="img" aria-label="奧義氣條"><div id="qiFill"></div></div><div id="kills">擊倒 0</div><div id="skill"></div><div id="ninHud"></div><div id="dashPips" role="img" aria-label="翻滾次數"></div></div>
+   <div id="fps"></div><div id="edgeBox" aria-live="off"><b>殺機</b><div id="edgeNum">3.0</div><div id="edgeBar"><div id="edgeFill"></div></div></div><div id="banner" aria-live="polite"></div>
+   <div id="touch"><div id="pad" aria-label="方向鍵"><div id="nub"></div></div><button class="tb" id="bUlt" aria-label="奧義"></button><button class="tb" id="bSk0" aria-label="技能一"></button><button class="tb" id="bSk1" aria-label="技能二"></button><button class="tb" id="bDodge" aria-label="閃避">閃避</button><button class="tb" id="bAtk" aria-label="攻擊">攻擊</button></div>
+  </div>
+  <div class="bar" style="margin-top:8px"><button id="touchBtn" aria-pressed="false">觸控按鍵</button><button id="sndBtn" aria-pressed="true">音效</button><button id="qBtn" aria-pressed="false">省電畫質</button><button id="heroBtn">換角色</button></div>
+  <div class="box" id="ninLab">
+   <h2>刺客實驗：快與險</h2>
+   <p class="note">險境是<b>完美閃避</b>：觸發時<b>刷新影襲</b>並進入「殺機」，畫面變紅，幾秒內每一刀都算背刺。<kbd>T</kbd> 開關險境（關掉當對照組），<kbd>G</kbd> 切換殘影。</p>
+   <div class="bar" id="riskBar" role="group" aria-label="險境機制"></div>
+   <p class="note" id="riskDesc"></p>
+   <h3>快</h3><div class="bar" id="presetBar" role="group" aria-label="速度預設"></div><div class="sl" id="slFast"></div>
+   <h3>險</h3><div class="bar" id="planBar" role="group" aria-label="完美閃避方案"></div><p class="note" id="planDesc"></p><div class="sl" id="slRisk"></div>
+   <div class="bar"><button id="ghostBtn">技能殘影</button><button id="markBtn">敵人背部標記</button><button id="tuneCopy">複製目前設定的網址</button><button id="tuneReset">還原預設</button></div>
+   <p class="note" id="tuneOut" aria-live="polite"></p>
+  </div>
+ </div>
+ <aside>
+  <div id="kit" style="display:flex;flex-direction:column;gap:6px" aria-live="polite"></div>
+  <h2 style="margin-top:6px">操作</h2>
+  <table>
+   <tr><td>移動</td><td><kbd>WASD</kbd> 或方向鍵；手機用左下方向鍵</td></tr>
+   <tr><td>攻擊</td><td><kbd>Space</kbd>、<kbd>J</kbd> 或滑鼠左鍵。連按三下，第三下是重擊</td></tr>
+   <tr><td>蓄力</td><td>按住攻擊鍵，聽到提示音後放開。蓄越久越重</td></tr>
+   <tr><td>閃避</td><td><kbd>Shift</kbd>、<kbd>K</kbd> 或滑鼠右鍵。翻滾中有無敵時間</td></tr>
+   <tr><td>技能一</td><td><kbd>E</kbd> 或 <kbd>L</kbd></td></tr>
+   <tr><td>技能二</td><td><kbd>Q</kbd> 或 <kbd>I</kbd></td></tr>
+   <tr><td>奧義</td><td><kbd>R</kbd> 或 <kbd>O</kbd>。打中敵人會累積金色氣條，滿了才能放</td></tr>
+   <tr><td>其他</td><td><kbd>1</kbd>–<kbd>0</kbd> 換外觀，<kbd>H</kbd> 換角色，<kbd>M</kbd> 音效；刺客另有 <kbd>T</kbd> 換險境、<kbd>G</kbd> 殘影</td></tr>
+  </table>
+  <h2 style="margin-top:6px">請你注意感受的地方</h2>
+  <ul>
+   <li>輕擊和重擊的<b>落差</b>夠不夠大：頓幀長短、鏡頭震動、聲音、敵人飛多遠。</li>
+   <li>敵人亮紅光是要衝撞。這時用<b>重擊可以打斷</b>，或在撞到的瞬間翻滾會觸發<b>完美閃避</b>。</li>
+   <li>敵人頭上米色那條是韌性。打空之前輕擊只會讓牠晃一下，打空後會被挑飛、傷害加成。</li>
+   <li>體型大的那隻是精英，血和韌性都比較厚。</li>
+  </ul>
+  <div id="info" class="note" aria-live="polite"></div>
+ </aside>
+</div>
+<div class="bar" id="lookBar" role="group" aria-label="切換外觀"></div>
+<section>
+ <h2>目前的狀態，照實說</h2>
+ <div class="cols">
+  <div class="box"><h3>已經做進來的</h3><ul>
+   <li>前搖、判定、後搖三段時序，後搖可以被下一招或閃避取消。</li>
+   <li>輸入緩衝 0.32 秒，連按不會吃招。</li>
+   <li>攻擊者和被打的敵人各自頓幀，沒被打到的敵人照常動。</li>
+   <li>鏡頭震動、沿受力方向的踢擊、重擊瞬間的微縮放、擊殺慢動作。</li>
+   <li>身體動態：蓄力下壓後仰、出刀伸展前傾、收招回彈、受擊後仰。</li>
+   <li>音效全部即時合成，沒有外部音檔。</li></ul></div>
+  <div class="box"><h3>還沒驗證或還沒做的</h3><ul>
+   <li><b>實機手機的幀率我量不到</b>，只在無頭瀏覽器跑過。手機預設開省電畫質（關泛光、降解析度），卡的話請告訴我機型。</li>
+   <li>像素外觀在鏡頭移動時可能會有閃爍，還沒做像素對齊。</li>
+   <li>敵人只有一種攻擊（衝撞），沒有遠程或連段。</li>
+   <li>數值都是起始值，沒有人實際玩過調校。</li>
+   <li>四個角色的招式和數值是第一版設計，彼此的強弱平衡還沒調。</li>
+   <li>角色模型是基本幾何體拼的，比參考圖樸素很多。</li></ul></div>
+ </div>
+</section>
+</div>
+<script src="../vendor/three.min.js"></script>
+<script src="../vendor/CopyShader.js"></script>
+<script src="../vendor/LuminosityHighPassShader.js"></script>
+<script src="../vendor/EffectComposer.js"></script>
+<script src="../vendor/RenderPass.js"></script>
+<script src="../vendor/ShaderPass.js"></script>
+<script src="../vendor/UnrealBloomPass.js"></script>
+<script src="../shared/game.js"></script>
+<script src="../shared/workshop.js"></script>
+<script src="art.js"></script>
+<script src="../shared/capture.js"></script>
+</body></html>

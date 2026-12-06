@@ -1,0 +1,145 @@
+{
+  "status": "passed",
+  "cases": 8,
+  "captures": 224,
+  "checks": 656,
+  "changedPixels": 0,
+  "rows": [
+    {
+      "run": "run-1",
+      "model": "original",
+      "quality": "normal",
+      "sourceCommit": "8f45ba84e0ce17a51b1057844674dd6d8e261ffb",
+      "sourceFiles": 53,
+      "allSourceHashesMatch": true,
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "traceSha256": "a2cc5a3c2d74e0d100bd656318096c6ddd33285fba3b1a4592b7ef1726e4dd62",
+      "inputSha256": "56fa5095a612fefbe0cd1360b18a2397bc9009044bc9d67958226256c50971f9"
+    },
+    {
+      "run": "run-1",
+      "model": "original",
+      "quality": "low",
+      "sourceCommit": "8f45ba84e0ce17a51b1057844674dd6d8e261ffb",
+      "sourceFiles": 53,
+      "allSourceHashesMatch": true,
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "traceSha256": "a2cc5a3c2d74e0d100bd656318096c6ddd33285fba3b1a4592b7ef1726e4dd62",
+      "inputSha256": "56fa5095a612fefbe0cd1360b18a2397bc9009044bc9d67958226256c50971f9"
+    },
+    {
+      "run": "run-1",
+      "model": "inkhat",
+      "quality": "normal",
+      "sourceCommit": "8f45ba84e0ce17a51b1057844674dd6d8e261ffb",
+      "sourceFiles": 53,
+      "allSourceHashesMatch": true,
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "traceSha256": "3592d6d67d38a8d7491443b0d371ecb27a46b3f29951d134f9c4e3e7ccab68a9",
+      "inputSha256": "56fa5095a612fefbe0cd1360b18a2397bc9009044bc9d67958226256c50971f9"
+    },
+    {
+      "run": "run-1",
+      "model": "inkhat",
+      "quality": "low",
+      "sourceCommit": "8f45ba84e0ce17a51b1057844674dd6d8e261ffb",
+      "sourceFiles": 53,
+      "allSourceHashesMatch": true,
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "traceSha256": "3592d6d67d38a8d7491443b0d371ecb27a46b3f29951d134f9c4e3e7ccab68a9",
+      "inputSha256": "56fa5095a612fefbe0cd1360b18a2397bc9009044bc9d67958226256c50971f9"
+    },
+    {
+      "run": "run-2",
+      "model": "original",
+      "quality": "normal",
+      "sourceCommit": "8f45ba84e0ce17a51b1057844674dd6d8e261ffb",
+      "sourceFiles": 53,
+      "allSourceHashesMatch": true,
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "traceSha256": "a2cc5a3c2d74e0d100bd656318096c6ddd33285fba3b1a4592b7ef1726e4dd62",
+      "inputSha256": "56fa5095a612fefbe0cd1360b18a2397bc9009044bc9d67958226256c50971f9"
+    },
+    {
+      "run": "run-2",
+      "model": "original",
+      "quality": "low",
+      "sourceCommit": "8f45ba84e0ce17a51b1057844674dd6d8e261ffb",
+      "sourceFiles": 53,
+      "allSourceHashesMatch": true,
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "traceSha256": "a2cc5a3c2d74e0d100bd656318096c6ddd33285fba3b1a4592b7ef1726e4dd62",
+      "inputSha256": "56fa5095a612fefbe0cd1360b18a2397bc9009044bc9d67958226256c50971f9"
+    },
+    {
+      "run": "run-2",
+      "model": "inkhat",
+      "quality": "normal",
+      "sourceCommit": "8f45ba84e0ce17a51b1057844674dd6d8e261ffb",
+      "sourceFiles": 53,
+      "allSourceHashesMatch": true,
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "traceSha256": "3592d6d67d38a8d7491443b0d371ecb27a46b3f29951d134f9c4e3e7ccab68a9",
+      "inputSha256": "56fa5095a612fefbe0cd1360b18a2397bc9009044bc9d67958226256c50971f9"
+    },
+    {
+      "run": "run-2",
+      "model": "inkhat",
+      "quality": "low",
+      "sourceCommit": "8f45ba84e0ce17a51b1057844674dd6d8e261ffb",
+      "sourceFiles": 53,
+      "allSourceHashesMatch": true,
+      "checks": {
+        "passed": 82,
+        "total": 82,
+        "failed": 0
+      },
+      "captures": 28,
+      "changedPixels": 0,
+      "traceSha256": "3592d6d67d38a8d7491443b0d371ecb27a46b3f29951d134f9c4e3e7ccab68a9",
+      "inputSha256": "56fa5095a612fefbe0cd1360b18a2397bc9009044bc9d67958226256c50971f9"
+    }
+  ]
+}

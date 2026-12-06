@@ -1,0 +1,22 @@
+{
+  "source": "game/styles/blender/assets/assassin_inkhat.glb",
+  "source_sha256": "d060e62090a5d084ab99d0bc5a44d4a99da5b839c8551a2c00142a1219314a4a",
+  "blender": "5.3.0",
+  "pose": "idle frame 0",
+  "atlas": "docs/assassin-art/styles/blender/toon-light/inkhat-albedo.png",
+  "atlas_sha256": "b991826ca7981c58e7f85dd4ff0e762180ccbeeae1a5a232ffb29e10997d6915",
+  "lighting": "neutral studio; original materials; not game lighting",
+  "orthographic_scale": 3.510155200958252,
+  "source_bounds_z": [
+    -1.0,
+    2.0790834426879883
+  ],
+  "camera_pitch_degrees": [
+    0,
+    0,
+    45
+  ],
+  "background_process": true,
+  "cpu_threads": 2,
+  "modified_source": false
+}

@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "variant": "original",
+      "x": 1.3274664286857996,
+      "smoke": true,
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshStandardMaterial",
+        "MeshStandardMaterial",
+        "MeshStandardMaterial"
+      ],
+      "offline": true
+    },
+    {
+      "variant": "v2",
+      "x": 1.3274664286857996,
+      "smoke": true,
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshStandardMaterial",
+        "MeshStandardMaterial",
+        "MeshStandardMaterial"
+      ],
+      "offline": true
+    },
+    {
+      "variant": "v3",
+      "x": 1.3274664286857996,
+      "smoke": true,
+      "materials": [
+        "MeshStandardMaterial",
+        "MeshStandardMaterial",
+        "MeshStandardMaterial",
+        "MeshStandardMaterial"
+      ],
+      "offline": true
+    },
+    {
+      "variant": "baked",
+      "x": 1.3274664286857996,
+      "smoke": true,
+      "materials": [
+        "MeshBasicMaterial",
+        "MeshBasicMaterial",
+        "MeshBasicMaterial",
+        "MeshBasicMaterial"
+      ],
+      "offline": true
+    }
+  ],
+  "retiredModelRejected": true,
+  "mobile": {
+    "viewport": [
+      390,
+      844
+    ],
+    "touchAttack": true
+  },
+  "errors": []
+}

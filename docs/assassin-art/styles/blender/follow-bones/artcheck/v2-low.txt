@@ -1,0 +1,29 @@
+
+== show：標準畫面：給 HAO 挑風格用的對照圖，加上不分風格都要守的可讀性底線 ==
+· show-arena　標準場面（一般／殺機）
+    [通過] hero >= 1.6　實測 6.401　主角對背景的對比
+    [通過] heroRage >= 1.45　實測 5.422
+    [通過] heroCover between [0.3,1.2]　實測 0.637　主角在畫面上的大小不能差太多（攻擊距離是世界單位）
+    [通過] tele >= 1.8　實測 5.686　敵人預警要看得到
+    [通過] teleRage >= 1.6　實測 4.603
+· show-hero　八方向
+    [通過] minContrast >= 1.6　實測 6.058
+    [通過] minH between [65,125]　實測 96
+    [通過] maxH between [65,125]　實測 116
+· show-light　輕擊一空揮
+    [通過] peakInActive == 1　實測 1　最大的一格在判定時間內
+    [通過] peakCover >= 0.5　實測 0.549
+· show-light-hit　輕擊一打中
+    （只量測，沒有門檻）{"atk":{"f0":0,"su":0.05865,"ac":0.14,"rc":0.09350000000000001,"name":"light"},"peakFrame":23,"peakArea":1473,"peakCover":0.256,"peakRed":0,"peakWhite":0.075,"peakGold":0,"peakLumP90":0.5214,"peakContrast":1.665,"peakW":111,"peakH":82,"firstFrame":4,"lastFrame":24,"lifeFrames":21,"series":[0,0,0,0,1338,1408,1357,1324,1231,1374,1300,1093,1191,1138,1080,809,351,306,501,645,878,1202,1444,1473,1234,0,0,0,0,0,0,0,0,0,0,0],"activeFrom":4,"activeTo":12,"peakInActive":0,"tailFrames":12,"info":{"calls":36,"tris":26186,"geos":64,"texs":22}}
+· show-finisher　第四段收尾
+    （只量測，沒有門檻）{"atk":{"f0":0,"su":0.1173,"ac":0.07,"rc":0.165,"name":"finisher"},"peakFrame":8,"peakArea":1946,"peakCover":0.338,"peakRed":0.134,"peakWhite":0.038,"peakGold":0,"peakLumP90":0.2341,"peakContrast":6.126,"peakW":134,"peakH":104,"firstFrame":6,"lastFrame":25,"lifeFrames":18,"series":[0,0,0,0,0,0,1498,1658,1946,1542,1046,705,526,345,60,0,670,1129,1235,1315,1328,1235,784,549,401,687,0,0,0,0,0,0,0,0,0,0],"activeFrom":7,"activeTo":11,"peakInActive":1,"tailFrames":14,"info":{"calls":37,"tris":26274,"geos":64,"texs":22}}
+· show-shadow　影襲
+    （只量測，沒有門檻）{"atk":{"f0":0,"su":0.034499999999999996,"ac":0.06,"rc":0.14300000000000002,"name":"backstab"},"peakFrame":2,"peakArea":15695,"peakCover":2.725,"peakRed":0.138,"peakWhite":0.039,"peakGold":0.001,"peakLumP90":0.6825,"peakContrast":2.752,"peakW":385,"peakH":170,"firstFrame":0,"lastFrame":16,"lifeFrames":17,"series":[9591,11136,15695,10444,10449,10018,9502,9281,8986,8941,8850,8731,8525,8745,9185,7624,4253,1206,1235,1121,714,456,295,218,148,104,0,0,0,0,0,0,0,0,0,0,0,0,0,3],"activeFrom":2,"activeTo":6,"peakInActive":1,"tailFrames":10,"info":{"calls":42,"tris":26220,"geos":71,"texs":25}}
+· show-smoke　煙幕
+    （只量測，沒有門檻）{"atk":null,"peakFrame":29,"peakArea":383017,"peakCover":66.496,"peakRed":0,"peakWhite":0.097,"peakGold":0,"peakLumP90":0.5609,"peakContrast":2.728,"peakW":899,"peakH":563,"firstFrame":2,"lastFrame":59,"lifeFrames":58,"series":[6442,20097,40617,69325,102960,138317,174111,205581,234501,262618,285153,303729,319182,333019,345001,353856,361041,367403,373641,377443,378340,379238,380046,380799,381511,382137,382646,382961,382938,383017,382953,382639,382213,381715,381100,380547,379730,378885,377902,376523,375145,373789,373490,373386,373292,373197,373000,372738,372416,371851,371441,370822,369979,369019
+· show-ult　千里不留行
+    （只量測，沒有門檻）{"atk":{"f0":1,"su":0.0138,"ac":0.05,"rc":0.05500000000000001,"name":"chainhit"},"peakFrame":21,"peakArea":9764,"peakCover":1.695,"peakRed":0.028,"peakWhite":0,"peakGold":0,"peakLumP90":0.1551,"peakContrast":1.598,"peakW":213,"peakH":178,"firstFrame":1,"lastFrame":49,"lifeFrames":49,"series":[0,1630,2355,3490,3766,3477,3901,4073,4068,4234,4195,4206,4176,4145,3965,3576,3090,2609,2361,7951,8882,9764,8172,6502,6782,6777,6707,6982,7198,7176,7021,6953,6993,6842,6514,6169,5713,7903,7985,7679,6307,5113,5169,3888,2902,2798,2706,2593,2731,1320,828,661,425,61,57,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+· show-perf　繪製量（資訊用，實機幀率要另外試玩）
+    （只量測，沒有門檻）{"msPerFrameSoftware":0.3,"calls":107,"tris":34848,"geos":81,"texs":30}
+
+結果：不通過 0 項，待審 0 項。報告與截圖在 ../../../../../../tmp/assassin-follow-v2-artcheck

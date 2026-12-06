@@ -1,0 +1,29 @@
+{
+  "tool": "image_gen.imagegen (built-in)",
+  "prompt": "Use case: precise-object-edit. Asset type: 1024x1024 game character UV albedo texture, edit the supplied texture atlas in place. Change ONLY the five large light warm grey fan-shaped bamboo hat UV islands (lower left area, bottom middle-left, and small fan near x=505 y=485). Repaint the broad fan surfaces deep charcoal ink black, roughly sRGB #202a2b with very subtle hand-painted bamboo grain #303c3c. Keep thin subdued grey bamboo weaving lines at the outer curved brim edges (#758079) and a few fine radial bamboo ribs. No lighting baked in, no metallic glints, no yellow, no plastic shine. Preserve EXACT atlas placement, silhouettes, all seams, resolution, all non-hat clothing/red/steel areas, and every small island. Do not rearrange, rotate, stretch, add objects or text. Output one square 1024x1024 albedo map.",
+  "source": "game/styles/blender/assets/assassin_v3.glb embedded c1-albedo JPEG",
+  "sourceSha256": "36303520130ea654f78628c3156d2af877471de7007e6afabf19e021a1071961",
+  "raw": "inkhat-generated-raw.png",
+  "rawSha256": "0ec95a0a6bf36259814e36ebe4e1743f720e42565a25f399b91130365e5d70ec",
+  "rawSize": [
+    1254,
+    1254
+  ],
+  "finalSize": [
+    1024,
+    1024
+  ],
+  "transparentBackground": false,
+  "integration": "build-inkhat.cjs: UV mask, non-hat exclusion, world-space brim limit, lossless WebP",
+  "editsToSourceAssets": false,
+  "blenderImport": {
+    "version": "5.3.0",
+    "bones": 60,
+    "actions": 13,
+    "image": [
+      1024,
+      1024
+    ],
+    "passed": true
+  }
+}

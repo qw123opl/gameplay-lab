@@ -1,0 +1,39 @@
+{
+  "checks": {
+    "noWhiteRectangle": false,
+    "naturalSkin": false
+  },
+  "detail": {
+    "projectiles": [
+      {
+        "kind": "wave",
+        "visible": true
+      }
+    ],
+    "skinPixels": 70,
+    "skinSaturationMedian": 0.5573770491803278,
+    "skinSaturationP90": 0.599009900990099,
+    "skinMaterials": [
+      {
+        "name": "X1 露出前臂膚色",
+        "color": [
+          0.9215819835662842,
+          0.5647116303443909,
+          0.3185468018054962
+        ],
+        "encoding": "function(){}"
+      },
+      {
+        "name": "X1 Hand diffuse detail",
+        "color": [
+          1,
+          1,
+          1
+        ],
+        "encoding": "function(){}"
+      }
+    ]
+  },
+  "errors": [],
+  "status": "failed"
+}

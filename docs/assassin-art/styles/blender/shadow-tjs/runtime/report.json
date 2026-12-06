@@ -1,0 +1,207 @@
+{
+  "checks": [
+    {
+      "id": "active-false",
+      "pass": true,
+      "detail": {
+        "stats": {
+          "geometries": 4,
+          "textures": 1,
+          "textureBytes": 65536,
+          "activeDraws": 4,
+          "triangles": 456,
+          "reducedMotion": false,
+          "disposed": false
+        },
+        "hp": 999929.28,
+        "finite": true,
+        "shaders": 0
+      }
+    },
+    {
+      "id": "pool-stability-false",
+      "pass": true,
+      "detail": {
+        "warm": {
+          "geometries": 32,
+          "textures": 33,
+          "stats": {
+            "geometries": 4,
+            "textures": 1,
+            "textureBytes": 65536,
+            "activeDraws": 0,
+            "triangles": 0,
+            "reducedMotion": false,
+            "disposed": false
+          }
+        },
+        "final": {
+          "geometries": 32,
+          "textures": 33,
+          "stats": {
+            "geometries": 4,
+            "textures": 1,
+            "textureBytes": 65536,
+            "activeDraws": 0,
+            "triangles": 0,
+            "reducedMotion": false,
+            "disposed": false
+          }
+        },
+        "casts": 50
+      }
+    },
+    {
+      "id": "reset-reduced-false",
+      "pass": true,
+      "detail": {
+        "geometries": 4,
+        "textures": 1,
+        "textureBytes": 65536,
+        "activeDraws": 0,
+        "triangles": 0,
+        "reducedMotion": true,
+        "disposed": false
+      }
+    },
+    {
+      "id": "dispose-false",
+      "pass": true,
+      "detail": {
+        "before": {
+          "geometries": 32,
+          "textures": 33
+        },
+        "after": {
+          "geometries": 28,
+          "textures": 32
+        },
+        "stats": {
+          "geometries": 4,
+          "textures": 1,
+          "textureBytes": 65536,
+          "activeDraws": 0,
+          "triangles": 0,
+          "reducedMotion": true,
+          "disposed": true
+        }
+      }
+    },
+    {
+      "id": "active-true",
+      "pass": true,
+      "detail": {
+        "stats": {
+          "geometries": 4,
+          "textures": 1,
+          "textureBytes": 65536,
+          "activeDraws": 4,
+          "triangles": 440,
+          "reducedMotion": false,
+          "disposed": false
+        },
+        "hp": 999929.28,
+        "finite": true,
+        "shaders": 0
+      }
+    },
+    {
+      "id": "pool-stability-true",
+      "pass": true,
+      "detail": {
+        "warm": {
+          "geometries": 32,
+          "textures": 22,
+          "stats": {
+            "geometries": 4,
+            "textures": 1,
+            "textureBytes": 65536,
+            "activeDraws": 0,
+            "triangles": 0,
+            "reducedMotion": false,
+            "disposed": false
+          }
+        },
+        "final": {
+          "geometries": 32,
+          "textures": 22,
+          "stats": {
+            "geometries": 4,
+            "textures": 1,
+            "textureBytes": 65536,
+            "activeDraws": 0,
+            "triangles": 0,
+            "reducedMotion": false,
+            "disposed": false
+          }
+        },
+        "casts": 50
+      }
+    },
+    {
+      "id": "reset-reduced-true",
+      "pass": true,
+      "detail": {
+        "geometries": 4,
+        "textures": 1,
+        "textureBytes": 65536,
+        "activeDraws": 0,
+        "triangles": 0,
+        "reducedMotion": true,
+        "disposed": false
+      }
+    },
+    {
+      "id": "dispose-true",
+      "pass": true,
+      "detail": {
+        "before": {
+          "geometries": 32,
+          "textures": 22
+        },
+        "after": {
+          "geometries": 28,
+          "textures": 21
+        },
+        "stats": {
+          "geometries": 4,
+          "textures": 1,
+          "textureBytes": 65536,
+          "activeDraws": 0,
+          "triangles": 0,
+          "reducedMotion": true,
+          "disposed": true
+        }
+      }
+    },
+    {
+      "id": "mobile-touch",
+      "pass": true,
+      "detail": "390x844 Chromium touch emulation, actual tap"
+    },
+    {
+      "id": "standalone-offline",
+      "pass": true,
+      "detail": {
+        "model": "inkhat",
+        "stats": {
+          "geometries": 4,
+          "textures": 1,
+          "textureBytes": 65536,
+          "activeDraws": 4,
+          "triangles": 456,
+          "reducedMotion": false,
+          "disposed": false
+        },
+        "hp": 3129.28
+      }
+    },
+    {
+      "id": "no-errors",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "errors": [],
+  "passed": true
+}

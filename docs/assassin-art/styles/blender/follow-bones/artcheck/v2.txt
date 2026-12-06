@@ -1,0 +1,88 @@
+
+== trace：遊戲性軌跡：同樣的輸入，玩家與敵人每一格的狀態要和主遊戲完全一樣 ==
+· trace　固定輸入 2400 格（40 秒），涵蓋移動、連段、蓄力、翻滾、完美閃避、兩個技能、奧義、殺機
+    [不通過] 第一個不一致的格 == -1　實測 264　主遊戲：2.7232,7.5245,64,39.152,-,0,-0.0167,7.55,0,1.7889,0,0.882,-0.1842,95.8,idle,0,0.71,2.0922,100,idle,0,2.2069,2.0356,10.52,idle,0,2.536,7.8882,95.8,recover,0,-0.8476,1.6282,160,idle,0　這頁：2.7232,7.5245,64,39.152,-,0,0,7.55,0,1.7889,0,0.882,-0.1842,95.8,idle,0,0.71,2.0922,100,idle,0,2.2069,2.0356,10.52,idle,0,2.536,7.8882,95.8,recover,0,-0.8476,1.6282,160,idle,0
+    [通過] 擊倒數 == 12　實測 12
+    [不通過] 完美閃避次數 == 3　實測 2
+
+== controls：操作：鍵盤、滑鼠、觸控按鍵都要能用 ==
+· controls　用真的輸入事件逐一按
+    [通過] walkD == true　實測 true
+    [通過] walkS == true　實測 true
+    [通過] attackJ == true　實測 true
+    [通過] attackSpace == true　實測 true
+    [通過] charge == true　實測 true
+    [通過] dodgeShift == true　實測 true
+    [通過] dodgeK == true　實測 true
+    [通過] skill1 == true　實測 true
+    [通過] skill2 == true　實測 true
+    [通過] ult == true　實測 true
+    [通過] mouseL == true　實測 true
+    [通過] mouseR == true　實測 true
+    [通過] touchAtk == true　實測 true
+    [通過] touchDodge == true　實測 true
+    [通過] touchSk0 == true　實測 true
+    [通過] touchSk1 == true　實測 true
+    [通過] touchPad == true　實測 true
+
+== smoke：冒煙測試：亂按 20 秒不出錯、不漏資源 ==
+· bot　固定亂數的亂按機器人 1200 格
+    [通過] errors == 0　實測 0
+    [通過] geoGrowth <= 2　實測 1　暖機後幾何體數量不能越跑越多（現況 2）
+    [通過] texGrowth <= 0　實測 0
+    [通過] calls <= 580　實測 92　單格繪製呼叫上限（現況 504）
+    [通過] tris <= 40000　實測 32379　單格三角形上限（現況約 25600）
+
+== show：標準畫面：給 HAO 挑風格用的對照圖，加上不分風格都要守的可讀性底線 ==
+· show-arena　標準場面（一般／殺機）
+    [通過] hero >= 1.6　實測 6.401　主角對背景的對比
+    [通過] heroRage >= 1.45　實測 5.422
+    [通過] heroCover between [0.3,1.2]　實測 0.637　主角在畫面上的大小不能差太多（攻擊距離是世界單位）
+    [通過] tele >= 1.8　實測 5.691　敵人預警要看得到
+    [通過] teleRage >= 1.6　實測 4.604
+· show-hero　八方向
+    [通過] minContrast >= 1.6　實測 6.058
+    [通過] minH between [65,125]　實測 96
+    [通過] maxH between [65,125]　實測 116
+· show-light　輕擊一空揮
+    [通過] peakInActive == 1　實測 1　最大的一格在判定時間內
+    [通過] peakCover >= 0.5　實測 0.562
+· show-light-hit　輕擊一打中
+    （只量測，沒有門檻）{"atk":{"f0":0,"su":0.05865,"ac":0.14,"rc":0.09350000000000001,"name":"light"},"peakFrame":6,"peakArea":1600,"peakCover":0.278,"peakRed":0.058,"peakWhite":0.004,"peakGold":0,"peakLumP90":0.2395,"peakContrast":3.316,"peakW":154,"peakH":91,"firstFrame":4,"lastFrame":24,"lifeFrames":21,"series":[0,0,0,0,1423,1534,1600,1479,1383,1518,1471,1255,1332,1292,1190,927,471,423,600,712,880,1222,1468,1518,1234,0,0,0,0,0,0,0,0,0,0,0],"activeFrom":4,"activeTo":12,"peakInActive":1,"tailFrames":12,"info":{"calls":51,"tris":26713,"geos":98,"texs":41}}
+· show-finisher　第四段收尾
+    （只量測，沒有門檻）{"atk":{"f0":0,"su":0.1173,"ac":0.07,"rc":0.165,"name":"finisher"},"peakFrame":8,"peakArea":2747,"peakCover":0.477,"peakRed":0.118,"peakWhite":0.063,"peakGold":0,"peakLumP90":0.4108,"peakContrast":4.289,"peakW":224,"peakH":110,"firstFrame":6,"lastFrame":26,"lifeFrames":21,"series":[0,0,0,0,0,0,1521,1658,2747,2289,1669,1336,1201,1106,763,683,855,1395,1580,1731,1776,1711,1246,1020,805,1026,311,265,226,140,0,0,0,0,0,0],"activeFrom":7,"activeTo":11,"peakInActive":1,"tailFrames":15,"info":{"calls":51,"tris":26719,"geos":98,"texs":41}}
+· show-shadow　影襲
+    （只量測，沒有門檻）{"atk":{"f0":0,"su":0.034499999999999996,"ac":0.06,"rc":0.14300000000000002,"name":"backstab"},"peakFrame":2,"peakArea":15676,"peakCover":2.722,"peakRed":0.138,"peakWhite":0.039,"peakGold":0.001,"peakLumP90":0.6821,"peakContrast":2.755,"peakW":385,"peakH":170,"firstFrame":0,"lastFrame":16,"lifeFrames":17,"series":[9555,11123,15676,10676,10366,10165,9843,9318,9063,8920,8861,8689,8504,8722,9181,7647,4269,1221,1259,1156,763,469,299,211,149,105,58,0,0,0,0,0,0,0,0,0,0,0,0,2],"activeFrom":2,"activeTo":6,"peakInActive":1,"tailFrames":10,"info":{"calls":55,"tris":26233,"geos":98,"texs":41}}
+· show-smoke　煙幕
+    （只量測，沒有門檻）{"atk":null,"peakFrame":23,"peakArea":388578,"peakCover":67.461,"peakRed":0,"peakWhite":0.064,"peakGold":0,"peakLumP90":0.4906,"peakContrast":3.289,"peakW":900,"peakH":573,"firstFrame":2,"lastFrame":59,"lifeFrames":58,"series":[6728,20350,41747,71632,105606,139937,176477,209408,239637,268752,293863,313386,328353,342639,354798,364457,372871,379910,385420,388004,388240,388463,388567,388578,388510,388286,387859,387236,386791,386486,386205,385680,385142,384687,384352,384025,383583,383195,382962,382669,382375,382265,382287,382188,382216,382190,381868,381757,381492,381262,380376,379923,379793,379627
+· show-ult　千里不留行
+    （只量測，沒有門檻）{"atk":{"f0":1,"su":0.0138,"ac":0.05,"rc":0.05500000000000001,"name":"chainhit"},"peakFrame":39,"peakArea":17299,"peakCover":3.003,"peakRed":0.022,"peakWhite":0.006,"peakGold":0,"peakLumP90":0.2225,"peakContrast":1.754,"peakW":294,"peakH":198,"firstFrame":1,"lastFrame":48,"lifeFrames":48,"series":[0,1786,2169,4009,8093,7572,8275,10938,10658,11239,9671,8214,8903,8318,7883,7474,6945,6464,6288,12952,13638,14599,16257,15366,14860,16637,16760,16809,16277,15931,16674,16377,16396,16043,15563,15052,14402,16362,16041,17299,15431,13761,13457,11092,6236,5367,5209,5103,4753,1519,882,695,447,82,57,0,0,0,0,
+· show-perf　繪製量（資訊用，實機幀率要另外試玩）
+    （只量測，沒有門檻）{"msPerFrameSoftware":0.5,"calls":120,"tris":34861,"geos":98,"texs":41}
+
+== anim：Blender 角色：資源大小與動作時序 ==
+· anim-asset　資源與動作清單
+    [通過] missing == "無"　實測 "無"　每個遊戲狀態都要有對應動作
+    [通過] bones between [12,60]　實測 60
+    [通過] tris between [3000,20000]　實測 18237　刺客本體加武器
+    [通過] mb between [0.05,4]　實測 3.84　glb 加貼圖
+    [通過] meshes between [1,5]　實測 4　不是一堆幾何體拼起來
+    [通過] bodyTris >= 4000　實測 17201
+    [通過] bodySkinned == true　實測 true
+· anim-light　light：刀尖最快的一格要落在判定時間內
+    [通過] ok == 1　實測 1　刀尖速度最快的那格在判定前 2 格到判定後 1 格之間
+    [通過] peakSpeed >= 0.08　實測 1.691　刀要真的揮出去（每格世界單位）
+· anim-light2　light2：刀尖最快的一格要落在判定時間內
+    [通過] ok == 1　實測 1　刀尖速度最快的那格在判定前 2 格到判定後 1 格之間
+    [通過] peakSpeed >= 0.08　實測 1.171　刀要真的揮出去（每格世界單位）
+· anim-finisher　finisher：刀尖最快的一格要落在判定時間內
+    [通過] ok == 1　實測 1　刀尖速度最快的那格在判定前 2 格到判定後 1 格之間
+    [通過] peakSpeed >= 0.08　實測 1.829　刀要真的揮出去（每格世界單位）
+· anim-dashstab　dashstab：刀尖最快的一格要落在判定時間內
+    [通過] ok == 1　實測 1　刀尖速度最快的那格在判定前 2 格到判定後 1 格之間
+    [通過] peakSpeed >= 0.08　實測 1.874　刀要真的揮出去（每格世界單位）
+· anim-backstab　backstab：刀尖最快的一格要落在判定時間內
+    [通過] ok == 1　實測 1　刀尖速度最快的那格在判定前 2 格到判定後 1 格之間
+    [通過] peakSpeed >= 0.08　實測 2.25　刀要真的揮出去（每格世界單位）
+
+結果：不通過 2 項，待審 0 項。報告與截圖在 ../../../../../../tmp/assassin-follow-v2-artcheck

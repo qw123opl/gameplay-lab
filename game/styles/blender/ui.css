@@ -1,0 +1,193 @@
+*{box-sizing:border-box}
+:root{--ink:#273a32;--rust:#8b4536;--paper:#faf6ea;--active:#354d40;--muted:#516055;--accent:var(--rust)}
+.wrap{
+ max-width:1600px;height:100vh;height:100svh;margin:auto;
+ padding:0 max(12px,env(safe-area-inset-right)) 1px max(12px,env(safe-area-inset-left));
+ display:flex;flex-direction:column;
+}
+.arena{
+ flex:1 1 auto;min-height:220px;max-height:min(985px,calc((100vw - 24px)/1.6));
+ margin-top:4px;container-type:size;display:grid;place-items:center
+}
+.toolbar,#actions{flex:none}
+#view{width:min(100cqw,160cqh);box-shadow:0 0 0 1px #394c3f55;border-radius:3px}
+.toolbar,.settings,.picker,.segments{display:flex;align-items:center}
+.toolbar{flex-wrap:wrap;gap:4px 8px;padding:1px 0 0}
+h1{font:900 clamp(20px,2.05vw,29px)/1.1 var(--display);letter-spacing:.1em;margin:0;white-space:nowrap}
+button,select,summary{min-height:40px;font:inherit;cursor:pointer}
+button,select{color:var(--ink);border:1px solid var(--line);border-radius:4px;background:var(--paper)}
+button:hover,select:hover,summary:hover{border-color:var(--rust);color:var(--rust)}
+button[aria-pressed=true]{background:var(--active);border-color:var(--active);color:#fff9e8}
+button:disabled{color:#62645b;background:#e1dfd3;cursor:default}
+:focus-visible{outline:2px solid var(--rust);outline-offset:2px}
+.settings{gap:4px;margin-left:auto;flex-wrap:wrap;font-size:13px}
+.settings label{display:flex;align-items:center;gap:6px}
+select{max-width:19ch;padding:0 5px}
+.settings button,#fullscreen{padding:0 8px}
+#fullscreen{font-size:13px;font-weight:bold}
+#fullscreen::before{content:'⛶';margin-right:.35em}
+.picker{gap:5px;font-size:13px;font-weight:600}
+.segments{gap:1px;border:1px solid var(--line);border-radius:4px;background:var(--line);overflow:hidden}
+.segments button{border:0;border-radius:0;font-size:14px;min-width:36px;padding:0 8px;white-space:nowrap}
+#heroBtn{padding:0 2px;background:transparent;border:0;font-size:0}
+#heroBtn::before{content:'角色 ↻';font-size:13px}
+#moreHeroes{width:4.6em;font-size:14px}
+#moreHeroes.selected{width:auto;color:#fff9e8;background-color:var(--active);border-color:var(--active);font-weight:700}
+#moreHeroes option{color:var(--ink);background:var(--paper)}
+.deck{display:contents}
+#actions,.deck-footer{width:min(100%,max(970px,calc((100svh - 148px)*1.6)));margin-inline:auto}
+#actions{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:4px}
+.action-slot{
+ position:relative;display:flex;align-items:stretch;min-width:0;height:56px;
+ border:1px solid #a8ab97;border-radius:4px;background:var(--paper)
+}
+.cast{
+ flex:1;min-width:0;display:grid;align-content:center;justify-items:start;gap:2px;
+ padding:0 8px;border:0;background:transparent;text-align:left;line-height:1.15
+}
+.cast b{font:700 19px/1.1 var(--display)}
+.cast kbd{padding:0;border:0;background:transparent;color:var(--ink);font:700 17px/1.2 ui-monospace,monospace}
+.hold-hint{font:600 13px var(--body);white-space:nowrap}
+.hold-hint::before{content:"・"}
+.cast small{
+ position:absolute;top:0;right:7px;color:var(--rust);font:700 12px/14px var(--body);
+ font-variant-numeric:tabular-nums;white-space:nowrap
+}
+.cast:active{background:#e2dac4}
+.unlimited{border-color:var(--rust)}
+.bypass{
+ align-self:end;min-width:40px;height:40px;padding:8px 7px 0;
+ font-size:13px;white-space:nowrap;border:0;border-radius:4px 0 3px 0;background:#efeada
+}
+.bypass::before{content:'□';margin-right:.3em}
+.bypass[aria-pressed=true]::before{content:'✓'}
+.bypass[aria-pressed=true]{background:var(--rust);border-color:var(--rust)}
+.deck-footer{position:relative;flex:0 0 40px;min-height:0}
+.hint{
+ position:absolute;top:0;left:0;margin:0;max-width:calc(100% - 10rem);height:40px;
+ align-content:center;color:var(--muted);font-size:12px;line-height:1.35
+}
+summary{width:fit-content;margin-left:auto;align-content:center;font-weight:700;font-size:14px}
+.advanced-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start;margin:12px 0}
+#ninLab{margin:0}
+#playroom:fullscreen{background:var(--bg);width:100%;max-width:none;overflow:auto}
+@media (min-width:1180px) and (max-width:1310px){
+ .toolbar:has(#moreHeroes.selected){column-gap:4px}
+ .toolbar:has(#moreHeroes.selected) .settings button{padding-inline:5px}
+}
+@media(max-width:960px){
+ .hold-hint::before{content:none}
+}
+@media(min-width:641px) and (max-width:960px){
+ .action-slot{height:64px}
+ .cast{padding-inline:4px}
+ .cast b{font-size:16px}
+ .cast kbd{font-size:14px}
+ .hold-hint{display:block;font-size:11px}
+ .bypass{padding-inline:4px;font-size:12px}
+}
+@media(max-width:820px){
+ .toolbar{gap:2px 8px}
+ .settings{gap:3px}
+}
+@media(max-width:640px){
+ .wrap{padding:0 max(5px,env(safe-area-inset-right)) 0 max(5px,env(safe-area-inset-left))}
+ .toolbar{gap:2px 8px;padding:2px 0}
+ .segments button{min-width:29px;padding:0 5px}
+ .settings{width:100%;margin:0;gap:2px;justify-content:space-between}
+ .settings button,.settings #fullscreen{padding:0 4px;font-size:12px}
+ .settings label{font-size:0;gap:0}.settings select{font-size:12px;max-width:8em}
+ .picker{gap:3px}
+ #actions{gap:3px;grid-template-columns:minmax(56px,1fr) minmax(66px,1fr) repeat(3,minmax(82px,1.2fr))}
+ .action-slot{height:64px}
+ .cast{min-width:40px;padding:0 2px;align-content:space-between;gap:0}
+ .cast b{font-size:14px;line-height:18px}
+ .action-slot:has(.bypass) kbd{height:40px;align-content:center}
+ .cast kbd{font-size:14px;line-height:15px}
+ .cast small{top:1px;right:2px;font-size:10px;line-height:14px}
+ .hold-hint{display:block;font-size:11px;line-height:12px}
+ .bypass{width:40px;padding:0 1px;font-size:11px}
+ .bypass::before{content:none}
+ .bypass[aria-pressed=true]::before{content:none}
+ .hint{font-size:11px;max-width:calc(100% - 8rem)}
+ .advanced-grid{grid-template-columns:1fr}
+}
+@media(max-width:640px) and (orientation:portrait){
+ .arena{max-height:calc((100vw - 10px)*1.25)}
+ #view{width:min(100cqw,80cqh)}
+ #hud{font-size:11px;gap:2px}
+ .tb{background:#26362fe6;text-shadow:0 1px 2px #000}.tb.cd{opacity:.78}
+ #pad{width:100px;height:100px;bottom:9px;left:7px}
+ #bAtk{width:62px;height:62px;bottom:10px;right:5px}
+ #bDodge{width:48px;height:48px;bottom:8px;right:72px}
+ #bSk0{width:48px;height:48px;bottom:60px;right:78px}
+ #bSk1{width:48px;height:48px;bottom:78px;right:17px}
+ #bUlt{width:48px;height:48px;bottom:114px;right:76px}
+}
+
+@media(min-width:360px) and (max-width:640px){
+ #cast-attack small{max-width:2.1em;white-space:normal;line-height:1.05}
+ #cast-roll small{right:0;max-width:calc(100% - 30px);white-space:normal;overflow-wrap:anywhere}
+}
+/* 360px 起仍可並排兩個 40px 控件，將窄邊留給招式列。 */
+@media(min-width:360px) and (max-width:389px){
+ #actions{width:calc(100% + 8px);align-self:center;margin-inline:0;gap:1px;
+  grid-template-columns:minmax(56px,1fr) minmax(58px,1fr) repeat(3,minmax(80px,1.2fr))}
+ .action-slot{border:0;box-shadow:inset 0 0 0 1px var(--line)}
+ #cast-roll small{letter-spacing:-.1em}
+ #cast-attack kbd{margin-bottom:2px}
+}
+/* 更窄時上下錯開兩個操作區，保留五招及各自的觸控面積。 */
+@media(max-width:359px){
+ #actions{grid-template-columns:repeat(5,minmax(0,1fr))}
+ .action-slot{height:auto;min-height:82px;flex-direction:column}
+ .cast{min-height:40px;grid-template-columns:minmax(0,1fr) auto;align-content:start;padding:0 2px}
+ .cast small{position:static;justify-self:end}
+ .cast kbd{grid-column:1/-1;grid-row:2}
+ .cast b{grid-column:1;grid-row:1}
+ .cast small{grid-column:2;grid-row:1}
+ .cast b{font-size:14px}.cast kbd{font-size:12px}
+ .bypass{align-self:end}
+ .action-slot:has(.bypass) .cast kbd{position:absolute;bottom:0;left:4px}
+}
+
+.part-row{display:flex;flex:none;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px 6px;margin-top:3px}
+.part-tabs{display:flex;gap:1px}
+.part-tabs button{min-height:21px;height:21px;padding:0 4px;font-size:12px;line-height:1}
+:is(#fxParts,#ultParts)[hidden]{display:none}
+:is(#fxParts,#ultParts){
+ flex:none;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px 8px;
+ min-width:0;margin:0;padding:0;border:0;font-size:12px;line-height:1.25
+}
+:is(#partChecks,#ultChecks),.part-presets,.part-share,:is(#fxParts,#ultParts) label{display:inline-flex;align-items:center;gap:3px}
+:is(#partChecks,#ultChecks){flex-wrap:wrap;justify-content:center;gap:2px 7px}
+:is(#fxParts,#ultParts) label{white-space:nowrap;cursor:pointer}
+:is(#partChecks,#ultChecks) input{margin:0;accent-color:var(--active)}
+:is(#fxParts,#ultParts) button,:is(#fxParts,#ultParts) select,:is(#partsQuery,#ultQuery){min-height:21px;height:21px;padding:0 4px;font:inherit}
+:is(#partsQuery,#ultQuery){width:clamp(9em,16vw,24em);border:1px solid var(--line);border-radius:3px;background:var(--paper);color:var(--ink)}
+:is(#fxParts,#ultParts):disabled,:is(#partChecks,#ultChecks) label:has(:disabled){opacity:.55}
+@media(min-width:961px){
+ .deck-footer,.hint,.deck-footer summary{min-height:32px;height:32px}
+ .deck-footer{flex-basis:32px}
+}
+
+.stock-pips,.touch-stock{--pip-ink:var(--rust)}
+#shadowStockHud .stock-pips,.touch-stock{--pip-ink:#ffdd93}
+#shadowStockHud[hidden]{display:none}
+.stock-pips{display:inline-grid;vertical-align:middle;line-height:1.1}
+.stock-pips::before,.stock-pips::after,.touch-stock::before,.touch-stock::after{
+ font:700 13px/1 monospace;letter-spacing:0;white-space:nowrap;color:var(--pip-ink);
+}
+.stock-pips::before,.stock-pips::after{grid-area:1/1}
+.stock-pips::before,.touch-stock::before{content:attr(data-empty)}
+.stock-pips::after,.touch-stock::after{content:attr(data-full);clip-path:inset(0 calc(100% - var(--filled)) 0 0)}
+.touch-stock::before,.touch-stock::after{position:absolute;bottom:12%;left:50%;transform:translateX(-50%);font-size:10px}
+@media(max-width:640px){#cast-shadow .stock-pips{right:1px}.stock-pips::before,.stock-pips::after{font-size:10px}}
+
+@media(min-width:961px) and (max-width:1350px){:is(#partsQuery,#ultQuery){width:10em}:is(#fxParts,#ultParts){column-gap:5px}}
+
+
+#crowdOptions{position:absolute;left:0;top:4px;font-size:12px}
+#crowdOptions select{height:23px;min-height:23px;font:inherit;padding:0 3px}
+@media(max-width:960px){.deck-footer:has(#crowdOptions:not([hidden])) .hint{visibility:hidden}}
+@media(min-width:961px){.deck-footer:has(#crowdOptions:not([hidden])) .hint{padding-left:215px;pointer-events:none}}

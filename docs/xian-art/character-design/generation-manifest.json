@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-30",
+  "tool": "built-in image_gen.imagegen",
+  "model": "not exposed by tool response",
+  "calls": 7,
+  "tripo_calls": 0,
+  "output_processing": "byte-for-byte copies; overview uses CSS cropping and uniform scaling only",
+  "style_inputs": "current assassin screenshots inspected visually; first generation used a textual style description",
+  "history": [
+    {
+      "id": "x1-initial",
+      "raw_filename": "exec-7fe32054-6ef9-49cd-ad25-570898b14a90.png",
+      "raw_sha256": "eebbcbc9792fa2117e4f5321da0ee4b4dce00112d05f9f63c16d512ebc0ed224",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "inputs": [],
+      "prompt": "prompts/x1-initial.txt",
+      "selected": false
+    },
+    {
+      "id": "x1-proportions-v2",
+      "raw_filename": "exec-2095e936-ebb7-48b1-931b-e24d7a8f65d4.png",
+      "raw_sha256": "9088c1831711243e8210d430d8b2af9915273c427e851c8863856f5228e2b9df",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "inputs": [
+        "x1-initial"
+      ],
+      "prompt": "prompts/x1-proportions-v2.txt",
+      "selected": false
+    },
+    {
+      "id": "x2",
+      "raw_filename": "exec-1ed2995d-9a00-450c-a84a-f64acba469bd.png",
+      "raw_sha256": "8cb31d82560f9d97fb1b44eccc5e934e4a1149ee2a422c54a165eb194cd3ec5b",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "inputs": [
+        "x1-proportions-v2"
+      ],
+      "prompt": "prompts/x2.txt",
+      "selected": true
+    },
+    {
+      "id": "x3-initial",
+      "raw_filename": "exec-24c81d60-287f-49aa-88d6-8448a73106c3.png",
+      "raw_sha256": "3214760819c3ebef1ba3568c3fb2366af86c405bdf72fa3f108a9e354b457f98",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "inputs": [
+        "x2"
+      ],
+      "prompt": "prompts/x3-initial.txt",
+      "selected": false
+    },
+    {
+      "id": "x4",
+      "raw_filename": "exec-8627bb71-fae2-465d-bade-0b44111371e0.png",
+      "raw_sha256": "452183711507ce27274e3da7397d1349364727599fd2717b3f35aa32bb3e30b2",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "inputs": [
+        "x2"
+      ],
+      "prompt": "prompts/x4.txt",
+      "selected": true
+    },
+    {
+      "id": "x1-final",
+      "raw_filename": "exec-c728cc0f-43c9-46d6-b657-0437f3a1a731.png",
+      "raw_sha256": "cffdbc72da74f40091a2458d4c4e1c4bf7ab9b028ee3513f1e52e08c281d725b",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "inputs": [
+        "x1-proportions-v2",
+        "x2"
+      ],
+      "prompt": "prompts/x1-final.txt",
+      "selected": true
+    },
+    {
+      "id": "x3-final",
+      "raw_filename": "exec-1e69b30e-f51e-49b7-ad2e-363701dd97ae.png",
+      "raw_sha256": "41850f46c95a3a79a52edd72be4f5747eee6740fe998ab0c01fb6ee0f04dbd77",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "inputs": [
+        "x3-initial"
+      ],
+      "prompt": "prompts/x3-final.txt",
+      "selected": true
+    }
+  ]
+}

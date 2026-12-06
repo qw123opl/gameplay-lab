@@ -1,0 +1,43 @@
+{
+  "offlineStandalone": {
+    "networkDisabled": true,
+    "model": "v3",
+    "walkStart": [
+      -1,
+      0.5
+    ],
+    "walkEnd": [
+      -0.4928017755315398,
+      0.5
+    ],
+    "attack": "light",
+    "dodge": true,
+    "modelSwitches": [
+      "v3",
+      "v2",
+      "original",
+      "v3"
+    ]
+  },
+  "capture": {
+    "variants": [
+      "original",
+      "v2",
+      "v3"
+    ],
+    "cuts": [
+      "light",
+      "light2",
+      "finisher"
+    ],
+    "framesPerCut": 72,
+    "hz": 60,
+    "errors": 0,
+    "renderer": "ANGLE Metal Renderer: Apple M4"
+  },
+  "limitations": [
+    "No physical phone/Safari/performance claim",
+    "Three static comparison iframes have independent input",
+    "v3 golden baseline not approved"
+  ]
+}

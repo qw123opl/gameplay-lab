@@ -1,0 +1,119 @@
+{
+  "sourceSha256": "a5d225f6835899f8a8109908c30fa78e4128a86099a59bda6549e933675bb990",
+  "samples": 61,
+  "actions": {
+    "light": {
+      "sourceAction": "light",
+      "baseTrack": "light__retimed_base",
+      "correctionTrack": "light__12_principles_correction",
+      "maxAnkleAnchorError": 8.679846453196227e-07,
+      "duration": 1.399999976158142,
+      "armKeys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.25,
+          0.25
+        ],
+        [
+          0.3,
+          0.3
+        ],
+        [
+          0.4,
+          0.4
+        ],
+        [
+          0.52,
+          0.48
+        ],
+        [
+          0.76,
+          0.88
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "light2": {
+      "sourceAction": "light2",
+      "baseTrack": "light2__retimed_base",
+      "correctionTrack": "light2__12_principles_correction",
+      "maxAnkleAnchorError": 7.6563552490861e-07,
+      "duration": 1.5666667222976685,
+      "armKeys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.26,
+          0.26
+        ],
+        [
+          0.32,
+          0.32
+        ],
+        [
+          0.43,
+          0.43
+        ],
+        [
+          0.55,
+          0.5
+        ],
+        [
+          0.8,
+          0.86
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    "finisher": {
+      "sourceAction": "finisher",
+      "baseTrack": "finisher__retimed_base",
+      "correctionTrack": "finisher__12_principles_correction",
+      "maxAnkleAnchorError": 0.01667923981010932,
+      "duration": 2.0,
+      "armKeys": [
+        [
+          0,
+          0
+        ],
+        [
+          0.27,
+          0.29
+        ],
+        [
+          0.32,
+          0.32
+        ],
+        [
+          0.44,
+          0.44
+        ],
+        [
+          0.57,
+          0.53
+        ],
+        [
+          0.82,
+          0.86
+        ],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  },
+  "outputSha256": "5ce2cbe91de8ed34c3ff92e612c5e3ccc0ecb083a66b0cd560f924c3531a1e3b",
+  "bytes": 3443324
+}

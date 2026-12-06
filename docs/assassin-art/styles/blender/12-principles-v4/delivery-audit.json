@@ -1,0 +1,102 @@
+{
+  "base": "8527772e4c3eb56db01fa869b7636dae45f1c0a8",
+  "testedSourceHashesStillMatch": true,
+  "matchedOfficialReportSourceFiles": 52,
+  "finalMatchesSelectedCandidate": true,
+  "glbSha256": "d2d580e53f63dbf4abe839764a2a1641978df735567dd286a94ba0c77f136840",
+  "videos": {
+    "flurry-comparison.mp4": {
+      "sha256": "c4e133abf87f9e70cd463a877eae21ca95f82dd1d91bf8392f4a0d86b8592a79",
+      "bytes": 1886709,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 960,
+            "height": 820,
+            "r_frame_rate": "60/1",
+            "nb_frames": "719"
+          }
+        ],
+        "format": {
+          "duration": "11.983333"
+        }
+      }
+    },
+    "run-comparison.mp4": {
+      "sha256": "06493b571b032d1a6c5a9f998442c4b5137ab49dab2e661062692ef9c63d290a",
+      "bytes": 2256658,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 960,
+            "height": 820,
+            "r_frame_rate": "60/1",
+            "nb_frames": "719"
+          }
+        ],
+        "format": {
+          "duration": "11.983333"
+        }
+      }
+    },
+    "light2-comparison.mp4": {
+      "sha256": "898b4b330b306bfd44a4711b96a4cdb37896e301072fcc5b43423b3bb6dd70a1",
+      "bytes": 861849,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 960,
+            "height": 820,
+            "r_frame_rate": "60/1",
+            "nb_frames": "359"
+          }
+        ],
+        "format": {
+          "duration": "5.983333"
+        }
+      }
+    },
+    "dodge-comparison.mp4": {
+      "sha256": "d63a53fd772e3c723c73be1d18612163101a0babb8c4b5088f872f3b32068693",
+      "bytes": 986671,
+      "probe": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "width": 960,
+            "height": 820,
+            "r_frame_rate": "60/1",
+            "nb_frames": "359"
+          }
+        ],
+        "format": {
+          "duration": "5.983333"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "tools/blender/principles-v4-media.py": "2f5749d2808ed352e42df32c721eabc875adc77dd0d8b04c9bd79bea3b850c85",
+    "tools/blender/check-principles-v4.cjs": "81682504f9a10d7c4268c274882294ab4d63ae27cb8910c3f7b3694a340cb5d8",
+    "tools/blender/check-principles-v4-ui.mjs": "0057d4b474b6d33fca49dec2ce634e1d7ffdbb55fdaf82a810485e0d26e2bf92",
+    "tools/blender/verify_principles_v4.py": "deaf6e165552a8767814a069c9ee2ad717565f2b6e5fe2152802a09ebb29d700",
+    "tools/blender/capture-principles-v4.mjs": "6028ca4a42edce70b0177c21172f23a5b5c5a4764867c14fe8a93877fafe72aa",
+    "tools/blender/build_principles_v4.py": "8333d6da0ce010b6e5318e20fedaafed28af12732b3962f577eeccd5af452fca"
+  },
+  "knownFailures": [
+    "official trace: F264 cooldown and 2 instead of 3 perfect dodges, identical inkhat control",
+    "mobile: 432 px content in 390 px viewport, identical inkhat control"
+  ],
+  "visualLimits": [
+    "flurry tip turns 14 to 16",
+    "light2 peak at F2, contact F4-12, passes early-bound allowance",
+    "collision, all facing combinations, real phones, Safari and sustained performance unverified"
+  ]
+}

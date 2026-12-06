@@ -1,0 +1,89 @@
+{
+  "method": "12 seconds real requestAnimationFrame; empty training arena; no recorder or verifier; held movement at arena boundary after warmup",
+  "samples": [
+    {
+      "quality": "normal",
+      "frames": 721,
+      "seconds": 12.0003,
+      "fps": 59.99850003749906,
+      "frameMsP50": 16.69999999999891,
+      "frameMsP95": 18.300000000000182,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+      "vendor": "Google Inc. (Apple)",
+      "canvas": [
+        960,
+        600
+      ],
+      "devicePixelRatio": 1,
+      "sceneStats": {
+        "calls": 40,
+        "triangles": 24979
+      },
+      "model": {
+        "triangles": 18999,
+        "drawCalls": 13
+      },
+      "state": {
+        "clip": "walk_glide",
+        "time": 0.9676999999999736,
+        "walkPhase": 0.6912142857142669,
+        "walkMode": "glide",
+        "speed": 6.6,
+        "hover": 0.04,
+        "sword": [
+          10.212882762170084,
+          1.1779872307401447,
+          -0.4232125139506541
+        ],
+        "swordCount": 1,
+        "pending": 0,
+        "holding": false,
+        "rain": 0,
+        "out": false,
+        "mode": ""
+      }
+    },
+    {
+      "quality": "low",
+      "frames": 721,
+      "seconds": 12,
+      "fps": 60,
+      "frameMsP50": 16.69999999999891,
+      "frameMsP95": 18.399999999999636,
+      "renderer": "ANGLE (Apple, ANGLE Metal Renderer: Apple M4, Unspecified Version)",
+      "vendor": "Google Inc. (Apple)",
+      "canvas": [
+        960,
+        600
+      ],
+      "devicePixelRatio": 1,
+      "sceneStats": {
+        "calls": 26,
+        "triangles": 24918
+      },
+      "model": {
+        "triangles": 18999,
+        "drawCalls": 13
+      },
+      "state": {
+        "clip": "walk_glide",
+        "time": 0.9499999999999891,
+        "walkPhase": 0.6785714285714208,
+        "walkMode": "glide",
+        "speed": 6.6,
+        "hover": 0.04,
+        "sword": [
+          10.213243320347484,
+          1.1797889840333449,
+          -0.42403337303829153
+        ],
+        "swordCount": 1,
+        "pending": 0,
+        "holding": false,
+        "rain": 0,
+        "out": false,
+        "mode": ""
+      }
+    }
+  ]
+}

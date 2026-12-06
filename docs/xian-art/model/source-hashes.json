@@ -1,0 +1,6 @@
+{
+  "game/styles/blender/assets/xian_x1.glb": "a7db8796468b39abb2cfe56da5362c3db8a0b96ca573fe35038df3090a6d64cf",
+  "game/styles/blender/xian.js": "ece9de8f37bfbb07964db1429c2ad92641c35090ed179103785978f1a429441f",
+  "tools/blender/build_xian.py": "3568e799759c8c5c0312260d5e2d8f98e00a6b8c7a95647132b0fd4b6a1168e0",
+  "tools/blender/capture-xian.mjs": "ebb32569c0fc146afd46e20073e6c3302aa4297b440b15ed03acd4aa8dc3f1d2"
+}

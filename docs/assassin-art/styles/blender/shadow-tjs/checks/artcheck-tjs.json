@@ -1,0 +1,210 @@
+{
+ "when": "2026-11-30T14:53:33.663Z",
+ "suites": {
+  "controls": [
+   {
+    "id": "controls",
+    "title": "用真的輸入事件逐一按",
+    "metrics": {
+     "walkD": true,
+     "walkS": true,
+     "attackJ": true,
+     "attackSpace": true,
+     "charge": true,
+     "dodgeShift": true,
+     "dodgeK": true,
+     "skill1": true,
+     "skill2": true,
+     "ult": true,
+     "mouseL": true,
+     "mouseR": true,
+     "touchAtk": true,
+     "touchDodge": true,
+     "touchSk0": true,
+     "touchSk1": true,
+     "touchPad": true
+    },
+    "checks": [
+     {
+      "key": "walkD",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "walkS",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "attackJ",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "attackSpace",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "charge",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "dodgeShift",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "dodgeK",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "skill1",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "skill2",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "ult",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "mouseL",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "mouseR",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "touchAtk",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "touchDodge",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "touchSk0",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "touchSk1",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     },
+     {
+      "key": "touchPad",
+      "op": "==",
+      "val": true,
+      "got": true,
+      "pass": true
+     }
+    ]
+   }
+  ],
+  "smoke": [
+   {
+    "id": "bot",
+    "title": "固定亂數的亂按機器人 1200 格",
+    "metrics": {
+     "errors": 0,
+     "geoGrowth": 1,
+     "texGrowth": 0,
+     "calls": 91,
+     "tris": 32803,
+     "kills": 10
+    },
+    "checks": [
+     {
+      "key": "errors",
+      "op": "==",
+      "val": 0,
+      "got": 0,
+      "pass": true,
+      "note": ""
+     },
+     {
+      "key": "geoGrowth",
+      "op": "<=",
+      "val": 2,
+      "got": 1,
+      "pass": true,
+      "note": "暖機後幾何體數量不能越跑越多（現況 2）"
+     },
+     {
+      "key": "texGrowth",
+      "op": "<=",
+      "val": 0,
+      "got": 0,
+      "pass": true,
+      "note": ""
+     },
+     {
+      "key": "calls",
+      "op": "<=",
+      "val": 580,
+      "got": 91,
+      "pass": true,
+      "note": "單格繪製呼叫上限（現況 504）"
+     },
+     {
+      "key": "tris",
+      "op": "<=",
+      "val": 40000,
+      "got": 32803,
+      "pass": true,
+      "note": "單格三角形上限（現況約 25600）"
+     }
+    ]
+   }
+  ]
+ },
+ "pageErrors": [],
+ "fails": 0,
+ "reviews": 0
+}

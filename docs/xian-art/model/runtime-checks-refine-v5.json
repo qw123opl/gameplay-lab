@@ -1,0 +1,74 @@
+{
+  "clips": {
+    "idle": {
+      "maxCapsulePenetration": 0.00009920375088479094,
+      "nonfinite": 0,
+      "poseMeanMs": 2.4700000007947285,
+      "poseP95Ms": 2.4000000953674316,
+      "capeRange": 0.05915179789774409
+    },
+    "run": {
+      "maxCapsulePenetration": 0.00009889519673822456,
+      "nonfinite": 0,
+      "poseMeanMs": 1.8675000011920928,
+      "poseP95Ms": 2.1000001430511475,
+      "capeRange": 0.2159867471073245
+    },
+    "attack": {
+      "maxCapsulePenetration": 1.4298007222635079e-12,
+      "nonfinite": 0,
+      "poseMeanMs": 1.814166667064031,
+      "poseP95Ms": 2,
+      "capeRange": 0.05777635123710155
+    },
+    "dodge": {
+      "maxCapsulePenetration": 0.00009965349992469008,
+      "nonfinite": 0,
+      "poseMeanMs": 8.517500001192094,
+      "poseP95Ms": 20.5,
+      "capeRange": 0.05915492261275949
+    },
+    "cast": {
+      "maxCapsulePenetration": 0.00008156714831142331,
+      "nonfinite": 0,
+      "poseMeanMs": 2.135833332935969,
+      "poseP95Ms": 2.299999952316284,
+      "capeRange": 0.05814818154688538
+    },
+    "jianjue": {
+      "maxCapsulePenetration": 0.00008156714831134004,
+      "nonfinite": 0,
+      "poseMeanMs": 1.665833334128062,
+      "poseP95Ms": 1.8000001907348633,
+      "capeRange": 0.05777509941718524
+    },
+    "spell_idle": {
+      "maxCapsulePenetration": 1.1102230246251565e-16,
+      "nonfinite": 0,
+      "poseMeanMs": 1.7741666654745738,
+      "poseP95Ms": 1.9000000953674316,
+      "capeRange": 0.05892418442626437
+    }
+  },
+  "checks": {
+    "fingerSpans": {
+      "index": 0.04379004344898598,
+      "middle": 0.04424264284853551,
+      "ring": 0.033096074311318634,
+      "pinky": 0.03221308522841587
+    },
+    "twoFingerSign": true,
+    "launch": {
+      "out": true,
+      "clip": "jianjue",
+      "away": 4.8
+    },
+    "launchGesture": true,
+    "rainGesture": true,
+    "teleportReset": true,
+    "swordHiddenOnAssassin": true,
+    "swordVisibleOnXian": true,
+    "errors": []
+  },
+  "status": "passed"
+}
